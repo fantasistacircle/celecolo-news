@@ -1,8 +1,8 @@
 celecolo-rank 1
-t 1795896924
-N	203	aokudrop
-N	202	うにゃ㌠
-N	201	LonelyGilly
+t 1795899749
+N	207	LonelyGilly
+N	205	aokudrop
+N	204	うにゃ㌠
 N	200	Okazaki・楽
 N	182	えあ-ですよ
 N	182	S3roRin
@@ -20,16 +20,16 @@ H	110	yuuto0410
 H	110	aokudrop
 H	106	circle___
 H	103	komatii
-L	90	Okazaki・楽
+L	91	Okazaki・楽
 L	78	NightarkShiny
 L	73	しゃる-sharuJP
+L	72	＊アルフィン＊
 L	68	うにゃ㌠
 L	66	ウール105
 L	65	Einhard660
+L	65	yuuto0410
 L	64	S3roRin
 L	63	Lorzen
-L	63	yuuto0410
-L	59	安室はると
 D	999999	Okazaki・楽
 D	999999	しゃる-sharuJP
 D	999999	Nagomi-なごみ-
@@ -43,9 +43,9 @@ D	999999	LonelyGilly
 S	405161	Nagomi-なごみ-
 S	209334	S3roRin
 S	183746	えあ-ですよ
+S	136004	LonelyGilly
 S	101380	sakuto251
 S	86903	しゃる-sharuJP
-S	86568	LonelyGilly
 S	56676	私は水の中です
 S	53009	うにゃ㌠
 S	40303	tazunora
@@ -83,9 +83,9 @@ d	5857026	LonelyGilly
 s	405161	Nagomi-なごみ-
 s	209334	S3roRin
 s	183746	えあ-ですよ
+s	136004	LonelyGilly
 s	101380	sakuto251
 s	86903	しゃる-sharuJP
-s	86568	LonelyGilly
 s	56676	私は水の中です
 s	53009	うにゃ㌠
 s	40303	tazunora
