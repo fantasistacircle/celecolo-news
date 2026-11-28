@@ -9,7 +9,6 @@ Update: Nov 28, 2026 (3)
 ・New setting: "Lightest graphics"
 ・The Wave result board shows everyone who took part
 ・World Ranking: you can delete your own record (the manual send screen is gone)
-・Any number of players can conduct the orchestra
 ・Sea the sky lasts 5 seconds (same total damage)
 ・Removed the caps on damage and other numbers
 
@@ -56,7 +55,6 @@ Update: Nov 28, 2026
 ・설정에 「가장 가볍게 하기」를 추가했습니다
 ・Wave 결과판에 참가한 모두가 나옵니다
 ・월드 랭킹: 자기 기록을 지울 수 있습니다 (수동 전송 화면은 없앴습니다)
-・오케스트라 지휘자를 몇 명이든 할 수 있습니다
 ・Sea the sky 효과 시간을 5초로 했습니다 (합계 대미지는 같음)
 ・대미지 등 숫자의 상한을 없앴습니다
 
@@ -118,7 +116,6 @@ Update: Nov 28, 2026
 ・設定に「いちばん軽くする」を足しました
 ・Wave の結果の札に、参加した全員が出ます
 ・ワールドランキング: 自分の記録を消せます（手で送る画面はなくしました）
-・オーケストラの指揮者が何人でも入れます
 ・Sea the sky の効果時間を 5 秒にしました（合計のダメージは同じ）
 ・ダメージなどの数字の上限をなくしました
 
