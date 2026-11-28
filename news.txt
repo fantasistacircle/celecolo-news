@@ -1,7 +1,6 @@
 [en]
 Update: Nov 28, 2026 (3)
-・Big rework of enemy strength and Waves: later Waves add new attacks, and enemy HP grows more gently
-・Normal Endurance from Wave 100: boss Waves and enemy-only Waves take turns
+・Big rework of enemy strength and Waves
 ・The Wave sign changes color as enemies get stronger (Hard uses purples)
 ・Choose battle and lobby BGM separately, also from the bottom of the menu
 ・Snowman MP regen now reaches all allies
@@ -37,7 +36,7 @@ Update: Nov 28, 2026
 ・Love Beam now shows an aim line while charging and firing, and hits the person the line points at
 ・Sea the sky: card numbers match your MP, the whale hits farther, and casts no longer erase each other
 ・Removed the damage cap per hit. Damage numbers no longer stop at 99999
-・Endurance Wave: enemy fireballs are easier to see in bright places
+・Endurance Wave: enemy attacks are easier to see in bright places
 ・Fixed: the "Stage 1" title no longer appears when you start Endurance Wave
 ・Fixed: the notice board stays where you drop it
 
@@ -47,8 +46,7 @@ Update: Nov 28, 2026
 ・Choose your wand's look from wands you own or ones placed in the world
 [ko]
 업데이트: 2026년 11월 28일 (3)
-・적의 강함과 Wave를 크게 조정했습니다: 후반 Wave는 공격 종류가 늘고, 적 HP는 완만하게 늘어납니다
-・일반 내구 Wave 100부터 보스 Wave와 적만 나오는 Wave가 번갈아 옵니다
+・적의 강함과 Wave를 크게 조정했습니다
 ・Wave 표지의 색이 적의 강함에 따라 바뀝니다 (Hard는 보라 계열)
 ・전투 중 BGM과 로비 BGM을 따로, 메뉴 아래에서도 고를 수 있습니다
 ・눈사람의 MP 회복이 동료 모두에게 닿습니다
@@ -88,7 +86,7 @@ Update: Nov 28, 2026
 ・내구 Wave: 도중에 리스폰으로 빠졌을 때나 Wave가 도중에 끝났을 때도 결과 카드가 나옵니다
 ・데스크톱: 마법검을 휘두르면 칼날의 방향이 베는 방향에 맞춰집니다
 ・상점 앞의 인형: 지팡이를 향하지 않을 때 자동 공격이 맞는 거리를 짧게 했습니다
-・내구 Wave: 적의 불덩이가 밝은 곳에서도 잘 보이게 했습니다
+・내구 Wave: 적의 공격이 밝은 곳에서도 잘 보이게 했습니다
 ・수정: 내구 Wave를 시작할 때 「스테이지 1」 제목이 나오는 문제를 고쳤습니다
 ・수정: 안내 보드를 잡아서 옮기면 놓은 곳에서 멈춥니다
 
@@ -109,8 +107,7 @@ Update: Nov 28, 2026
 ・지팡이 외형 선택(어떤 지팡이를 들어도, 가지고 있는 지팡이나 놓여 있는 지팡이의 외형으로 바꿀 수 있습니다)
 [ja]
 更新: 2026年11月28日（3）
-・敵の強さと Wave の作りを大きく調整しました。後半は攻撃の種類が増え、敵の HP の伸びはゆるやかになります
-・普通の耐久 Wave 100 から、ボスの Wave と敵だけの Wave が交互に来ます
+・敵の強さと Wave の作りを大きく調整しました
 ・Wave の看板の色が、敵の強さで変わります（Hard は紫系）
 ・戦闘中とロビーの BGM を別々に、メニューの下からも選べます
 ・雪だるまの MP 回復が、仲間全員に届きます
@@ -150,7 +147,7 @@ Update: Nov 28, 2026
 ・耐久Wave: 途中でリスポーンして抜けた時や、Wave が途中で終わった時にも、結果の札が出るようにしました
 ・デスクトップ: 魔法剣を振ると、刃の向きが斬る向きに合うようにしました
 ・お店の前の人形: 杖を向けていない時に自動の攻撃が当たる距離を短くしました
-・耐久Wave: 敵の炎の玉を、明るい所でも見やすくしました
+・耐久Wave: 明るい所でも敵の攻撃を見やすくしました
 ・直しました: 耐久Wave を始めた時に「ステージ1」の題が出てしまう不具合を直しました
 ・直しました: お知らせの板をつかんで動かした時、離した所で止まるようにしました
 
