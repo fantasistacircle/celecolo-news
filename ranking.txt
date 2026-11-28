@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795876531
+t 1795879471
 N	181	THEE
 N	181	LonelyGilly
 N	181	aokudrop
@@ -22,24 +22,24 @@ H	103	安室はると
 H	90	NightarkShiny
 L	89	名もなき魔法使い	1
 L	78	NightarkShiny
-L	70	しゃる-sharuJP
+L	71	しゃる-sharuJP
 L	65	Einhard660
 L	64	ウール105
-L	62	うにゃ㌠
+L	63	うにゃ㌠
+L	56	名もなき魔法使い	1
 L	55	Lorzen
 L	55	＊アルフィン＊
 L	55	LonelyGilly
-L	54	S3roRin
+D	999999	しゃる-sharuJP
+D	999999	sakuto251
 D	999999	LonelyGilly
 D	999999	面包狗狗੭
 D	999999	circle___
 D	999999	神威_H1majin
 D	999999	私は水の中です
-D	999999	sakuto251
 D	999999	ウール105
 D	999999	_ʚめろんかぷちーのɞ_
 D	999999	Ppq94
-D	999999	__zumi
 S	101380	sakuto251
 S	86903	しゃる-sharuJP
 S	69364	LonelyGilly
@@ -58,8 +58,8 @@ R	21090	THEE
 R	18886	しゃる-sharuJP
 R	17318	Ppq94
 R	15622	ウール105
+R	14949	うにゃ㌠
 R	14523	S3roRin
-R	14095	tazunora
 A	43882	sakuto251
 A	41401	私は水の中です
 A	34888	LonelyGilly
@@ -68,18 +68,18 @@ A	32735	神威_H1majin
 A	25984	mukibutu
 A	17396	LoupArgente
 A	17132	__zumi
+A	16693	sakana_civ
 A	14956	gabi。
-A	12298	-ぱんにゃ-
+d	1380478	しゃる-sharuJP
+d	1170066	sakuto251
 d	999999	LonelyGilly
 d	999999	面包狗狗੭
 d	999999	circle___
 d	999999	神威_H1majin
 d	999999	私は水の中です
-d	999999	sakuto251
 d	999999	ウール105
 d	999999	_ʚめろんかぷちーのɞ_
 d	999999	Ppq94
-d	999999	__zumi
 s	101380	sakuto251
 s	86903	しゃる-sharuJP
 s	69364	LonelyGilly
@@ -98,8 +98,8 @@ r	21090	THEE
 r	18886	しゃる-sharuJP
 r	17318	Ppq94
 r	15622	ウール105
+r	14949	うにゃ㌠
 r	14523	S3roRin
-r	14095	tazunora
 a	43882	sakuto251
 a	41401	私は水の中です
 a	34888	LonelyGilly
@@ -108,5 +108,5 @@ a	32735	神威_H1majin
 a	25984	mukibutu
 a	17396	LoupArgente
 a	17132	__zumi
+a	16693	sakana_civ
 a	14956	gabi。
-a	12298	-ぱんにゃ-
