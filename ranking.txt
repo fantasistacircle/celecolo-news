@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1795882451
+t 1795885260
 N	181	THEE
 N	181	LonelyGilly
 N	181	aokudrop
-N	167	__zumi
-N	167	うにゃ㌠
-N	167	安室はると
-N	167	mukibutu
-N	167	sakuto251
-N	166	私は水の中です
-N	165	circle___
+N	175	__zumi
+N	175	安室はると
+N	175	うにゃ㌠
+N	175	Stella_ステラ
+N	175	しゃる-sharuJP
+N	175	mukibutu
+N	175	ウール105
 H	126	ウール105
 H	121	もふっと
 H	110	tazunora
@@ -22,44 +22,44 @@ H	103	安室はると
 H	90	NightarkShiny
 L	89	名もなき魔法使い	1
 L	78	NightarkShiny
-L	72	しゃる-sharuJP
+L	73	しゃる-sharuJP
 L	65	Einhard660
 L	65	うにゃ㌠
-L	64	ウール105
+L	65	ウール105
 L	62	Lorzen
-L	56	名もなき魔法使い	1
+L	58	名もなき魔法使い	1
+L	57	安室はると
 L	56	S3roRin
-L	56	安室はると
+D	999999	しゃる-sharuJP
+D	999999	ウール105
 D	999999	sakuto251
 D	999999	神威_H1majin
 D	999999	circle___
-D	999999	しゃる-sharuJP
 D	999999	mukibutu
 D	999999	S3roRin
 D	999999	Nagomi-なごみ-
-D	999999	ウール105
+D	999999	名もなき魔法使い	1
 D	999999	LonelyGilly
-D	999999	面包狗狗੭
 S	101380	sakuto251
 S	86903	しゃる-sharuJP
 S	69364	LonelyGilly
 S	67649	Nagomi-なごみ-
 S	57369	S3roRin
 S	56676	私は水の中です
+S	53009	うにゃ㌠
 S	40303	tazunora
 S	38220	ウール105
 S	35115	一只啥猫
-S	34976	aokudrop
 R	102334	LonelyGilly
+R	88031	しゃる-sharuJP
 R	68388	名もなき魔法使い	1
-R	41677	しゃる-sharuJP
+R	59476	S3roRin
+R	40977	うにゃ㌠
 R	38237	circle___
 R	34052	Lorzen
 R	32747	一只啥猫
-R	31257	うにゃ㌠
+R	24526	うにゃにゃー
 R	21090	THEE
-R	17444	S3roRin
-R	17318	Ppq94
 A	43882	sakuto251
 A	42554	S3roRin
 A	41401	私は水の中です
@@ -70,36 +70,36 @@ A	25984	mukibutu
 A	17396	LoupArgente
 A	17132	__zumi
 A	16693	sakana_civ
+d	22198204	しゃる-sharuJP
+d	14227025	ウール105
 d	9246975	sakuto251
 d	7672012	神威_H1majin
 d	7068917	circle___
-d	6066914	しゃる-sharuJP
 d	5278797	mukibutu
 d	2616494	S3roRin
 d	2496064	Nagomi-なごみ-
-d	1185690	ウール105
+d	1489393	名もなき魔法使い	1
 d	999999	LonelyGilly
-d	999999	面包狗狗੭
 s	101380	sakuto251
 s	86903	しゃる-sharuJP
 s	69364	LonelyGilly
 s	67649	Nagomi-なごみ-
 s	57369	S3roRin
 s	56676	私は水の中です
+s	53009	うにゃ㌠
 s	40303	tazunora
 s	38220	ウール105
 s	35115	一只啥猫
-s	34976	aokudrop
 r	102334	LonelyGilly
+r	88031	しゃる-sharuJP
 r	68388	名もなき魔法使い	1
-r	41677	しゃる-sharuJP
+r	59476	S3roRin
+r	40977	うにゃ㌠
 r	38237	circle___
 r	34052	Lorzen
 r	32747	一只啥猫
-r	31257	うにゃ㌠
+r	24526	うにゃにゃー
 r	21090	THEE
-r	17444	S3roRin
-r	17318	Ppq94
 a	43882	sakuto251
 a	42554	S3roRin
 a	41401	私は水の中です
