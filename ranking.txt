@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1795904775
+t 1795907490
 N	213	aokudrop
 N	213	白狐の嫁入り
 N	213	Wíllíam
 N	213	Lorzen
 N	213	うにゃ㌠
 N	213	LonelyGilly
+N	213	tazunora
 N	212	ウール105
 N	200	Okazaki・楽
 N	182	えあ-ですよ
-N	182	S3roRin
 H	126	ウール105
 H	125	えあ-ですよ
 H	125	Nagomi-なごみ-
@@ -20,17 +20,18 @@ H	110	yuuto0410
 H	110	aokudrop
 H	106	circle___
 H	103	komatii
-L	91	Okazaki・楽
+L	92	Okazaki・楽
 L	78	NightarkShiny
 L	73	しゃる-sharuJP
 L	72	＊アルフィン＊
 L	69	うにゃ㌠
-L	67	ウール105
-L	67	yuuto0410
+L	68	yuuto0410
+L	68	ウール105
 L	65	Einhard660
+L	65	Lorzen
 L	64	S3roRin
-L	64	Lorzen
 D	999999	Okazaki・楽
+D	999999	tazunora
 D	999999	しゃる-sharuJP
 D	999999	Nagomi-なごみ-
 D	999999	S3roRin
@@ -39,9 +40,9 @@ D	999999	うにゃ㌠
 D	999999	sakuto251
 D	999999	神威_H1majin
 D	999999	circle___
-D	999999	LonelyGilly
 S	405161	Nagomi-なごみ-
 S	209334	S3roRin
+S	196146	tazunora
 S	186739	うにゃ㌠
 S	183746	えあ-ですよ
 S	176356	LonelyGilly
@@ -49,17 +50,17 @@ S	101380	sakuto251
 S	86903	しゃる-sharuJP
 S	56676	私は水の中です
 S	56081	Rurukia
-S	40303	tazunora
+R	155681	tazunora
 R	138873	S3roRin
-R	120388	Rurukia
-R	106707	yuuto0410
+R	121481	Rurukia
+R	111444	yuuto0410
 R	102334	LonelyGilly
 R	88031	しゃる-sharuJP
+R	68293	ウール105
+R	64452	Lorzen
 R	62835	名もなき魔法使い	1
 R	40977	うにゃ㌠
-R	38237	circle___
-R	34052	Lorzen
-R	32747	一只啥猫
+A	58271	tazunora
 A	57548	S3roRin
 A	44200	LonelyGilly
 A	43882	sakuto251
@@ -69,8 +70,8 @@ A	32735	神威_H1majin
 A	31241	えあ-ですよ
 A	25984	mukibutu
 A	23938	こっこさん
-A	19916	aokudrop
 d	37941828	Okazaki・楽
+d	30312348	tazunora
 d	22198204	しゃる-sharuJP
 d	16629145	Nagomi-なごみ-
 d	14619921	S3roRin
@@ -79,9 +80,9 @@ d	9980213	うにゃ㌠
 d	9246975	sakuto251
 d	7672012	神威_H1majin
 d	7068917	circle___
-d	5857026	LonelyGilly
 s	405161	Nagomi-なごみ-
 s	209334	S3roRin
+s	196146	tazunora
 s	186739	うにゃ㌠
 s	183746	えあ-ですよ
 s	176356	LonelyGilly
@@ -89,17 +90,17 @@ s	101380	sakuto251
 s	86903	しゃる-sharuJP
 s	56676	私は水の中です
 s	56081	Rurukia
-s	40303	tazunora
+r	155681	tazunora
 r	138873	S3roRin
-r	120388	Rurukia
-r	106707	yuuto0410
+r	121481	Rurukia
+r	111444	yuuto0410
 r	102334	LonelyGilly
 r	88031	しゃる-sharuJP
+r	68293	ウール105
+r	64452	Lorzen
 r	62835	名もなき魔法使い	1
 r	40977	うにゃ㌠
-r	38237	circle___
-r	34052	Lorzen
-r	32747	一只啥猫
+a	58271	tazunora
 a	57548	S3roRin
 a	44200	LonelyGilly
 a	43882	sakuto251
@@ -109,4 +110,3 @@ a	32735	神威_H1majin
 a	31241	えあ-ですよ
 a	25984	mukibutu
 a	23938	こっこさん
-a	19916	aokudrop
