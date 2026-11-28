@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795885260
+t 1795887954
 N	181	THEE
 N	181	LonelyGilly
 N	181	aokudrop
@@ -13,7 +13,7 @@ N	175	ウール105
 H	126	ウール105
 H	121	もふっと
 H	110	tazunora
-H	110	名もなき魔法使い	1
+H	110	yuuto0410
 H	110	aokudrop
 H	106	circle___
 H	103	komatii
@@ -23,22 +23,22 @@ H	90	NightarkShiny
 L	89	名もなき魔法使い	1
 L	78	NightarkShiny
 L	73	しゃる-sharuJP
+L	66	うにゃ㌠
+L	66	ウール105
 L	65	Einhard660
-L	65	うにゃ㌠
-L	65	ウール105
 L	62	Lorzen
-L	58	名もなき魔法使い	1
-L	57	安室はると
-L	56	S3roRin
+L	59	S3roRin
+L	59	yuuto0410
+L	58	安室はると
 D	999999	しゃる-sharuJP
 D	999999	ウール105
 D	999999	sakuto251
 D	999999	神威_H1majin
 D	999999	circle___
 D	999999	mukibutu
+D	999999	yuuto0410
 D	999999	S3roRin
 D	999999	Nagomi-なごみ-
-D	999999	名もなき魔法使い	1
 D	999999	LonelyGilly
 S	101380	sakuto251
 S	86903	しゃる-sharuJP
@@ -50,10 +50,10 @@ S	53009	うにゃ㌠
 S	40303	tazunora
 S	38220	ウール105
 S	35115	一只啥猫
+R	112917	S3roRin
 R	102334	LonelyGilly
 R	88031	しゃる-sharuJP
-R	68388	名もなき魔法使い	1
-R	59476	S3roRin
+R	68388	yuuto0410
 R	40977	うにゃ㌠
 R	38237	circle___
 R	34052	Lorzen
@@ -67,18 +67,18 @@ A	34888	LonelyGilly
 A	33840	THEE
 A	32735	神威_H1majin
 A	25984	mukibutu
+A	17775	kallakalla1225
 A	17396	LoupArgente
 A	17132	__zumi
-A	16693	sakana_civ
 d	22198204	しゃる-sharuJP
 d	14227025	ウール105
 d	9246975	sakuto251
 d	7672012	神威_H1majin
 d	7068917	circle___
 d	5278797	mukibutu
+d	3096604	yuuto0410
 d	2616494	S3roRin
 d	2496064	Nagomi-なごみ-
-d	1489393	名もなき魔法使い	1
 d	999999	LonelyGilly
 s	101380	sakuto251
 s	86903	しゃる-sharuJP
@@ -90,10 +90,10 @@ s	53009	うにゃ㌠
 s	40303	tazunora
 s	38220	ウール105
 s	35115	一只啥猫
+r	112917	S3roRin
 r	102334	LonelyGilly
 r	88031	しゃる-sharuJP
-r	68388	名もなき魔法使い	1
-r	59476	S3roRin
+r	68388	yuuto0410
 r	40977	うにゃ㌠
 r	38237	circle___
 r	34052	Lorzen
@@ -107,6 +107,6 @@ a	34888	LonelyGilly
 a	33840	THEE
 a	32735	神威_H1majin
 a	25984	mukibutu
+a	17775	kallakalla1225
 a	17396	LoupArgente
 a	17132	__zumi
-a	16693	sakana_civ
