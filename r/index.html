@@ -69,7 +69,7 @@
   #f.ready .hint.hide-hint { display: block; margin: 0 2px 8px; }
   #cols2 { margin-top: 14px; } .rs { margin: -4px 0 6px; font-size: 11px; color: var(--soft); } /* 【混ぜる印・rank-more】 */
   .foot { margin-top: 22px; text-align: center; color: var(--soft); font-size: 12px; line-height: 1.6; }
-  @media (min-width: 640px) { .cols { grid-template-columns: 1fr 1fr 1fr 1fr; } .cols.two { grid-template-columns: 1fr 1fr 1fr; } .cols.four { grid-template-columns: 1fr 1fr 1fr 1fr; } main { max-width: 980px; } /* 【混ぜる印・wr-lv】Lv の列で 1 つ増えた */ .card { max-width: 520px; margin: 0 auto; } }
+  @media (min-width: 640px) { .cols { grid-template-columns: 1fr 1fr 1fr 1fr; } .cols.two { grid-template-columns: 1fr 1fr 1fr; } .cols.four { grid-template-columns: 1fr 1fr 1fr 1fr 1fr; } /* 【混ぜる印・rank-dmg2-1128】5 欄 */ main { max-width: 980px; } /* 【混ぜる印・wr-lv】Lv の列で 1 つ増えた */ .card { max-width: 520px; margin: 0 auto; } }
 </style>
 </head>
 <body>
@@ -100,6 +100,7 @@
     <div class="col"><h3 data-t="colL"></h3><ol id="lL"></ol></div><!-- 【混ぜる印・wr-lv】 -->
   </div>
   <div class="cols four" id="cols2"><!-- 【混ぜる印・rank-more】役割の 4 欄 -->
+    <div class="col"><h3 data-t="colG"></h3><p class="rs" data-t="subG"></p><ol id="lG"></ol></div><!-- 【混ぜる印・rank-dmg2-1128】1 試合の合計 -->
     <div class="col"><h3 data-t="colD"></h3><p class="rs" data-t="subD"></p><ol id="lD"></ol></div>
     <div class="col"><h3 data-t="colS"></h3><p class="rs" data-t="subS"></p><ol id="lS"></ol></div>
     <div class="col"><h3 data-t="colR"></h3><p class="rs" data-t="subR"></p><ol id="lR"></ol></div>
@@ -113,7 +114,7 @@ const T = {
   ja: { name: "日本語", title: "世界ランキング", sub: "セレマジ（Celestine Magic）の記録を送るページ",
     ready: "コードと名前は入っています。下のボタンを押すだけで送れます。", codeLabel: "ワールドに出たコード", codeHint: "ワールドの「世界ランキング」の板で「記録を送る」を押すと、14 文字のコードが出ます（前に出た 12 文字のコードもそのまま使えます）。ハイフンは無くても大丈夫です。",
     nameLabel: "あなたの名前（VRChat の表示名）", nameHint: "板のコードの下に出ている名前と同じに打ってください（大文字・小文字は区別しません）。",
-    send: "記録を送る", sending: "送っています…", now: "いまの世界ランキング", colN: "耐久Wave", colH: "耐久Wave（Hard）", colB: "ボスバトル", colL: "Lv", colD: "ダメージ", colS: "シールド", colR: "回復", colA: "ヘイト", subD: "1秒の最高", subS: "1回で防いだ合計", subR: "1回で仲間を癒した合計", subA: "1回で引きつけた合計（2人以上）",
+    send: "記録を送る", sending: "送っています…", now: "いまの世界ランキング", colN: "耐久Wave", colH: "耐久Wave（Hard）", colB: "ボスバトル", colL: "Lv", colD: "バースト", colG: "ダメージ", colS: "シールド", colR: "回復", colA: "ヘイト", subD: "1秒の最高", subG: "1試合の合計", subS: "1試合で防いだ合計", subR: "1試合で仲間を癒した合計", subA: "2人以上の1試合で引きつけた合計",
     none: "まだ記録がありません", foot: "ワールドの板には 10〜20 分ほどで出ます（入り直すと読み直します）。\n同じ名前は、いちばん良い記録だけが残ります。",
     ok: "送れました！", same: "受け取りました（今までの記録のほうが上なので、順位は変わりません）。", place: (k, p) => k + " " + p + " 位",
     hideLabel: "名前を伏せる", hideHint: "板には「名もなき魔法使い」と出ます。順位と記録はそのまま残ります。", hidden: "名もなき魔法使い", mine: "あなたの記録: ", hidNote: "名前は伏せて出しています。", hidLater: "名前を出すのは、1 時間ほどおいてからもう一度送ってください（それまでは伏せたままです）。",
@@ -121,7 +122,7 @@ const T = {
   ko: { name: "한국어", title: "월드 랭킹", sub: "셀레마지(Celestine Magic) 기록을 보내는 페이지",
     ready: "코드와 이름이 이미 들어 있어요. 아래 버튼만 누르면 보내져요.", codeLabel: "월드에 나온 코드", codeHint: "월드의 「월드 랭킹」 보드에서 「기록 보내기」를 누르면 14자 코드가 나옵니다 (전에 나온 12자 코드도 그대로 쓸 수 있어요). 하이픈은 없어도 괜찮아요.",
     nameLabel: "이름 (VRChat 표시 이름)", nameHint: "보드의 코드 아래에 나온 이름과 똑같이 입력해 주세요 (대소문자는 구분하지 않아요).",
-    send: "기록 보내기", sending: "보내는 중…", now: "현재 월드 랭킹", colN: "내구 Wave", colH: "내구 Wave (Hard)", colB: "보스 배틀", colL: "Lv", colD: "대미지", colS: "실드", colR: "회복", colA: "어그로", subD: "1초 최고", subS: "한 판에 막은 합계", subR: "한 판에 동료를 치유한 합계", subA: "한 판에 끈 어그로 합계 (2명 이상)",
+    send: "기록 보내기", sending: "보내는 중…", now: "현재 월드 랭킹", colN: "내구 Wave", colH: "내구 Wave (Hard)", colB: "보스 배틀", colL: "Lv", colD: "버스트", colG: "대미지", colS: "실드", colR: "회복", colA: "어그로", subD: "1초 최고", subG: "한 판 합계", subS: "한 판에 막은 합계", subR: "한 판에 동료를 치유한 합계", subA: "2명 이상인 한 판에 끈 어그로 합계",
     none: "아직 기록이 없습니다", foot: "월드 보드에는 10~20분 정도 뒤에 반영돼요 (다시 들어오면 새로 읽어요).\n같은 이름은 가장 좋은 기록만 남아요.",
     ok: "보냈어요!", same: "받았어요 (이전 기록이 더 높아서 순위는 그대로예요).", place: (k, p) => k + " " + p + "위",
     hideLabel: "이름 숨기기", hideHint: "보드에는 「이름 없는 마법사」로 나와요. 순위와 기록은 그대로 남아요.", hidden: "이름 없는 마법사", mine: "내 기록: ", hidNote: "이름은 숨겨서 보여 주고 있어요.", hidLater: "이름을 다시 보이게 하려면 1시간쯤 뒤에 다시 보내 주세요 (그때까지는 숨겨진 채로 있어요).",
@@ -129,7 +130,7 @@ const T = {
   en: { name: "English", title: "World Ranking", sub: "Send your Celestine Magic records",
     ready: "Your code and name are already filled in. Just press the button below.", codeLabel: "Code from the world", codeHint: "Press \"Send records\" on the World Ranking board in the world to get a 14-character code (older 12-character codes still work). Hyphens are optional.",
     nameLabel: "Your name (VRChat display name)", nameHint: "Type it exactly as shown under the code on the board (upper/lower case doesn't matter).",
-    send: "Send records", sending: "Sending…", now: "Current world ranking", colN: "Endless Wave", colH: "Endless Wave (Hard)", colB: "Boss Battle", colL: "Lv", colD: "Damage", colS: "Shield", colR: "Healing", colA: "Aggro", subD: "Best in 1 sec", subS: "Blocked in one run", subR: "Healed allies in one run", subA: "Aggro drawn in one run (2+ players)",
+    send: "Send records", sending: "Sending…", now: "Current world ranking", colN: "Endless Wave", colH: "Endless Wave (Hard)", colB: "Boss Battle", colL: "Lv", colD: "Burst", colG: "Damage", colS: "Shield", colR: "Healing", colA: "Aggro", subD: "Best in 1 sec", subG: "Total in one match", subS: "Blocked in one match", subR: "Healed allies in one match", subA: "Aggro drawn in a match of 2+",
     none: "No records yet", foot: "It shows on the board in the world in about 10–20 minutes (rejoin to reload).\nOnly your best record per name is kept.",
     ok: "Sent!", same: "Received (your earlier records are higher, so your place stays the same).", place: (k, p) => k + " #" + p,
     hideLabel: "Hide my name", hideHint: "The board shows \"Nameless Mage\" instead. Your place and record stay the same.", hidden: "Nameless Mage", mine: "Your record: ", hidNote: "Your name is hidden.", hidLater: "To show your name again, send once more in about an hour (it stays hidden until then).",
@@ -137,7 +138,7 @@ const T = {
   zh: { name: "繁體中文", title: "世界排行榜", sub: "傳送 Celestine Magic 紀錄的頁面",
     ready: "代碼和名字已經填好了。只要按下面的按鈕就能傳送。", codeLabel: "世界裡顯示的代碼", codeHint: "在世界裡的「世界排行榜」看板按下「傳送紀錄」，就會出現 14 個字的代碼（之前的 12 個字代碼也能照常使用）。可以不輸入連字號。",
     nameLabel: "你的名字（VRChat 顯示名稱）", nameHint: "請照看板上代碼下方顯示的名字輸入（不分大小寫）。",
-    send: "傳送紀錄", sending: "傳送中…", now: "目前的世界排行榜", colN: "耐久 Wave", colH: "耐久 Wave（Hard）", colB: "Boss 戰", colL: "Lv", colD: "傷害", colS: "護盾", colR: "治療", colA: "仇恨", subD: "1秒內最高", subS: "一場擋下的總量", subR: "一場治療隊友的總量", subA: "一場吸引的仇恨總量（2人以上）",
+    send: "傳送紀錄", sending: "傳送中…", now: "目前的世界排行榜", colN: "耐久 Wave", colH: "耐久 Wave（Hard）", colB: "Boss 戰", colL: "Lv", colD: "爆發", colG: "傷害", colS: "護盾", colR: "治療", colA: "仇恨", subD: "1秒內最高", subG: "一場的總量", subS: "一場擋下的總量", subR: "一場治療隊友的總量", subA: "2人以上時一場吸引的仇恨總量",
     none: "尚無紀錄", foot: "大約 10～20 分鐘後會出現在世界裡的看板上（重新進入就會重新讀取）。\n同一個名字只保留最好的紀錄。",
     ok: "傳送成功！", same: "已收到（之前的紀錄比較高，所以名次不變）。", place: (k, p) => k + " 第 " + p + " 名",
     hideLabel: "隱藏名字", hideHint: "看板上會顯示為「無名的魔法師」。名次和紀錄不會改變。", hidden: "無名的魔法師", mine: "你的紀錄：", hidNote: "名字已隱藏。", hidLater: "想再顯示名字的話，請過大約 1 小時後再傳送一次（在那之前會保持隱藏）。",
@@ -162,7 +163,7 @@ function list() {
   const t = T[lang];
   const boss = !!(last && last.boss); // ボスバトルを閉じている間は列を出さない（受け取り口の BOSS_OPEN）
   document.getElementById("cB").hidden = !boss; document.getElementById("cols").classList.toggle("two", !boss);
-  for (const [k, id] of [["n", "lN"], ["h", "lH"], ["b", "lB"], ["l", "lL"], ["d", "lD"], ["s", "lS"], ["r", "lR"], ["a", "lA"]]) { // 【混ぜる印・rank-more】d s r a // 【混ぜる印・wr-lv】l
+  for (const [k, id] of [["n", "lN"], ["h", "lH"], ["b", "lB"], ["l", "lL"], ["d", "lD"], ["g", "lG"], ["s", "lS"], ["r", "lR"], ["a", "lA"]]) { // 【混ぜる印・rank-more】d s r a // 【混ぜる印・wr-lv】l
     const ol = document.getElementById(id); ol.innerHTML = "";
     const rows = last && last.top ? last.top[k] : [];
     if (!rows || !rows.length) { const d = document.createElement("li"); d.className = "none"; d.textContent = last ? t.none : "…"; ol.appendChild(d); continue; }
@@ -170,7 +171,7 @@ function list() {
       const me = myPlace ? myPlace[k] === i + 1 : !r.hid && mine && key(r.name) === mine; // 【混ぜる印・hide-name】
       const li = document.createElement("li"); if (me) li.className = "me";
       const a = document.createElement("span"); a.className = r.hid ? "nm hid" : "nm"; a.textContent = (i + 1) + ". " + (r.hid ? t.hidden : r.name);
-      const b = document.createElement("span"); b.className = "v"; b.textContent = "dsra".includes(k) ? Number(r.v).toLocaleString("en-US") : (k === "b" || k === "l" ? "Lv " : "Wave ") + r.v; // 【混ぜる印・wr-lv】
+      const b = document.createElement("span"); b.className = "v"; b.textContent = "dsrag".includes(k) ? Number(r.v).toLocaleString("en-US") : (k === "b" || k === "l" ? "Lv " : "Wave ") + r.v; // 【混ぜる印・wr-lv】
       li.append(a, b); ol.appendChild(li);
     });
   }
@@ -217,7 +218,7 @@ document.getElementById("f").addEventListener("submit", async (ev) => {
       if (j.place.h) parts.push(t.place(t.colH, j.place.h));
       if (j.place.b && last && last.boss) parts.push(t.place(t.colB, j.place.b));
       if (j.place.l) parts.push(t.place(t.colL, j.place.l)); // 【混ぜる印・wr-lv】
-      for (const [k, c] of [["d", "colD"], ["s", "colS"], ["r", "colR"], ["a", "colA"]]) if (j.place[k]) parts.push(t.place(t[c], j.place[k])); // 【混ぜる印・rank-more】
+      for (const [k, c] of [["g", "colG"], ["d", "colD"], ["s", "colS"], ["r", "colR"], ["a", "colA"]]) if (j.place[k]) parts.push(t.place(t[c], j.place[k])); // 【混ぜる印・rank-more】
       let note = ""; // 【混ぜる印・hide-name】
       if (j.hid === 1) note = "\n" + (unhideRefused ? t.hidLater : t.hidNote);
       msg.className = "ok"; msg.textContent = (j.up ? t.ok : t.same) + (parts.length ? "\n" + t.mine + parts.join(" / ") : "") + note;
