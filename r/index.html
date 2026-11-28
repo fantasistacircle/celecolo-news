@@ -171,10 +171,17 @@ function list() {
       const me = myPlace ? myPlace[k] === i + 1 : !r.hid && mine && key(r.name) === mine; // 【混ぜる印・hide-name】
       const li = document.createElement("li"); if (me) li.className = "me";
       const a = document.createElement("span"); a.className = r.hid ? "nm hid" : "nm"; a.textContent = (i + 1) + ". " + (r.hid ? t.hidden : r.name);
-      const b = document.createElement("span"); b.className = "v"; b.textContent = "dsrag".includes(k) ? Number(r.v).toLocaleString("en-US") : (k === "b" || k === "l" ? "Lv " : "Wave ") + r.v; // 【混ぜる印・wr-lv】
+      const b = document.createElement("span"); b.className = "v"; b.textContent = "dsrag".includes(k) ? colNum(r.v, rows[0].v) : (k === "b" || k === "l" ? "Lv " : "Wave ") + r.v; // 【混ぜる印・wr-lv】
       li.append(a, b); ol.appendChild(li);
     });
   }
+}
+// 【混ぜる印・rank-dmg2-1128】1 つの列の中は書き方をそろえる（ワールドの CelestineWorldRank.BigNumAs と同じ）: 列の 1 位が 1,000 万以上なら 1 万以上は整数の万（English は M）・1 万未満はそのままの数。そうでなければ全部カンマ
+function colNum(v, top) {
+  v = Number(v); const c = (x) => x.toLocaleString("en-US");
+  if (Number(top) < 10000000) return c(v);
+  const unit = lang === "en" ? 1000000 : 10000, u = lang === "en" ? "M" : lang === "ko" ? "만" : lang === "zh" ? "萬" : "万";
+  return v < unit ? c(v) : Math.floor(v / unit) + u;
 }
 function key(s) { return String(s).replace(/[\s　]/g, "").replace(/[A-Z]/g, (c) => c.toLowerCase()); }
 async function load() {
