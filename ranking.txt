@@ -1,5 +1,6 @@
 celecolo-rank 1
-t 1795938445
+t 1795941289
+N	234	__zumi
 N	229	名もなき魔法使い	1
 N	227	うにゃ㌠
 N	222	私は水の中です
@@ -9,7 +10,6 @@ N	213	aokudrop
 N	213	白狐の嫁入り
 N	213	Wíllíam
 N	213	Lorzen
-N	213	LonelyGilly
 H	126	ウール105
 H	125	えあ-ですよ
 H	125	Nagomi-なごみ-
@@ -21,7 +21,7 @@ H	110	yuuto0410
 H	110	aokudrop
 H	106	circle___
 L	94	Okazaki・楽
-L	77	＊アルフィン＊
+L	78	＊アルフィン＊
 L	74	しゃる-sharuJP
 L	74	ウール105
 L	69	うにゃ㌠
@@ -38,8 +38,8 @@ D	999999	Nagomi-なごみ-
 D	999999	S3roRin
 D	999999	私は水の中です
 D	999999	ウール105
-D	999999	うにゃ㌠
 D	999999	sakuto251
+D	999999	うにゃ㌠
 S	405161	Nagomi-なごみ-
 S	209334	S3roRin
 S	196146	tazunora
@@ -73,13 +73,13 @@ A	23938	こっこさん
 g	10547239117	名もなき魔法使い	1
 g	1925588348	tazunora
 g	427461449	THEE
+g	65392077	__zumi
 g	63593906	まーsan
 g	37024220	私は水の中です
 g	14080272	sakuto251
 g	13557283	Lorzen
 g	12548200	ーどらー
 g	10526214	かゆさん
-g	7299041	Nagomi-なごみ-
 d	101266280	名もなき魔法使い	1
 d	39002872	tazunora
 d	37941828	Okazaki・楽
@@ -88,8 +88,8 @@ d	16629145	Nagomi-なごみ-
 d	14619921	S3roRin
 d	14424609	私は水の中です
 d	14227025	ウール105
+d	10707988	sakuto251
 d	9980213	うにゃ㌠
-d	9246975	sakuto251
 s	405161	Nagomi-なごみ-
 s	209334	S3roRin
 s	196146	tazunora
