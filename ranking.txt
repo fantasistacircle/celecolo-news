@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795910112
+t 1795912727
 N	213	aokudrop
 N	213	白狐の嫁入り
 N	213	Wíllíam
@@ -24,7 +24,7 @@ L	92	Okazaki・楽
 L	78	NightarkShiny
 L	73	しゃる-sharuJP
 L	72	＊アルフィン＊
-L	70	ウール105
+L	71	ウール105
 L	69	うにゃ㌠
 L	69	yuuto0410
 L	65	Einhard660
