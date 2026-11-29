@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795987396
+t 1795990712
 N	249	__zumi
 N	249	tazunora
 N	249	Okazaki・楽
@@ -23,13 +23,13 @@ H	123	kai_columbina
 L	97	Okazaki・楽
 L	87	＊アルフィン＊
 L	81	しゃる-sharuJP
-L	77	ウール105
+L	79	ウール105
 L	76	S3roRin
 L	75	Nagomi-なごみ-
 L	74	yuuto0410
 L	73	喵喵~Nekochi
 L	71	うにゃ㌠
-L	70	tazunora
+L	71	Lorzen
 D	999999	名もなき魔法使い	1
 D	999999	niezheti
 D	999999	ウール105
@@ -77,7 +77,7 @@ g	2970681520	うにゃ㌠
 g	2451163562	niezheti
 g	1790780974	Wíllíam
 g	1413005782	THEE
-g	714871646	ウール105
+g	1023447548	ウール105
 g	590376703	aokudrop
 g	473331059	yuuto0410
 d	267965216	名もなき魔法使い	1
