@@ -28,24 +28,11 @@ Update: Nov 28, 2026 (2)
 ・The wand-calling line spell now works more reliably
 ・Dragon Breath and Sea the sky cards show MP cost clearly
 
-Update: Nov 28, 2026
-・Air Dash is now called "Air Slide". Draw the line longer to go farther. You now keep some momentum after the dash
-・The shop now sells "Old Notes" (right of the spellbook shelf): clues to where spells are written
-・Wands you own now show "Owned" in the shop instead of a price
-・Added a "Support the creator (BOOTH)" board next to the boards in the plaza
-・The Settings window is now split into Performance, Auras, Sky and Other
-・You can choose the sky: Match real time, Morning, Day, Dusk or Night (default: Match real time. The old sky is Dusk)
-・Turn on "Move HP/MP panel" in Settings to move the HP/MP display while the menu is open
-・World Ranking: added Damage, Shield, Healing and Aggro columns
-・Auto Heal now fires like Heal. Hit someone to turn it ON/OFF for them; downed allies are revived with it ON. It uses MP for the HP it heals
-・MP now recovers at 70% speed while Issen or Do-Re-Mi Rondo is out
-・Thunderfall and Tornado now show an aim line and ring (only on your screen)
-・Love Beam now shows an aim line while charging and firing, and hits the person the line points at
-・Sea the sky: card numbers match your MP, the whale hits farther, and casts no longer erase each other
-・Removed the damage cap per hit. Damage numbers no longer stop at 99999
-・Endurance Wave: enemy attacks are easier to see in bright places
-・Fixed: the "Stage 1" title no longer appears when you start Endurance Wave
-・Fixed: the notice board stays where you drop it
+■Upcoming
+・Review of the performance settings
+・Bug fixes, balance changes and more
+・More spells
+・Choose your wand's look (whatever wand you hold, change it to the look of a wand you own or one placed in the world)
 
 [ko]
 업데이트: 2026년 11월 29일
