@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795985463
+t 1795987396
 N	249	__zumi
 N	249	tazunora
 N	249	Okazaki・楽
@@ -26,8 +26,8 @@ L	81	しゃる-sharuJP
 L	77	ウール105
 L	76	S3roRin
 L	75	Nagomi-なごみ-
+L	74	yuuto0410
 L	73	喵喵~Nekochi
-L	73	yuuto0410
 L	71	うにゃ㌠
 L	70	tazunora
 D	999999	名もなき魔法使い	1
