@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795920195
+t 1795922883
 N	213	aokudrop
 N	213	白狐の嫁入り
 N	213	Wíllíam
@@ -20,13 +20,13 @@ H	110	tazunora
 H	110	yuuto0410
 H	110	aokudrop
 H	106	circle___
-L	93	Okazaki・楽
+L	94	Okazaki・楽
 L	74	しゃる-sharuJP
 L	74	ウール105
 L	73	＊アルフィン＊
 L	69	うにゃ㌠
 L	69	yuuto0410
-L	66	tazunora
+L	67	tazunora
 L	65	Einhard660
 L	65	Lorzen
 L	64	S3roRin
@@ -71,7 +71,7 @@ A	31241	えあ-ですよ
 A	25984	mukibutu
 A	23938	こっこさん
 d	37941828	Okazaki・楽
-d	30312348	tazunora
+d	32659548	tazunora
 d	22198204	しゃる-sharuJP
 d	16629145	Nagomi-なごみ-
 d	14619921	S3roRin
