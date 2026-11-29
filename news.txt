@@ -47,11 +47,6 @@ Update: Nov 28, 2026
 ・Fixed: the "Stage 1" title no longer appears when you start Endurance Wave
 ・Fixed: the notice board stays where you drop it
 
-■Coming soon
-・Rework of the performance (lighter) settings
-・Bug fixes and balance adjustments
-・More spells
-・Choose your wand's look from wands you own or ones placed in the world
 [ko]
 업데이트: 2026년 11월 29일
 ・마법 밸런스를 조정했습니다
