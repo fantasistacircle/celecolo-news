@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795927540
+t 1795930611
 N	213	aokudrop
 N	213	白狐の嫁入り
 N	213	Wíllíam
@@ -9,7 +9,7 @@ N	213	LonelyGilly
 N	213	tazunora
 N	213	THEE
 N	212	ウール105
-N	200	Okazaki・楽
+N	203	まーsan
 H	126	ウール105
 H	125	えあ-ですよ
 H	125	Nagomi-なごみ-
@@ -70,9 +70,12 @@ A	32735	神威_H1majin
 A	31241	えあ-ですよ
 A	25984	mukibutu
 A	23938	こっこさん
+g	37618665	まーsan
+g	12548200	ーどらー
 g	10526214	かゆさん
 g	7299041	Nagomi-なごみ-
 g	951415	mira777
+g	602515	名もなき魔法使い	1
 d	37941828	Okazaki・楽
 d	32659548	tazunora
 d	22198204	しゃる-sharuJP
