@@ -29,6 +29,7 @@ Update: Nov 28, 2026 (2)
 ・Dragon Breath and Sea the sky cards show MP cost clearly
 
 ■Upcoming
+・Achievements
 ・Review of the performance settings
 ・Bug fixes, balance changes and more
 ・More spells
@@ -99,6 +100,7 @@ Update: Nov 28, 2026 (2)
 ・안내 보드: 긴 글이 잘리지 않고, 마우스 휠로 3줄씩 움직입니다
 
 ■업데이트 예정
+・업적 요소 도입
 ・경량화 설정 재검토
 ・버그 수정・밸런스 조정 등
 ・마법 추가
@@ -168,6 +170,7 @@ Update: Nov 28, 2026 (2)
 ・お知らせの板: 長い文が切れないようにし、マウスのホイールで 3 行ずつ動くようにしました
 
 ■更新予定
+・実績要素の導入
 ・軽量化設定の見直し
 ・不具合修正・バランス調整等
 ・魔法の追加
