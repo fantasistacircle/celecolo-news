@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796064506
+t 1796068595
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -7,9 +7,9 @@ N	303	安室はると
 N	274	しゃる-sharuJP
 N	273	FaoraRest
 N	267	白狐の嫁入り
+N	261	Okazaki・楽
 N	259	ウール105
 N	253	幽蓝晶crystal
-N	251	Rsk_bk
 H	154	ウール105
 H	149	kai_columbina
 H	132	THEE
@@ -20,16 +20,16 @@ H	131	Rsk_bk
 H	130	夏咲 咏
 H	127	mukibutu
 H	125	えあ-ですよ
-L	100	Okazaki・楽
-L	94	＊アルフィン＊
+L	104	Okazaki・楽
+L	95	＊アルフィン＊
 L	86	tazunora
+L	86	Lorzen
 L	84	しゃる-sharuJP
 L	84	S3roRin
-L	84	Lorzen
-L	83	Wíllíam
+L	84	Wíllíam
 L	81	ウール105
+L	80	aokudrop
 L	79	Nagomi-なごみ-
-L	78	yuuto0410
 D	999999	niezheti
 D	999999	tazunora
 D	999999	aokudrop
@@ -49,7 +49,7 @@ S	200893	nyannyako
 S	200141	うにゃ㌠
 S	183746	えあ-ですよ
 S	172003	私は水の中です
-S	159933	白狐の嫁入り
+S	160427	aokudrop
 R	241065	tazunora
 R	155188	ウール105
 R	138873	S3roRin
@@ -79,7 +79,7 @@ g	6764851663	FaoraRest
 g	4490772387	しゃる-sharuJP
 g	3849379133	__zumi
 g	2970681520	うにゃ㌠
-g	1546058087	幽蓝晶crystal
+g	2531966872	Okazaki・楽
 d	2311151872	niezheti
 d	582770048	tazunora
 d	369920128	aokudrop
@@ -99,7 +99,7 @@ s	200893	nyannyako
 s	200141	うにゃ㌠
 s	183746	えあ-ですよ
 s	172003	私は水の中です
-s	159933	白狐の嫁入り
+s	160427	aokudrop
 r	241065	tazunora
 r	155188	ウール105
 r	138873	S3roRin
