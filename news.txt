@@ -15,7 +15,7 @@ Update: Nov 30, 2026
 ・Try element combos (2x) on the training dummy
 ・Damage by spell: choose Hide / Me / All for the in-match table in Settings. The table shows briefly when you switch it
 ・New settings: "Others' magic range" slider, SFX volume, and "Hear far-away voices" (OFF by default). BGM volume is now saved
-・Wand Look: you can also pick the 20 wands placed in the plaza
+・You can now choose how your wand looks from "Wand Look" in the menu (including the 20 wands placed in the plaza)
 ・Spirit Altar: new aura "Max HP". Choose how training cards are laid out: "2 Rows" or "Normal"
 ・Fixed getting EXP while outside the arena
 ・Fixed boss attacks reaching outside the arena
@@ -65,7 +65,7 @@ Update: Nov 28, 2026 (3)
 ・훈련 인형으로 속성 조합(2배)을 시험할 수 있습니다
 ・기술별 대미지 표: 경기 중 표시를 설정에서 「숨김／나／전원」 중에서 고를 수 있습니다. 켜고 끌 때 표가 잠깐 나옵니다
 ・설정에 「다른 사람 마법 보는 거리」(슬라이더)・「효과음」 음량・「멀리 있는 목소리도 듣기」(처음은 OFF)를 추가했습니다. BGM 음량을 기억합니다
-・지팡이 모습에서 광장에 놓인 지팡이 20개도 고를 수 있습니다
+・메뉴의 「지팡이 모습」에서 들고 있는 지팡이의 모습을 고를 수 있게 되었습니다 (광장에 놓인 지팡이 20개도 고를 수 있습니다)
 ・정령의 제단: 오라에 「최대 HP」를 추가했습니다. 단련 카드의 배치를 「2줄」「보통」 중에서 고를 수 있습니다
 ・투기장 밖에 있어도 경험치가 들어오던 문제를 고쳤습니다
 ・투기장 밖까지 보스의 공격이 닿던 문제를 고쳤습니다
@@ -156,7 +156,7 @@ Update: Nov 28, 2026 (3)
 ・訓練人形で、属性の組み合わせ（2 倍）を試せます
 ・技ごとのダメージ表: 試合中の表示を設定で「非表示／自分／全員」から選べます。ON/OFF した時に少しだけ表が出ます
 ・設定に「ほかの人の魔法を見る距離」（つまみ）・「効果音」の音量・「遠くの声も聞こえる」（最初は OFF）を足しました。BGM の音量を覚えるようにしました
-・杖の見た目で、広場に置いてある杖 20 本も選べます
+・メニューの「杖の見た目」で、持つ杖の見た目を選べるようになりました（広場に置いてある杖 20 本も選べます）
 ・精霊の祭壇: オーラに「最大HP」を足しました。鍛錬の札の並べ方を「2行」「普通」から選べます
 ・闘技場の外にいても EXP が入っていた不具合を直しました
 ・闘技場の外までボスの攻撃が届いていた不具合を直しました
