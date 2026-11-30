@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1796050367
+t 1796053841
+N	350	tazunora
 N	313	__zumi
 N	274	しゃる-sharuJP
 N	273	FaoraRest
 N	267	白狐の嫁入り
 N	259	ウール105
 N	253	幽蓝晶crystal
-N	249	tazunora
+N	251	Rsk_bk
 N	249	Okazaki・楽
 N	249	私は水の中です
-N	249	aokudrop
 H	154	ウール105
 H	149	kai_columbina
 H	132	THEE
@@ -22,14 +22,15 @@ H	127	mukibutu
 H	125	えあ-ですよ
 L	100	Okazaki・楽
 L	90	＊アルフィン＊
+L	85	tazunora
 L	84	しゃる-sharuJP
+L	84	S3roRin
 L	82	Lorzen
-L	82	S3roRin
 L	81	ウール105
 L	79	Nagomi-なごみ-
 L	77	yuuto0410
 L	75	Wíllíam
-L	73	喵喵~Nekochi
+D	999999	tazunora
 D	999999	名もなき魔法使い	1
 D	999999	FaoraRest
 D	999999	yuuto0410
@@ -39,7 +40,6 @@ D	999999	白狐の嫁入り
 D	999999	しゃる-sharuJP
 D	999999	Okazaki・楽
 D	999999	幽蓝晶crystal
-D	999999	tazunora
 S	405161	Nagomi-なごみ-
 S	305914	ʚあやなɞ
 S	276319	しゃる-sharuJP
@@ -50,7 +50,7 @@ S	200141	うにゃ㌠
 S	183746	えあ-ですよ
 S	172003	私は水の中です
 S	153740	sakuto251
-R	186886	tazunora
+R	241065	tazunora
 R	155188	ウール105
 R	138873	S3roRin
 R	121481	Rurukia
@@ -60,9 +60,9 @@ R	106661	白狐の嫁入り
 R	103535	名もなき魔法使い	1
 R	103461	Rsk_bk
 R	96549	しゃる-sharuJP
+A	84445	tazunora
 A	80085	ʚあやなɞ
 A	64538	__zumi
-A	58271	tazunora
 A	57548	S3roRin
 A	48848	nyannyako
 A	43893	すかい_zZ
@@ -70,7 +70,7 @@ A	43882	sakuto251
 A	41401	私は水の中です
 A	37625	FaoraRest
 A	33840	THEE
-g	22118474241	tazunora
+g	155875099837	tazunora
 g	15126186566	名もなき魔法使い	1
 g	6764851663	FaoraRest
 g	4490772387	しゃる-sharuJP
@@ -80,6 +80,7 @@ g	2451163562	niezheti
 g	1790780974	Wíllíam
 g	1546058087	幽蓝晶crystal
 g	1413005782	THEE
+d	582770048	tazunora
 d	267965216	名もなき魔法使い	1
 d	227824016	FaoraRest
 d	194300288	yuuto0410
@@ -89,7 +90,6 @@ d	108560496	白狐の嫁入り
 d	106179320	しゃる-sharuJP
 d	83885752	Okazaki・楽
 d	71948744	幽蓝晶crystal
-d	58423032	tazunora
 s	405161	Nagomi-なごみ-
 s	305914	ʚあやなɞ
 s	276319	しゃる-sharuJP
@@ -100,7 +100,7 @@ s	200141	うにゃ㌠
 s	183746	えあ-ですよ
 s	172003	私は水の中です
 s	153740	sakuto251
-r	186886	tazunora
+r	241065	tazunora
 r	155188	ウール105
 r	138873	S3roRin
 r	121481	Rurukia
@@ -110,9 +110,9 @@ r	106661	白狐の嫁入り
 r	103535	名もなき魔法使い	1
 r	103461	Rsk_bk
 r	96549	しゃる-sharuJP
+a	84445	tazunora
 a	80085	ʚあやなɞ
 a	64538	__zumi
-a	58271	tazunora
 a	57548	S3roRin
 a	48848	nyannyako
 a	43893	すかい_zZ
