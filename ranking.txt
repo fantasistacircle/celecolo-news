@@ -1,16 +1,17 @@
 celecolo-rank 1
-t 1796046582
+t 1796050367
+N	313	__zumi
 N	274	しゃる-sharuJP
 N	273	FaoraRest
 N	267	白狐の嫁入り
 N	259	ウール105
-N	257	__zumi
+N	253	幽蓝晶crystal
 N	249	tazunora
 N	249	Okazaki・楽
 N	249	私は水の中です
 N	249	aokudrop
-N	249	うにゃ㌠
 H	154	ウール105
+H	149	kai_columbina
 H	132	THEE
 H	132	Wíllíam
 H	132	Stella_ステラ
@@ -19,13 +20,12 @@ H	131	Rsk_bk
 H	130	夏咲 咏
 H	127	mukibutu
 H	125	えあ-ですよ
-H	125	Nagomi-なごみ-
 L	100	Okazaki・楽
-L	89	＊アルフィン＊
-L	83	しゃる-sharuJP
+L	90	＊アルフィン＊
+L	84	しゃる-sharuJP
+L	82	Lorzen
+L	82	S3roRin
 L	81	ウール105
-L	80	Lorzen
-L	79	S3roRin
 L	79	Nagomi-なごみ-
 L	77	yuuto0410
 L	75	Wíllíam
@@ -61,6 +61,7 @@ R	103535	名もなき魔法使い	1
 R	103461	Rsk_bk
 R	96549	しゃる-sharuJP
 A	80085	ʚあやなɞ
+A	64538	__zumi
 A	58271	tazunora
 A	57548	S3roRin
 A	48848	nyannyako
@@ -69,16 +70,15 @@ A	43882	sakuto251
 A	41401	私は水の中です
 A	37625	FaoraRest
 A	33840	THEE
-A	32735	神威_H1majin
 g	22118474241	tazunora
 g	15126186566	名もなき魔法使い	1
 g	6764851663	FaoraRest
 g	4490772387	しゃる-sharuJP
+g	3849379133	__zumi
 g	2970681520	うにゃ㌠
-g	2564264493	__zumi
 g	2451163562	niezheti
 g	1790780974	Wíllíam
-g	1485361070	幽蓝晶crystal
+g	1546058087	幽蓝晶crystal
 g	1413005782	THEE
 d	267965216	名もなき魔法使い	1
 d	227824016	FaoraRest
@@ -111,6 +111,7 @@ r	103535	名もなき魔法使い	1
 r	103461	Rsk_bk
 r	96549	しゃる-sharuJP
 a	80085	ʚあやなɞ
+a	64538	__zumi
 a	58271	tazunora
 a	57548	S3roRin
 a	48848	nyannyako
@@ -119,4 +120,3 @@ a	43882	sakuto251
 a	41401	私は水の中です
 a	37625	FaoraRest
 a	33840	THEE
-a	32735	神威_H1majin
