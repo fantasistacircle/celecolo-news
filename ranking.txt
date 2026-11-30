@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795994741
+t 1795999448
 N	249	__zumi
 N	249	tazunora
 N	249	Okazaki・楽
@@ -24,10 +24,10 @@ L	98	Okazaki・楽
 L	87	＊アルフィン＊
 L	81	しゃる-sharuJP
 L	80	ウール105
+L	77	Lorzen
 L	76	S3roRin
 L	75	Nagomi-なごみ-
 L	74	yuuto0410
-L	74	Lorzen
 L	73	喵喵~Nekochi
 L	71	うにゃ㌠
 D	999999	名もなき魔法使い	1
