@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796068595
+t 1796070713
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -20,10 +20,10 @@ H	131	Rsk_bk
 H	130	夏咲 咏
 H	127	mukibutu
 H	125	えあ-ですよ
-L	104	Okazaki・楽
-L	95	＊アルフィン＊
+L	105	Okazaki・楽
+L	96	＊アルフィン＊
+L	88	Lorzen
 L	86	tazunora
-L	86	Lorzen
 L	84	しゃる-sharuJP
 L	84	S3roRin
 L	84	Wíllíam
