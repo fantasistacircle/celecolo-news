@@ -1,28 +1,25 @@
 [en]
 【Bug notice (Dec 1)】
 ・Fixed the Night-Wing Knight (flying enemy) being far too tough. Damage now always lands normally, and its HP is about the same as other mid-sized enemies
+・The enemies that appear with the knight are also back to normal toughness
 ・Also fixed the Night-Wing Knight's position appearing to jump around
 
 Update: Dec 1, 2026
-・Fusion Beam and Sugar: when they connect, both players now see it on their own screen right away
-・Enemy HP bars now drop right when your attack hits (when the game was laggy, the numbers showed but the bar didn't move)
-・Fixed ground enemies sometimes appearing to snap back on other players' screens
-・Fixed Max MP and other stats sometimes not matching between the two players while in Sugar
+・Fixed online play where what you see could differ from player to player
 ・Fixed the shield number overlapping the HP number while a shield is up
-・"My Name Is――!" now hits the Spirit King even when cast from outside the barrier
+・Attacks from outside the barrier now hit every boss
 ・The news board and the new-version notice now support Chinese (Traditional)
-・HP/MP panel and damage table: while holding them, resize with the mouse wheel (VR: stick). The damage table shows a sample while you adjust it, and is a bit smaller by default
+・HP/MP panel and damage table: while holding them, resize with the mouse wheel (VR: stick)
 ・When "Hear far-away voices" is ON, you can now set the voice volume
 ・The Endless Wave result board now stays until the next match starts
-・"Wand Look": you can now set how your wand is twisted in your hand (PC: hold the wand and use the mouse wheel)
-・Wands bought in the shop can now be chosen in "Wand Look" too
+・"Wand Look": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 Update: Nov 30, 2026
 ・Spell balance adjustments
 　- Music spells and more: like other attack spells, they now grow stronger with Max MP (MP cost grows too)
 　- Issen: no more upkeep while active, so you can keep it out
 　- Snowman Summon: healing growth reduced
-　- Lumina Burst: power and MP cost now ramp up gently faster the longer you hold it (stronger power growth)
+　- Lumina Burst: power and MP cost now ramp up gradually faster the longer you hold it
 ・Added Achievements. Point at the stars in the plaza sky for details (if you've played before, your past records count all at once)
 ・New spellbook in the shop: "Area Shield". A dome of light protects allies inside. When anyone casts it inside, it stacks: stronger, wider, longer
 ・Up to Lv25, you get the GOLD and EXP for clearing a Wave even while down
@@ -31,12 +28,11 @@ Update: Nov 30, 2026
 ・Endurance Wave from Wave 100: the arena now widens in Hard instead of Normal (Normal no longer widens)
 ・Still Rift: enemies inside the space take 2x damage
 ・Try element combos (2x) on the training dummy
-・Damage by spell: choose Hide / Me / All for the in-match table in Settings. The table shows briefly when you switch it
-・New settings: "Others' magic range" slider, SFX volume, and "Hear far-away voices" (OFF by default). BGM volume is now saved
+・Damage by spell: choose Hide / Me / All for the in-match table in Settings
+・New settings: "Others' magic range", SFX volume, and "Hear far-away voices". BGM volume is now saved
 ・You can now choose how your wand looks from "Wand Look" in the menu (including the 20 wands placed in the plaza)
 ・Spirit Altar: new aura "Max HP". Choose how training cards are laid out: "2 Rows" or "Normal"
-・Fixed getting EXP while outside the arena
-・Fixed boss attacks reaching outside the arena
+・Fixed getting EXP and being hit by boss attacks while outside the arena
 ・Fixed spells sometimes not following the wand's direction on other players' screens
 ・Other small display fixes
 
@@ -48,21 +44,10 @@ Update: Nov 29, 2026
 ・Fusion Beam: also fuses when two players fire at each other
 ・Fixed the Clover card display
 
-Update: Nov 28, 2026 (3)
-・Big rework of enemy strength and Waves
-・The Wave sign changes color as enemies get stronger (Hard uses purples)
-・Choose battle and lobby BGM separately, also from the bottom of the menu
-・Snowman MP regen now reaches all allies
-・Stacked tornadoes: 2x, 4x, 8x power (stacking uses 1% of max MP per second)
-・Wet enemies take 2x Lightning damage; vine-tangled enemies take 2x Fire damage
-・New setting: "Lightest graphics"
-・The Wave result board shows everyone who took part
-・World Ranking: you can delete your own record (the manual send screen is gone)
-・Sea the sky lasts 5 seconds (same total damage)
-・Removed the caps on damage and other numbers
-
 ■Upcoming
 ・Normal: enemy attacks will no longer knock you far away (less VR motion sickness)
+・Hits will land anywhere on an enemy's visible body (bosses too)
+・Quick fixes to enemy strength without a world update, so bugs get fixed sooner
 ・Review of the performance settings
 ・Bug fixes, balance changes and more
 ・More spells
@@ -70,21 +55,18 @@ Update: Nov 28, 2026 (3)
 [ko]
 【버그 안내 (12/1)】
 ・밤날개 기사(하늘을 나는 적)가 지나치게 단단한 문제를 고쳤습니다. 대미지가 항상 정상적으로 들어가고, 체력도 다른 중간 크기의 적과 비슷해집니다
+・기사와 함께 나오는 적도 똑같이 보통 단단함으로 고쳤습니다
 ・밤날개 기사의 위치가 순간이동하듯 보이는 문제도 고쳤습니다
 
 업데이트: 2026년 12월 1일
-・퓨전 빔으로 합체했을 때와 커플이 되었을 때, 두 사람 모두 자기 화면에 바로 표시되도록 했습니다
-・적의 HP 바가 공격을 맞혔을 때 바로 줄어들도록 했습니다 (무거울 때 숫자만 나오고 바가 줄지 않던 문제)
-・지상의 적 위치가 다른 사람의 화면에서 가끔 되돌아가듯 보이던 문제를 고쳤습니다
-・커플 중 최대 MP 등이 두 사람 사이에서 어긋날 수 있던 문제를 고쳤습니다
+・온라인에서 사람마다 화면에 보이는 모습이 어긋나던 문제를 고쳤습니다
 ・실드를 펼쳤을 때 HP 숫자와 실드 숫자가 겹치던 문제를 고쳤습니다
-・「내 이름은――!」을 결계 밖에서 어둠의 영왕에게 쏴도 맞도록 했습니다
+・결계 밖에서 쏴도 모든 보스에게 맞도록 했습니다
 ・공지 게시판과 새 버전 알림이 중국어(번체)를 지원합니다
-・HP・MP 판과 대미지 표: 잡은 채로 휠(VR은 스틱)로 크기를 바꿀 수 있습니다. 대미지 표는 위치 조정 중에 견본이 나오고, 처음 크기를 조금 작게 했습니다
+・HP・MP 판과 대미지 표: 잡은 채로 휠(VR은 스틱)로 크기를 바꿀 수 있습니다
 ・「멀리 있는 목소리도 듣기」를 ON으로 하면 목소리 음량을 바꿀 수 있습니다
 ・내구 Wave의 결과 카드가 다음 경기가 시작될 때까지 남습니다
-・「지팡이 모습」에서 지팡이를 쥐는 비틀기 각도를 바꿀 수 있습니다 (PC는 지팡이를 든 채 마우스 휠)
-・상점에서 산 지팡이도 「지팡이 모습」에서 고를 수 있습니다
+・「지팡이 모습」에서 지팡이를 쥐는 비틀기 각도를 바꾸고(PC는 지팡이를 든 채 휠), 상점에서 산 지팡이도 고를 수 있습니다
 
 업데이트: 2026년 11월 30일
 ・마법 밸런스를 조정했습니다
@@ -100,12 +82,11 @@ Update: Nov 28, 2026 (3)
 ・내구 Wave의 Wave 100부터: 투기장이 넓어지는 것을 보통에서 Hard로 옮겼습니다 (보통은 넓어지지 않고 Hard가 넓어집니다)
 ・각공: 공간 안의 적에게 주는 대미지가 2배가 됩니다
 ・훈련 인형으로 속성 조합(2배)을 시험할 수 있습니다
-・기술별 대미지 표: 경기 중 표시를 설정에서 「숨김／나／전원」 중에서 고를 수 있습니다. 켜고 끌 때 표가 잠깐 나옵니다
+・기술별 대미지 표: 경기 중 표시를 설정에서 「숨김／나／전원」 중에서 고를 수 있습니다.
 ・설정에 「다른 사람 마법 보는 거리」(슬라이더)・「효과음」 음량・「멀리 있는 목소리도 듣기」(처음은 OFF)를 추가했습니다. BGM 음량을 기억합니다
 ・메뉴의 「지팡이 모습」에서 들고 있는 지팡이의 모습을 고를 수 있게 되었습니다 (광장에 놓인 지팡이 20개도 고를 수 있습니다)
 ・정령의 제단: 오라에 「최대 HP」를 추가했습니다. 단련 카드의 배치를 「2줄」「보통」 중에서 고를 수 있습니다
-・투기장 밖에 있어도 경험치가 들어오던 문제를 고쳤습니다
-・투기장 밖까지 보스의 공격이 닿던 문제를 고쳤습니다
+・투기장 밖에서 경험치가 들어오고 보스의 공격이 닿던 문제를 고쳤습니다
 ・다른 사람 화면에서 마법이 지팡이 방향으로 나가지 않던 문제를 고쳤습니다
 ・그 밖의 자잘한 표시 수정
 
@@ -132,144 +113,142 @@ Update: Nov 28, 2026 (3)
 
 ■업데이트 예정
 ・Normal: 적의 공격에 크게 날아가지 않게 됩니다 (VR 멀미 완화)
+・모든 적(보스 포함)이 보이는 몸(발끝부터 머리까지) 어디를 쏴도 맞도록 고칩니다
+・월드를 다시 만들지 않고도 적의 강함 등을 밖에서 빠르게 고칠 수 있는 구조를 넣습니다 (문제를 바로 고칠 수 있도록)
 ・경량화 설정 재검토
 ・버그 수정・밸런스 조정 등
 ・마법 추가
 [ja]
 【不具合のお知らせ（12/1）】
 ・夜翼の騎士（空を飛ぶ敵）が硬すぎる不具合を直しました。ダメージがいつも普通に入り、体力もほかの中くらいの敵と同じくらいになります
+・騎士と一緒に出る敵も、同じく普通の硬さに直しました
 ・夜翼の騎士の位置が飛んで見える不具合も直しました
 
 更新: 2026年12月1日
-・フュージョンビームで合体した時と、お砂糖になった時、二人とも自分の画面ですぐ表示されるようにしました
-・敵の HP の棒が、攻撃を当てた時にすぐ減るようにしました（重い時に数字だけ出て棒が減らなかった）
-・地上の敵の位置が、ほかの人の画面でときどき引き戻されて見える不具合を直しました
-・お砂糖中の最大 MP などが、二人でずれることがある不具合を直しました
-・シールドを張った時、HP の数字と盾の数字が重なる不具合を直しました
-・「我が名は――！」を結界の外から闇の霊王に撃っても当たるようにしました
+・オンラインで、人によって画面の見え方がずれる不具合を直しました
+・シールドを張った時、HPの数字と盾の数字が重なる不具合を直しました
+・結界の外から撃っても、すべてのボスに当たるようにしました
 ・お知らせの板と新しい版のお知らせが中文に対応しました
-・HP・MP の板とダメージ表を、つかんだままホイール（VR はスティック）で大きさを変えられるようにしました。ダメージ表は位置調整の間に見本が出て、最初の大きさを少し小さくしました
-・「遠くの声も聞こえる」を ON にすると、声の音量を変えられるようにしました
-・耐久Wave の結果の札が、次の試合が始まるまで残るようにしました
-・「杖の見た目」で、杖の持ち方のひねりを変えられるようにしました（PC は杖を持ってマウスホイール）
-・お店で買った杖も「杖の見た目」で選べるようにしました
+・HP・MPの板とダメージ表は、つかんでホイール（VRはスティック）を回すと大きさが変わります
+・「遠くの声も聞こえる」をONにすると、声の音量を変えられるようにしました
+・耐久Waveの結果の札が、次の試合が始まるまで残るようにしました
+・「杖の見た目」で、持ち方のひねり（PCは杖を持ってホイール）と、お店で買った杖を選べます
 
 更新: 2026年11月30日
 ・魔法のバランスを調整しました
-　- 音の魔法など: ほかの攻撃魔法と同じく、最大 MP が増えると強くなります（消費 MP も一緒に増えます）
-　- 一閃: 出している間の代償をなくし、出しっぱなしで使えるようにしました
-　- 雪だるま召喚: 回復の伸びを弱めました
-　- ルミナバースト: 出し続けた時の威力と消費 MP の伸びを、直線からゆるやかに加速する伸び方にしました（威力の伸びも強くしました）
+　- 音の魔法など：ほかの攻撃魔法と同じく、最大MPが増えると強くなります（消費MPも増えます）
+　- 一閃：出している間の代償をなくし、出しっぱなしで使えるようにしました
+　- 雪だるま召喚：回復の伸びを弱めました
+　- ルミナバースト：出し続けた時の威力と消費MPが、ゆるやかに加速して伸びるようにしました
 ・実績を足しました。広場の空の星を指すと、くわしく見えます（前から遊んでいる人は、これまでの記録の分がまとめて入ります）
-・お店に新しい魔法の書「エリアシールド」が並びました。光のドームで中の味方を守ります。中でだれかが唱えると重なって、強く・広く・長くなります
-・Lv25 までは、倒れていても Wave を越えた時の GOLD と EXP がもらえます
-・Lv が上がると HP と MP が全回復します（倒れていても起き上がります）
-・Hard の敵の一撃が強すぎたのを直しました（普通より少し強い、に整えました）
-・耐久Wave の Wave 100 から先: 闘技場が広がるのを、普通から Hard に移しました（普通は広がらず、Hard が広がります）
-・刻空: 空間の中にいる敵へのダメージが 2 倍になります
-・訓練人形で、属性の組み合わせ（2 倍）を試せます
-・技ごとのダメージ表: 試合中の表示を設定で「非表示／自分／全員」から選べます。ON/OFF した時に少しだけ表が出ます
-・設定に「ほかの人の魔法を見る距離」（つまみ）・「効果音」の音量・「遠くの声も聞こえる」（最初は OFF）を足しました。BGM の音量を覚えるようにしました
-・メニューの「杖の見た目」で、持つ杖の見た目を選べるようになりました（広場に置いてある杖 20 本も選べます）
-・精霊の祭壇: オーラに「最大HP」を足しました。鍛錬の札の並べ方を「2行」「普通」から選べます
-・闘技場の外にいても EXP が入っていた不具合を直しました
-・闘技場の外までボスの攻撃が届いていた不具合を直しました
-・ほかの人の画面で、魔法が杖の向きに出ないことがあったのを直しました
+・お店に魔法の書「エリアシールド」が並びました。光のドームで中の味方を守ります。重ねて唱えるほど強く広く長くなります
+・Lv25までは、倒れていてもWaveのGOLDとEXPがもらえます
+・Lvが上がるとHPとMPが全回復します（倒れていても起き上がります）
+・Hardの敵の一撃が強すぎたのを直しました（普通より少し強い、に整えました）
+・耐久Waveで闘技場がWave100から広がるのはHardだけです
+・刻空：空間の中にいる敵へのダメージが2倍になります
+・訓練人形で、属性の組み合わせ（2倍）を試せます
+・技ごとのダメージ表：試合中の表示を設定で「非表示／自分／全員」から選べます
+・設定に「ほかの人の魔法を見る距離」と効果音の音量と「遠くの声も聞こえる」を足しました。BGMの音量も覚えます
+・メニューの「杖の見た目」で、持つ杖の見た目を選べるようになりました（広場の杖20本も選べます）
+・精霊の祭壇：オーラに「最大HP」を足しました。鍛錬の札の並べ方を「2行」「普通」から選べます
+・闘技場の外でEXPが入る・ボスの攻撃が届く不具合を直しました
+・ほかの人の画面で、魔法が杖の向きに出ないことがある不具合を直しました
 ・ほか、表示の細かい直し
 
 更新: 2026年11月29日
 ・魔法のバランスを調整しました
 ・お店に新しい魔法の書「我が名は――！」が並びました
-・祭壇とお店で、VR の杖の先から狙いの線が出ます
-・祭壇の横に、消費 MP の決まり方の板を足しました（最大 MP が多いほど消費と威力が上がります）
-・フュージョンビーム: お互いに向けて撃ち合っても合体します
+・祭壇とお店で、VRの杖の先から狙いの線が出ます
+・祭壇の横に、消費MPの決まり方を書いた板を足しました（最大MPが多いほど、消費も威力も上がります）
+・フュージョンビーム：お互いに向けて撃ち合っても合体します
 ・クローバーの札の表示を直しました
 
 更新: 2026年11月28日（3）
-・敵の強さと Wave の作りを大きく調整しました
-・Wave の看板の色が、敵の強さで変わります（Hard は紫系）
-・戦闘中とロビーの BGM を別々に、メニューの下からも選べます
-・雪だるまの MP 回復が、仲間全員に届きます
-・竜巻を重ねると威力が 2 倍、4 倍、8 倍と伸びます（重ねている間は最大 MP の 1%/秒）
-・ぬれた敵は雷、草がからんだ敵は火のダメージを 2 倍受けます
+・敵の強さとWaveの作りを大きく調整しました
+・Waveの看板の色が敵の強さで変わります。Hardは紫系です
+・戦闘中とロビーのBGMを別々に、メニューの下からも選べます
+・雪だるまのMP回復が、仲間全員に届きます
+・竜巻を重ねると威力が2倍、4倍、8倍と伸びます（重ねている間は最大MPの1%/秒）
+・ぬれた敵は雷、草がからんだ敵は火のダメージを2倍受けます
 ・設定に「いちばん軽くする」を足しました
-・Wave の結果の札に、参加した全員が出ます
-・ワールドランキング: 自分の記録を消せます（手で送る画面はなくしました）
-・Sea the sky の効果時間を 5 秒にしました（合計のダメージは同じ）
+・Waveの結果の札に、参加した全員が出ます
+・ワールドランキング：自分の記録を消せます（手で送る画面はなくしました）
+・Sea the sky: 5秒間続きます（ダメージの合計は同じ）
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
-・Normal では、敵の攻撃で大きく吹き飛ばされなくなります（VR で酔いにくく）
+・Normalでは敵の攻撃で大きく吹き飛ばされなくなります（VR酔いを減らす）
+・どの敵も（ボスも）、見えている体（足元から頭まで）に撃てば当たるように直します
+・ワールドを組み直さなくても、敵の強さなどを外から素早く直せる仕組みを入れます（不具合をすぐ直すため）
 ・軽量化設定の見直し
 ・不具合修正・バランス調整等
 ・魔法の追加
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
 [zh]
 【問題通知（12/1）】
-・修正了夜翼騎士（會飛的敵人）太過耐打的問題。傷害現在都會正常打進去，HP 也和其他中型敵人差不多
+・修正了夜翼騎士（會飛的敵人）太過耐打的問題。傷害現在都會正常打進去，HP也和其他中型敵人差不多
+・和騎士一起出現的敵人也同樣修正為普通的耐打程度
 ・也修正了夜翼騎士的位置看起來會跳動的問題
 
 更新：2026年12月1日
-・合體光束合體時、成為情侶時，兩個人的畫面都會立刻顯示
-・攻擊打中時，敵人的 HP 條會立刻減少（之前在卡頓時只出現數字，HP 條不會減少）
-・修正了地面敵人的位置在其他玩家畫面上偶爾像被拉回去的問題
-・修正了情侶狀態中，兩人的最大 MP 等數字有時不一致的問題
-・修正了張開護盾時，HP 數字和護盾數字重疊的問題
-・從結界外對黑暗靈王施放「吾名乃——！」也能打中了
+・修正了線上遊玩時，每個人畫面上看到的狀況不一致的問題
+・修正了張開護盾時，HP數字和護盾數字重疊的問題
+・從結界外攻擊，現在也能打中所有首領了
 ・公告看板和新版本通知現在支援中文
-・HP・MP 面板和傷害表：抓住時可以用滾輪（VR 用搖桿）調整大小。調整位置時傷害表會顯示範例，預設大小也稍微變小了
+・抓住HP・MP面板和傷害表時，轉動滾輪（VR用搖桿）就能調整大小
 ・「聽得到遠處的聲音」設為開時，可以調整聲音的音量
-・耐久 Wave 的結果看板會保留到下一場比賽開始
-・在「法杖外觀」可以調整握杖的扭轉角度（PC 版：拿著法杖滾動滑鼠滾輪）
-・在商店買的法杖也可以在「法杖外觀」中選擇
+・耐久Wave的結果看板會保留到下一場比賽開始
+・在「法杖外觀」可以調整握杖的扭轉角度（PC：拿著法杖滾動滾輪），也能選擇在商店買的法杖
 
 更新：2026年11月30日
 ・調整了魔法的平衡
-　- 音符等音樂魔法：和其他攻擊魔法一樣，最大 MP 越高威力越強（消耗 MP 也會一起增加）
+　- 音樂魔法等：和其他攻擊魔法一樣，最大MP越高威力越強（消耗MP也會增加）
 　- 一閃：取消了施放期間的代價，現在可以一直開著使用
 　- 召喚雪人：降低了回復量的成長
-　- 光輝爆發：持續施放時，威力和消耗 MP 會從直線成長改為逐漸加速成長（威力的成長也變強了）
+　- 光輝爆發：持續施放時，威力和消耗MP會逐漸加速成長
 ・新增了成就。指向廣場天空中的星星就能看到詳細內容（之前就在玩的人，過去的紀錄會一次計入）
-・商店上架了新的魔法書「區域護盾」。用光之圓頂保護裡面的隊友。有人在圓頂裡施放時會疊加，變得更強、更廣、更持久
-・Lv25 以前，就算倒下也能拿到通過 Wave 時的 GOLD 和 EXP
-・升級時 HP 和 MP 會全部回復（倒下時也會起身）
-・修正了 Hard 的敵人一擊太強的問題（調整為比普通稍強一點）
-・耐久 Wave 的 Wave 100 之後：鬥技場變大的難度從普通改為 Hard（普通不再變大，Hard 會變大）
-・刻空：對空間內敵人的傷害變為 2 倍
-・可以在訓練人偶上試試屬性組合（2 倍）
-・各招式的傷害表：可以在設定中選擇對戰中的顯示方式「隱藏／自己／全員」。切換時會短暫顯示表格
-・設定新增了「他人魔法的顯示距離」（滑桿）、「音效」音量、「聽得到遠處的聲音」（預設關閉）。BGM 音量現在會被記住
-・現在可以在選單的「法杖外觀」選擇手中法杖的外觀（也能選擇放在廣場上的 20 把法杖）
-・精靈祭壇：靈氣新增了「最大HP」。訓練卡片的排列方式可以從「兩行」「普通」中選擇
-・修正了在鬥技場外也會獲得 EXP 的問題
-・修正了首領的攻擊會打到鬥技場外的問題
+・商店上架了魔法書「區域護盾」。用光之圓頂保護裡面的隊友。疊加施放就會變得更強、更廣、更持久
+・Lv25以前，就算倒下也能拿到Wave的GOLD和EXP
+・升級時HP和MP會全部回復（倒下時也會起身）
+・修正了Hard的敵人一擊太強的問題（調整為比普通稍強一點）
+・耐久Wave的Wave100起，只有Hard的鬥技場會變大
+・刻空：對空間內敵人的傷害變為2倍
+・可以在訓練人偶上試試屬性組合（2倍）
+・各招式的傷害表：可以在設定中選擇對戰中的顯示「隱藏／自己／全員」
+・設定新增了「他人魔法的顯示距離」、音效音量和「聽得到遠處的聲音」。BGM音量也會被記住
+・現在可以在選單的「法杖外觀」選擇手中法杖的外觀（也能選擇廣場上的20把法杖）
+・精靈祭壇：靈氣新增了「最大HP」。訓練卡片的排列方式可以選擇「兩行」或「普通」
+・修正了在鬥技場外會獲得EXP、會被首領攻擊打到的問題
 ・修正了在其他玩家的畫面上，魔法有時不會朝法杖方向發出的問題
 ・其他細部顯示修正
 
 更新：2026年11月29日
 ・調整了魔法的平衡
 ・商店上架了新的魔法書「吾名乃——！」
-・在祭壇和商店，VR 玩家的法杖前端會出現瞄準線
-・在祭壇旁新增了說明消耗 MP 如何決定的看板（最大 MP 越高，消耗和威力越高）
+・在祭壇和商店，VR玩家的法杖前端會出現瞄準線
+・祭壇旁新增了說明消耗MP的看板（最大MP越高，消耗和威力都越高）
 ・合體光束：兩名玩家互相朝對方發射時也會合體
 ・修正了幸運草卡片的顯示
 
 更新：2026年11月28日（3）
-・大幅調整了敵人的強度和 Wave 的構成
-・Wave 看板的顏色會隨敵人強度改變（Hard 為紫色系）
-・戰鬥中和大廳的 BGM 可以分開選擇，也能從選單下方選擇
-・雪人的 MP 回復現在會給所有隊友
-・龍捲風疊加後威力會變成 2 倍、4 倍、8 倍（疊加期間每秒消耗最大 MP 的 1%）
-・淋濕的敵人受到雷的傷害 2 倍，被藤蔓纏住的敵人受到火的傷害 2 倍
+・大幅調整了敵人的強度和Wave的構成
+・Wave看板的顏色會隨敵人強度改變，Hard為紫色系
+・戰鬥中和大廳的BGM可以分開選擇，也能從選單下方選擇
+・雪人的MP回復現在會給所有隊友
+・龍捲風疊加後威力會變成2倍、4倍、8倍（疊加期間每秒消耗最大MP的1%）
+・淋濕的敵人受到雷的傷害2倍，被藤蔓纏住的敵人受到火的傷害2倍
 ・設定新增了「最輕量模式」
-・Wave 結果看板會顯示所有參加的人
+・Wave結果看板會顯示所有參加的人
 ・世界排行榜：可以刪除自己的紀錄（取消了手動傳送的畫面）
-・Sea the sky 的持續時間改為 5 秒（總傷害不變）
+・Sea the sky：持續5秒（總傷害不變）
 ・取消了傷害等數字的上限
 
 ■預定更新
-・普通：敵人的攻擊不會再把你擊飛很遠（減少 VR 暈眩）
+・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
+・將修正為：所有敵人（包括首領）只要打中看得到的身體（從腳到頭）就會命中
+・加入不必重建世界、也能從外部快速調整敵人強度等數值的機制，讓問題能馬上修正
 ・重新檢討效能設定
 ・修正問題、調整平衡等
 ・更多魔法
