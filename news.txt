@@ -45,6 +45,7 @@ Update: Nov 28, 2026 (3)
 
 ■Upcoming
 ・Normal: enemy attacks will no longer knock you far away (less VR motion sickness)
+・Night-Wing Knight (flying enemy): fixing it being far too tough. Damage will always land normally, and its HP will match other enemies of its rank
 ・Review of the performance settings
 ・Bug fixes, balance changes and more
 ・More spells
@@ -138,6 +139,7 @@ Update: Nov 28, 2026 (3)
 
 ■업데이트 예정
 ・Normal: 적의 공격에 크게 날아가지 않게 됩니다 (VR 멀미 완화)
+・밤날개 기사(하늘을 나는 적)가 지나치게 단단한 문제를 고칩니다. 대미지가 항상 정상적으로 들어가고, 체력도 다른 적과 같은 기준으로 맞춥니다
 ・경량화 설정 재검토
 ・버그 수정・밸런스 조정 등
 ・마법 추가
@@ -230,6 +232,7 @@ Update: Nov 28, 2026 (3)
 
 ■更新予定
 ・Normal では、敵の攻撃で大きく吹き飛ばされなくなります（VR で酔いにくく）
+・夜翼の騎士（空を飛ぶ敵）の硬すぎる作りを直します。ダメージがいつも普通に入るようにし、体力もほかの敵と同じ並びにします
 ・軽量化設定の見直し
 ・不具合修正・バランス調整等
 ・魔法の追加
