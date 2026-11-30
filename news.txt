@@ -4,6 +4,7 @@ Update: Nov 30, 2026
 　- Music spells and more: like other attack spells, they now grow stronger with Max MP (MP cost grows too)
 　- Issen: no more upkeep while active, so you can keep it out
 　- Snowman Summon: healing growth reduced
+　- Lumina Burst: power and MP cost now ramp up gently faster the longer you hold it (stronger power growth)
 ・Added Achievements. Point at the stars in the plaza sky for details (if you've played before, your past records count all at once)
 ・New spellbook in the shop: "Area Shield". A dome of light protects allies inside. When anyone casts it inside, it stacks: stronger, wider, longer
 ・Up to Lv25, you get the GOLD and EXP for clearing a Wave even while down
@@ -53,6 +54,7 @@ Update: Nov 28, 2026 (3)
 　- 음악 마법 등: 다른 공격 마법처럼 최대 MP가 늘면 강해집니다 (소비 MP도 함께 늘어납니다)
 　- 일섬: 유지하는 동안의 대가를 없애, 계속 꺼내 두고 쓸 수 있게 했습니다
 　- 눈사람 소환: 회복의 성장을 약하게 했습니다
+　- 루미나 버스트: 계속 쏠 때 위력과 소비 MP가 늘어나는 방식을, 직선에서 완만하게 가속하는 방식으로 바꿨습니다 (위력의 성장도 강화)
 ・업적을 추가했습니다. 광장 하늘의 별을 가리키면 자세히 보여요 (전부터 플레이한 분은 지금까지의 기록만큼 한 번에 들어갑니다)
 ・상점에 새 마법서 「에리어 실드」가 들어왔습니다. 빛의 돔으로 안의 아군을 지킵니다. 안에서 누가 시전해도 겹쳐져 더 강하고 넓고 길어집니다
 ・Lv25까지는 쓰러져 있어도 Wave를 넘었을 때의 GOLD와 경험치를 받습니다
@@ -143,6 +145,7 @@ Update: Nov 28, 2026 (3)
 　- 音の魔法など: ほかの攻撃魔法と同じく、最大 MP が増えると強くなります（消費 MP も一緒に増えます）
 　- 一閃: 出している間の代償をなくし、出しっぱなしで使えるようにしました
 　- 雪だるま召喚: 回復の伸びを弱めました
+　- ルミナバースト: 出し続けた時の威力と消費 MP の伸びを、直線からゆるやかに加速する伸び方にしました（威力の伸びも強くしました）
 ・実績を足しました。広場の空の星を指すと、くわしく見えます（前から遊んでいる人は、これまでの記録の分がまとめて入ります）
 ・お店に新しい魔法の書「エリアシールド」が並びました。光のドームで中の味方を守ります。中でだれかが唱えると重なって、強く・広く・長くなります
 ・Lv25 までは、倒れていても Wave を越えた時の GOLD と EXP がもらえます
