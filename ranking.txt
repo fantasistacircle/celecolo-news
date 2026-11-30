@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796013028
+t 1796016149
 N	249	__zumi
 N	249	tazunora
 N	249	Okazaki・楽
@@ -29,7 +29,7 @@ L	76	S3roRin
 L	75	Nagomi-なごみ-
 L	74	yuuto0410
 L	73	喵喵~Nekochi
-L	71	うにゃ㌠
+L	73	tazunora
 D	999999	名もなき魔法使い	1
 D	999999	ウール105
 D	999999	niezheti
@@ -62,6 +62,7 @@ R	96549	しゃる-sharuJP
 R	64452	Lorzen
 A	58271	tazunora
 A	57548	S3roRin
+A	48848	nyannyako
 A	43882	sakuto251
 A	41401	私は水の中です
 A	33840	THEE
@@ -69,7 +70,6 @@ A	32735	神威_H1majin
 A	31241	えあ-ですよ
 A	25984	mukibutu
 A	23938	こっこさん
-A	22901	Wíllíam
 g	22118474241	tazunora
 g	15126186566	名もなき魔法使い	1
 g	4490772387	しゃる-sharuJP
@@ -112,6 +112,7 @@ r	96549	しゃる-sharuJP
 r	64452	Lorzen
 a	58271	tazunora
 a	57548	S3roRin
+a	48848	nyannyako
 a	43882	sakuto251
 a	41401	私は水の中です
 a	33840	THEE
@@ -119,4 +120,3 @@ a	32735	神威_H1majin
 a	31241	えあ-ですよ
 a	25984	mukibutu
 a	23938	こっこさん
-a	22901	Wíllíam
