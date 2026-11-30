@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1795999448
+t 1796004645
 N	249	__zumi
 N	249	tazunora
 N	249	Okazaki・楽
@@ -20,11 +20,11 @@ H	125	えあ-ですよ
 H	125	Nagomi-なごみ-
 H	125	S3roRin
 H	123	kai_columbina
-L	98	Okazaki・楽
+L	99	Okazaki・楽
 L	87	＊アルフィン＊
 L	81	しゃる-sharuJP
 L	80	ウール105
-L	77	Lorzen
+L	78	Lorzen
 L	76	S3roRin
 L	75	Nagomi-なごみ-
 L	74	yuuto0410
