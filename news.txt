@@ -44,7 +44,7 @@ Update: Nov 28, 2026 (3)
 ・Removed the caps on damage and other numbers
 
 ■Upcoming
-・Normal: fewer enemy attacks that knock players far away (less VR motion sickness)
+・Normal: enemy attacks will no longer knock you far away (less VR motion sickness)
 ・Review of the performance settings
 ・Bug fixes, balance changes and more
 ・More spells
@@ -137,7 +137,7 @@ Update: Nov 28, 2026 (3)
 ・안내 보드: 긴 글이 잘리지 않고, 마우스 휠로 3줄씩 움직입니다
 
 ■업데이트 예정
-・Normal: 플레이어를 크게 날려 보내는 적의 기술을 줄입니다 (VR 멀미 완화)
+・Normal: 적의 공격에 크게 날아가지 않게 됩니다 (VR 멀미 완화)
 ・경량화 설정 재검토
 ・버그 수정・밸런스 조정 등
 ・마법 추가
@@ -229,7 +229,7 @@ Update: Nov 28, 2026 (3)
 ・お知らせの板: 長い文が切れないようにし、マウスのホイールで 3 行ずつ動くようにしました
 
 ■更新予定
-・Normal で、プレイヤーを大きく吹き飛ばす敵の技を減らします（VR で酔いにくく）
+・Normal では、敵の攻撃で大きく吹き飛ばされなくなります（VR で酔いにくく）
 ・軽量化設定の見直し
 ・不具合修正・バランス調整等
 ・魔法の追加
