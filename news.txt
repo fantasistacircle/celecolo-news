@@ -1,4 +1,26 @@
 [en]
+Update: Nov 30, 2026
+・Spell balance adjustments
+　- Music spells and more: like other attack spells, they now grow stronger with Max MP (MP cost grows too)
+　- Issen: no more upkeep while active, so you can keep it out
+　- Snowman Summon: healing growth reduced
+・Added Achievements. Point at the stars in the plaza sky for details (if you've played before, your past records count all at once)
+・New spellbook in the shop: "Area Shield". A dome of light protects allies inside. When anyone casts it inside, it stacks: stronger, wider, longer
+・Up to Lv25, you get the GOLD and EXP for clearing a Wave even while down
+・Leveling up fully restores HP and MP (and gets you back up if you're down)
+・Fixed Hard enemies hitting far too hard (now just a bit stronger than Normal)
+・Endurance Wave from Wave 100: the arena now widens in Hard instead of Normal (Normal no longer widens)
+・Still Rift: enemies inside the space take 2x damage
+・Try element combos (2x) on the training dummy
+・Damage by spell: choose Hide / Me / All for the in-match table in Settings. The table shows briefly when you switch it
+・New settings: "Others' magic range" slider, SFX volume, and "Hear far-away voices" (OFF by default). BGM volume is now saved
+・Wand Look: you can also pick the 20 wands placed in the plaza
+・Spirit Altar: new aura "Max HP". Choose how training cards are laid out: "2 Rows" or "Normal"
+・Fixed getting EXP while outside the arena
+・Fixed boss attacks reaching outside the arena
+・Fixed spells sometimes not following the wand's direction on other players' screens
+・Other small display fixes
+
 Update: Nov 29, 2026
 ・Spell balance adjustments
 ・New spellbook in the shop: "My Name Is――!"
@@ -20,22 +42,34 @@ Update: Nov 28, 2026 (3)
 ・Sea the sky lasts 5 seconds (same total damage)
 ・Removed the caps on damage and other numbers
 
-Update: Nov 28, 2026 (2)
-・New spellbooks in the shop: Music Note, Snowman Summon and Dragon Breath
-・Endurance Wave: each Wave you clear now gives GOLD and EXP (more in Hard). Players who are down at that moment get none
-・World Ranking: you can now turn on sending your results automatically
-・The BOOTH link on the support board can now be selected and copied
-・The wand-calling line spell now works more reliably
-・Dragon Breath and Sea the sky cards show MP cost clearly
-
 ■Upcoming
-・Achievements
 ・Review of the performance settings
 ・Bug fixes, balance changes and more
 ・More spells
-・Choose your wand's look (whatever wand you hold, change it to the look of a wand you own or one placed in the world)
 
 [ko]
+업데이트: 2026년 11월 30일
+・마법 밸런스를 조정했습니다
+　- 음악 마법 등: 다른 공격 마법처럼 최대 MP가 늘면 강해집니다 (소비 MP도 함께 늘어납니다)
+　- 일섬: 유지하는 동안의 대가를 없애, 계속 꺼내 두고 쓸 수 있게 했습니다
+　- 눈사람 소환: 회복의 성장을 약하게 했습니다
+・업적을 추가했습니다. 광장 하늘의 별을 가리키면 자세히 보여요 (전부터 플레이한 분은 지금까지의 기록만큼 한 번에 들어갑니다)
+・상점에 새 마법서 「에리어 실드」가 들어왔습니다. 빛의 돔으로 안의 아군을 지킵니다. 안에서 누가 시전해도 겹쳐져 더 강하고 넓고 길어집니다
+・Lv25까지는 쓰러져 있어도 Wave를 넘었을 때의 GOLD와 경험치를 받습니다
+・레벨이 오르면 HP와 MP가 모두 회복됩니다 (쓰러져 있어도 일어납니다)
+・Hard 적의 한 방이 너무 강했던 것을 고쳤습니다 (보통보다 조금 강하게 맞췄습니다)
+・내구 Wave의 Wave 100부터: 투기장이 넓어지는 것을 보통에서 Hard로 옮겼습니다 (보통은 넓어지지 않고 Hard가 넓어집니다)
+・각공: 공간 안의 적에게 주는 대미지가 2배가 됩니다
+・훈련 인형으로 속성 조합(2배)을 시험할 수 있습니다
+・기술별 대미지 표: 경기 중 표시를 설정에서 「숨김／나／전원」 중에서 고를 수 있습니다. 켜고 끌 때 표가 잠깐 나옵니다
+・설정에 「다른 사람 마법 보는 거리」(슬라이더)・「효과음」 음량・「멀리 있는 목소리도 듣기」(처음은 OFF)를 추가했습니다. BGM 음량을 기억합니다
+・지팡이 모습에서 광장에 놓인 지팡이 20개도 고를 수 있습니다
+・정령의 제단: 오라에 「최대 HP」를 추가했습니다. 단련 카드의 배치를 「2줄」「보통」 중에서 고를 수 있습니다
+・투기장 밖에 있어도 경험치가 들어오던 문제를 고쳤습니다
+・투기장 밖까지 보스의 공격이 닿던 문제를 고쳤습니다
+・다른 사람 화면에서 마법이 지팡이 방향으로 나가지 않던 문제를 고쳤습니다
+・그 밖의 자잘한 표시 수정
+
 업데이트: 2026년 11월 29일
 ・마법 밸런스를 조정했습니다
 ・상점에 새 마법서 「내 이름은――!」가 들어왔습니다
@@ -100,12 +134,32 @@ Update: Nov 28, 2026 (2)
 ・안내 보드: 긴 글이 잘리지 않고, 마우스 휠로 3줄씩 움직입니다
 
 ■업데이트 예정
-・업적 요소 도입
 ・경량화 설정 재검토
 ・버그 수정・밸런스 조정 등
 ・마법 추가
-・지팡이 외형 선택(어떤 지팡이를 들어도, 가지고 있는 지팡이나 놓여 있는 지팡이의 외형으로 바꿀 수 있습니다)
 [ja]
+更新: 2026年11月30日
+・魔法のバランスを調整しました
+　- 音の魔法など: ほかの攻撃魔法と同じく、最大 MP が増えると強くなります（消費 MP も一緒に増えます）
+　- 一閃: 出している間の代償をなくし、出しっぱなしで使えるようにしました
+　- 雪だるま召喚: 回復の伸びを弱めました
+・実績を足しました。広場の空の星を指すと、くわしく見えます（前から遊んでいる人は、これまでの記録の分がまとめて入ります）
+・お店に新しい魔法の書「エリアシールド」が並びました。光のドームで中の味方を守ります。中でだれかが唱えると重なって、強く・広く・長くなります
+・Lv25 までは、倒れていても Wave を越えた時の GOLD と EXP がもらえます
+・Lv が上がると HP と MP が全回復します（倒れていても起き上がります）
+・Hard の敵の一撃が強すぎたのを直しました（普通より少し強い、に整えました）
+・耐久Wave の Wave 100 から先: 闘技場が広がるのを、普通から Hard に移しました（普通は広がらず、Hard が広がります）
+・刻空: 空間の中にいる敵へのダメージが 2 倍になります
+・訓練人形で、属性の組み合わせ（2 倍）を試せます
+・技ごとのダメージ表: 試合中の表示を設定で「非表示／自分／全員」から選べます。ON/OFF した時に少しだけ表が出ます
+・設定に「ほかの人の魔法を見る距離」（つまみ）・「効果音」の音量・「遠くの声も聞こえる」（最初は OFF）を足しました。BGM の音量を覚えるようにしました
+・杖の見た目で、広場に置いてある杖 20 本も選べます
+・精霊の祭壇: オーラに「最大HP」を足しました。鍛錬の札の並べ方を「2行」「普通」から選べます
+・闘技場の外にいても EXP が入っていた不具合を直しました
+・闘技場の外までボスの攻撃が届いていた不具合を直しました
+・ほかの人の画面で、魔法が杖の向きに出ないことがあったのを直しました
+・ほか、表示の細かい直し
+
 更新: 2026年11月29日
 ・魔法のバランスを調整しました
 ・お店に新しい魔法の書「我が名は――！」が並びました
@@ -170,8 +224,6 @@ Update: Nov 28, 2026 (2)
 ・お知らせの板: 長い文が切れないようにし、マウスのホイールで 3 行ずつ動くようにしました
 
 ■更新予定
-・実績要素の導入
 ・軽量化設定の見直し
 ・不具合修正・バランス調整等
 ・魔法の追加
-・杖の見た目を選べるように（どの杖を持っても、持っている杖や置いてある杖の見た目に変えられます）
