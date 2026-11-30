@@ -1,6 +1,7 @@
 [en]
-■Bug notice (Dec 1)
-・The Night-Wing Knight (flying enemy) is far too tough and its position appears to jump around. We are sorry for the trouble. A fix is on the way as fast as we can.
+【Bug notice (Dec 1)】
+・Fixed the Night-Wing Knight (flying enemy) being far too tough. Damage now always lands normally, and its HP is about the same as other mid-sized enemies
+・Also fixed the Night-Wing Knight's position appearing to jump around
 
 Update: Nov 30, 2026
 ・Spell balance adjustments
@@ -53,8 +54,9 @@ Update: Nov 28, 2026 (3)
 ・More spells
 
 [ko]
-■버그 안내 (12/1)
-・밤날개 기사(하늘을 나는 적)가 지나치게 단단하고, 위치가 순간이동하듯 보이는 문제가 있습니다. 불편을 드려 죄송합니다. 최대한 빨리 고치고 있습니다.
+【버그 안내 (12/1)】
+・밤날개 기사(하늘을 나는 적)가 지나치게 단단한 문제를 고쳤습니다. 대미지가 항상 정상적으로 들어가고, 체력도 다른 중간 크기의 적과 비슷해집니다
+・밤날개 기사의 위치가 순간이동하듯 보이는 문제도 고쳤습니다
 
 업데이트: 2026년 11월 30일
 ・마법 밸런스를 조정했습니다
@@ -148,8 +150,9 @@ Update: Nov 28, 2026 (3)
 ・버그 수정・밸런스 조정 등
 ・마법 추가
 [ja]
-■不具合のお知らせ（12/1）
-・夜翼の騎士（空を飛ぶ敵）が硬すぎる・位置が飛んで見える不具合が出ています。ご不便をおかけしてすみません。急いで直しています。
+【不具合のお知らせ（12/1）】
+・夜翼の騎士（空を飛ぶ敵）が硬すぎる不具合を直しました。ダメージがいつも普通に入り、体力もほかの中くらいの敵と同じくらいになります
+・夜翼の騎士の位置が飛んで見える不具合も直しました
 
 更新: 2026年11月30日
 ・魔法のバランスを調整しました
