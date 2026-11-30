@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796022172
+t 1796027619
 N	249	__zumi
 N	249	tazunora
 N	249	Okazaki・楽
@@ -15,11 +15,11 @@ H	132	THEE
 H	132	Wíllíam
 H	132	Stella_ステラ
 H	131	白狐の嫁入り
+H	131	Rsk_bk
 H	127	mukibutu
 H	125	えあ-ですよ
 H	125	Nagomi-なごみ-
 H	125	S3roRin
-H	123	kai_columbina
 L	100	Okazaki・楽
 L	87	＊アルフィン＊
 L	81	しゃる-sharuJP
@@ -37,9 +37,9 @@ D	999999	yuuto0410
 D	999999	白狐の嫁入り
 D	999999	しゃる-sharuJP
 D	999999	Okazaki・楽
+D	999999	幽蓝晶crystal
 D	999999	tazunora
 D	999999	Wíllíam
-D	999999	うにゃ㌠
 S	405161	Nagomi-なごみ-
 S	276319	しゃる-sharuJP
 S	231079	tazunora
@@ -58,8 +58,8 @@ R	113819	うにゃ㌠
 R	111444	yuuto0410
 R	106661	白狐の嫁入り
 R	103535	名もなき魔法使い	1
+R	103461	Rsk_bk
 R	96549	しゃる-sharuJP
-R	64452	Lorzen
 A	58271	tazunora
 A	57548	S3roRin
 A	48848	nyannyako
@@ -76,10 +76,10 @@ g	4490772387	しゃる-sharuJP
 g	2970681520	うにゃ㌠
 g	2451163562	niezheti
 g	1790780974	Wíllíam
+g	1485361070	幽蓝晶crystal
 g	1413005782	THEE
 g	1041733244	ウール105
 g	590376703	aokudrop
-g	473331059	yuuto0410
 d	267965216	名もなき魔法使い	1
 d	186859024	ウール105
 d	163277328	niezheti
@@ -87,9 +87,9 @@ d	112571680	yuuto0410
 d	108560496	白狐の嫁入り
 d	106179320	しゃる-sharuJP
 d	83885752	Okazaki・楽
+d	71948744	幽蓝晶crystal
 d	58423032	tazunora
 d	56017624	Wíllíam
-d	36505144	うにゃ㌠
 s	405161	Nagomi-なごみ-
 s	276319	しゃる-sharuJP
 s	231079	tazunora
@@ -108,8 +108,8 @@ r	113819	うにゃ㌠
 r	111444	yuuto0410
 r	106661	白狐の嫁入り
 r	103535	名もなき魔法使い	1
+r	103461	Rsk_bk
 r	96549	しゃる-sharuJP
-r	64452	Lorzen
 a	58271	tazunora
 a	57548	S3roRin
 a	48848	nyannyako
