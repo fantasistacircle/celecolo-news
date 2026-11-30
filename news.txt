@@ -1,4 +1,7 @@
 [en]
+■Bug notice (Dec 1)
+・The Night-Wing Knight (flying enemy) is far too tough and its position appears to jump around. We are sorry for the trouble. A fix is on the way as fast as we can.
+
 Update: Nov 30, 2026
 ・Spell balance adjustments
 　- Music spells and more: like other attack spells, they now grow stronger with Max MP (MP cost grows too)
@@ -45,12 +48,14 @@ Update: Nov 28, 2026 (3)
 
 ■Upcoming
 ・Normal: enemy attacks will no longer knock you far away (less VR motion sickness)
-・Night-Wing Knight (flying enemy): fixing it being far too tough. Damage will always land normally, and its HP will match other enemies of its rank
 ・Review of the performance settings
 ・Bug fixes, balance changes and more
 ・More spells
 
 [ko]
+■버그 안내 (12/1)
+・밤날개 기사(하늘을 나는 적)가 지나치게 단단하고, 위치가 순간이동하듯 보이는 문제가 있습니다. 불편을 드려 죄송합니다. 최대한 빨리 고치고 있습니다.
+
 업데이트: 2026년 11월 30일
 ・마법 밸런스를 조정했습니다
 　- 음악 마법 등: 다른 공격 마법처럼 최대 MP가 늘면 강해집니다 (소비 MP도 함께 늘어납니다)
@@ -139,11 +144,13 @@ Update: Nov 28, 2026 (3)
 
 ■업데이트 예정
 ・Normal: 적의 공격에 크게 날아가지 않게 됩니다 (VR 멀미 완화)
-・밤날개 기사(하늘을 나는 적)가 지나치게 단단한 문제를 고칩니다. 대미지가 항상 정상적으로 들어가고, 체력도 다른 적과 같은 기준으로 맞춥니다
 ・경량화 설정 재검토
 ・버그 수정・밸런스 조정 등
 ・마법 추가
 [ja]
+■不具合のお知らせ（12/1）
+・夜翼の騎士（空を飛ぶ敵）が硬すぎる・位置が飛んで見える不具合が出ています。ご不便をおかけしてすみません。急いで直しています。
+
 更新: 2026年11月30日
 ・魔法のバランスを調整しました
 　- 音の魔法など: ほかの攻撃魔法と同じく、最大 MP が増えると強くなります（消費 MP も一緒に増えます）
@@ -232,7 +239,6 @@ Update: Nov 28, 2026 (3)
 
 ■更新予定
 ・Normal では、敵の攻撃で大きく吹き飛ばされなくなります（VR で酔いにくく）
-・夜翼の騎士（空を飛ぶ敵）の硬すぎる作りを直します。ダメージがいつも普通に入るようにし、体力もほかの敵と同じ並びにします
 ・軽量化設定の見直し
 ・不具合修正・バランス調整等
 ・魔法の追加
