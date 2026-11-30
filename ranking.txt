@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796061183
+t 1796064506
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -21,12 +21,12 @@ H	130	夏咲 咏
 H	127	mukibutu
 H	125	えあ-ですよ
 L	100	Okazaki・楽
-L	92	＊アルフィン＊
+L	94	＊アルフィン＊
 L	86	tazunora
 L	84	しゃる-sharuJP
 L	84	S3roRin
-L	83	Lorzen
-L	82	Wíllíam
+L	84	Lorzen
+L	83	Wíllíam
 L	81	ウール105
 L	79	Nagomi-なごみ-
 L	78	yuuto0410
@@ -49,7 +49,7 @@ S	200893	nyannyako
 S	200141	うにゃ㌠
 S	183746	えあ-ですよ
 S	172003	私は水の中です
-S	153799	aokudrop
+S	159933	白狐の嫁入り
 R	241065	tazunora
 R	155188	ウール105
 R	138873	S3roRin
@@ -99,7 +99,7 @@ s	200893	nyannyako
 s	200141	うにゃ㌠
 s	183746	えあ-ですよ
 s	172003	私は水の中です
-s	153799	aokudrop
+s	159933	白狐の嫁入り
 r	241065	tazunora
 r	155188	ウール105
 r	138873	S3roRin
