@@ -1,55 +1,55 @@
 celecolo-rank 1
-t 1796125311
+t 1796131508
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
 N	303	安室はると
+N	288	ʜʜʜʜ
 N	274	しゃる-sharuJP
 N	273	FaoraRest
 N	267	白狐の嫁入り
 N	261	Okazaki・楽
 N	259	ウール105
-N	253	幽蓝晶crystal
 H	190	aokudrop
 H	190	Akn_
 H	190	FaoraRest
+H	189	SAKANAKUN_紫穩
+H	187	幽蓝晶crystal
 H	186	白狐の嫁入り
 H	175	くまさん01
 H	154	ウール105
 H	149	kai_columbina
 H	134	nyannyako
-H	134	ʚあやなɞ
-H	132	THEE
 L	108	Okazaki・楽
-L	96	＊アルフィン＊
+L	98	＊アルフィン＊
 L	96	Lorzen
 L	94	S3roRin
-L	87	Wíllíam
+L	91	Wíllíam
+L	88	名もなき魔法使い	1
+L	87	aokudrop
 L	86	tazunora
-L	86	aokudrop
-L	85	名もなき魔法使い	1
-L	84	しゃる-sharuJP
+L	85	しゃる-sharuJP
 L	82	ウール105
 D	999999	niezheti
 D	999999	tazunora
 D	999999	aokudrop
+D	999999	ʜʜʜʜ
 D	999999	名もなき魔法使い	1
 D	999999	FaoraRest
 D	999999	yuuto0410
 D	999999	ウール105
 D	999999	白狐の嫁入り
 D	999999	しゃる-sharuJP
-D	999999	名もなき魔法使い	1
 S	999999	Akn_
+S	841828	SAKANAKUN_紫穩
 S	792734	くまさん01
 S	643987	FaoraRest
 S	481308	aokudrop
+S	423371	ʚあやなɞ
 S	405161	Nagomi-なごみ-
 S	313925	白狐の嫁入り
-S	305914	ʚあやなɞ
 S	276319	しゃる-sharuJP
-S	267336	gabi。
-S	231079	tazunora
+S	267670	nyannyako
 R	241065	tazunora
 R	155188	ウール105
 R	138873	S3roRin
@@ -60,8 +60,8 @@ R	106661	白狐の嫁入り
 R	103535	名もなき魔法使い	1
 R	103461	Rsk_bk
 R	96549	しゃる-sharuJP
+A	148733	ʚあやなɞ
 A	84445	tazunora
-A	80085	ʚあやなɞ
 A	64538	__zumi
 A	58988	FaoraRest
 A	58330	aokudrop
@@ -74,32 +74,32 @@ g	155875099837	tazunora
 g	134473958479	niezheti
 g	35439287773	aokudrop
 g	30865262021	FaoraRest
+g	16459831588	nyannyako
 g	15126186566	名もなき魔法使い	1
+g	13334475893	ʜʜʜʜ
 g	9531466150	Wíllíam
 g	4905455513	くまさん01
 g	4490772387	しゃる-sharuJP
-g	3849379133	__zumi
-g	2970681520	うにゃ㌠
 d	2311151872	niezheti
 d	582770048	tazunora
 d	369920128	aokudrop
+d	308709472	ʜʜʜʜ
 d	267965216	名もなき魔法使い	1
 d	227824016	FaoraRest
 d	194300288	yuuto0410
 d	186859024	ウール105
 d	108560496	白狐の嫁入り
 d	106179320	しゃる-sharuJP
-d	103600256	名もなき魔法使い	1
 s	2892516	Akn_
+s	841828	SAKANAKUN_紫穩
 s	792734	くまさん01
 s	643987	FaoraRest
 s	481308	aokudrop
+s	423371	ʚあやなɞ
 s	405161	Nagomi-なごみ-
 s	313925	白狐の嫁入り
-s	305914	ʚあやなɞ
 s	276319	しゃる-sharuJP
-s	267336	gabi。
-s	231079	tazunora
+s	267670	nyannyako
 r	241065	tazunora
 r	155188	ウール105
 r	138873	S3roRin
@@ -110,8 +110,8 @@ r	106661	白狐の嫁入り
 r	103535	名もなき魔法使い	1
 r	103461	Rsk_bk
 r	96549	しゃる-sharuJP
+a	148733	ʚあやなɞ
 a	84445	tazunora
-a	80085	ʚあやなɞ
 a	64538	__zumi
 a	58988	FaoraRest
 a	58330	aokudrop
