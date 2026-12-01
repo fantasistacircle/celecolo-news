@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796139873
+t 1796146697
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -21,12 +21,12 @@ H	175	名もなき魔法使い	1
 H	154	ウール105
 H	149	kai_columbina
 L	108	Okazaki・楽
-L	100	＊アルフィン＊
+L	101	＊アルフィン＊
 L	96	Lorzen
 L	95	S3roRin
-L	92	Wíllíam
+L	93	Wíllíam
 L	88	名もなき魔法使い	1
-L	87	aokudrop
+L	88	aokudrop
 L	86	tazunora
 L	85	しゃる-sharuJP
 L	82	ウール105
