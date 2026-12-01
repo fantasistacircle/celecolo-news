@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796107441
+t 1796117383
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -10,20 +10,20 @@ N	267	白狐の嫁入り
 N	261	Okazaki・楽
 N	259	ウール105
 N	253	幽蓝晶crystal
-H	172	名もなき魔法使い	1
+H	186	白狐の嫁入り
+H	178	SAKANAKUN_紫穩
 H	170	aokudrop
 H	154	ウール105
 H	149	kai_columbina
+H	134	nyannyako
+H	134	ʚあやなɞ
 H	132	THEE
 H	132	Wíllíam
 H	132	Stella_ステラ
-H	131	白狐の嫁入り
-H	131	Rsk_bk
-H	130	夏咲 咏
 L	108	Okazaki・楽
 L	96	＊アルフィン＊
+L	96	Lorzen
 L	94	S3roRin
-L	92	Lorzen
 L	86	tazunora
 L	86	Wíllíam
 L	84	しゃる-sharuJP
@@ -40,8 +40,9 @@ D	999999	ウール105
 D	999999	白狐の嫁入り
 D	999999	しゃる-sharuJP
 D	999999	名もなき魔法使い	1
-S	645429	名もなき魔法使い	1
+S	680944	SAKANAKUN_紫穩
 S	405161	Nagomi-なごみ-
+S	313925	白狐の嫁入り
 S	305914	ʚあやなɞ
 S	276319	しゃる-sharuJP
 S	231079	tazunora
@@ -49,7 +50,6 @@ S	209334	S3roRin
 S	200893	nyannyako
 S	200141	うにゃ㌠
 S	183746	えあ-ですよ
-S	172003	私は水の中です
 R	241065	tazunora
 R	155188	ウール105
 R	138873	S3roRin
@@ -90,8 +90,9 @@ d	186859024	ウール105
 d	108560496	白狐の嫁入り
 d	106179320	しゃる-sharuJP
 d	103600256	名もなき魔法使い	1
-s	645429	名もなき魔法使い	1
+s	680944	SAKANAKUN_紫穩
 s	405161	Nagomi-なごみ-
+s	313925	白狐の嫁入り
 s	305914	ʚあやなɞ
 s	276319	しゃる-sharuJP
 s	231079	tazunora
@@ -99,7 +100,6 @@ s	209334	S3roRin
 s	200893	nyannyako
 s	200141	うにゃ㌠
 s	183746	えあ-ですよ
-s	172003	私は水の中です
 r	241065	tazunora
 r	155188	ウール105
 r	138873	S3roRin
