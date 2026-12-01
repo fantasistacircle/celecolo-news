@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796160419
+t 1796166596
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -23,13 +23,13 @@ H	175	名もなき魔法使い	1
 L	109	Okazaki・楽
 L	103	＊アルフィン＊
 L	96	Lorzen
+L	96	Wíllíam
 L	95	S3roRin
-L	94	Wíllíam
 L	88	名もなき魔法使い	1
 L	88	aokudrop
 L	87	tazunora
 L	85	しゃる-sharuJP
-L	84	Nagomi-なごみ-
+L	85	Nagomi-なごみ-
 D	999999	niezheti
 D	999999	tazunora
 D	999999	aokudrop
@@ -52,6 +52,7 @@ S	276319	しゃる-sharuJP
 S	267670	nyannyako
 R	241065	tazunora
 R	155188	ウール105
+R	141308	Wíllíam
 R	138873	S3roRin
 R	121481	Rurukia
 R	113819	うにゃ㌠
@@ -59,7 +60,6 @@ R	111444	yuuto0410
 R	106661	白狐の嫁入り
 R	103535	名もなき魔法使い	1
 R	103461	Rsk_bk
-R	96549	しゃる-sharuJP
 A	148733	ʚあやなɞ
 A	84445	tazunora
 A	64538	__zumi
@@ -102,6 +102,7 @@ s	276319	しゃる-sharuJP
 s	267670	nyannyako
 r	241065	tazunora
 r	155188	ウール105
+r	141308	Wíllíam
 r	138873	S3roRin
 r	121481	Rurukia
 r	113819	うにゃ㌠
@@ -109,7 +110,6 @@ r	111444	yuuto0410
 r	106661	白狐の嫁入り
 r	103535	名もなき魔法使い	1
 r	103461	Rsk_bk
-r	96549	しゃる-sharuJP
 a	148733	ʚあやなɞ
 a	84445	tazunora
 a	64538	__zumi
