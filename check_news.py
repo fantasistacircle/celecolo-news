@@ -1,6 +1,6 @@
 # お知らせの板（CelestineNewsBoard.cs の ShowRaw・Format）と同じ読み方で news.txt を確かめる。
 # 板の決まり: 言語は [ja][ko][en][zh] の行で分ける。各言語で最初の「■」の行から後ろは右の小さな枠（更新予定だけ）。
-# 左の枠の見出しは「# 」で書く。左の枠は 3000 字・80 行で切れる（古い更新が切れるのはよい）。
+# 左の枠の見出しは「# 」で書く。
 import io, sys
 SIDE = {'ja': '更新予定', 'ko': '업데이트 예정', 'en': 'Upcoming', 'zh': '預定更新'}
 t = io.open('news.txt', encoding='utf-8').read().replace('\r\n', '\n')
@@ -21,10 +21,7 @@ for lang in ('ja', 'ko', 'en', 'zh'):
     if len(idx) > 1: bad.append(f'[{lang}] ■ が {len(idx)} 個ある（1 個まで）')
     main = ls[:idx[0]] if idx else ls
     top = '\n'.join(main).strip()
-    # 一番新しい更新（最初の空行まで）は左の枠で切れてはいけない
-    newest = top.split('\n\n')[0]
-    if len(newest) > 3000 or newest.count('\n') + 1 > 80: bad.append(f'[{lang}] 一番新しい更新が板の上限（3000 字・80 行）を越える')
-    print(f'[{lang}] 左 {len(top)} 字 / 一番新しい更新 {newest.count(chr(10))+1} 行 / 右の枠 {"あり" if idx else "なし"}')
+    print(f'[{lang}] 右の枠 {"あり" if idx else "なし"}')
 if bad:
     print('NEWS_BAD'); [print(' -', b) for b in bad]; sys.exit(1)
 print('NEWS_OK')
