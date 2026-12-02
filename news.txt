@@ -28,6 +28,10 @@ Update: Dec 1, 2026
 ・The Endless Wave result board now stays until the next match starts
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
+■Upcoming
+・Unsealed Wand: the wings will grow naturally from the orb
+・News board: shows new news without rejoining
+
 [ko]
 업데이트: 2026년 12월 2일
 # 새로운 것
@@ -87,6 +91,10 @@ Update: Dec 1, 2026
 ・제단 옆에 소비 MP가 정해지는 방식을 설명하는 판을 추가했습니다 (최대 MP가 많을수록 소비와 위력이 올라갑니다)
 ・퓨전 빔: 서로를 향해 쏴도 합체합니다
 ・클로버 카드 표시를 고쳤습니다
+
+■업데이트 예정
+・해방의 지팡이: 날개가 구슬에서 자연스럽게 돋아나도록 다듬습니다
+・공지 보드: 다시 들어오지 않아도 새 공지가 보입니다
 
 [ja]
 更新: 2026年12月2日
@@ -161,7 +169,10 @@ Update: Dec 1, 2026
 ・Sea the sky: 5秒間続きます（ダメージの合計は同じ）
 ・ダメージなどの数字の上限をなくしました
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+■更新予定
+・解放の杖の羽が、玉から自然に生えて見えるように直します
+・お知らせの板が、入り直さなくても新しい内容に変わるようにします
+
 [zh]
 更新：2026年12月2日
 # 新內容
@@ -234,3 +245,7 @@ Update: Dec 1, 2026
 ・世界排行榜：可以刪除自己的紀錄（取消了手動傳送的畫面）
 ・Sea the sky：持續5秒（總傷害不變）
 ・取消了傷害等數字的上限
+
+■預定更新
+・解放之杖：讓翅膀自然地從寶珠長出來
+・公告板：不用重新進入也能看到新的公告
