@@ -1,22 +1,16 @@
 [en]
 Update: Dec 2, 2026
 # New
-・4 Wand Appearances are now on sale at the shop stand (spell power stays the same; once bought, yours forever)
-・Area Shield: everyone casting inside grows it together, faster. It stays while anyone is inside
-・Normal: enemy attacks no longer knock you far away (less VR motion sickness)
-・Training: point at a button to see the numbers before and after
-・Damage table: in Settings > Screen UI Position, choose how many rows it shows with + and -
-・Inside Time Halt, damage shows "×2", and you can see other players' damage too
-・The shop now has a stand where you can pick up and try Wand Appearances
-・Spirit Altar has a new "Look" tab: choose your aura's color with GOLD (power stays the same). A mirror shows you while you choose
-・When Orchestra or stacked Tornadoes power up attacks, the damage numbers now show the multiplier
-・Fighting from outside the arena now earns EXP and GOLD too
-・Enemy attacks now start with light flying from the enemy, so you can see where they come from
-・Shots now hit anywhere on an enemy's visible body
+・4 Wand Appearances are now on sale at the shop stand
+・Area Shield: cast it together to grow it bigger
+・Normal: enemies no longer knock you far away
+・Training: point at a button to see the number after
+・Shop: pick up Wand Appearances to try them
+・Spirit Altar: choose your aura color
+・Fighting from outside the arena now earns EXP and GOLD
 # Small fixes
-・Fixed small display issues: the far-away spell distance setting now works for every spell, and Lv1 now shows on name tags
-・Fixed gameplay issues: boss toughness and attack areas now match what you see, and online sync issues are fixed
-・Fixed small display issues: damage table, Area Shield time left, menu layout, descriptions and translations
+・Settings > Screen UI Position: choose how many damage table rows to show
+・Hits and displays now match what you see
 
 Update: Dec 1, 2026
 ・Fixed online play where what you see could differ from player to player
@@ -29,28 +23,22 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
-・Unsealed Wand: the wings will grow naturally from the orb
-・News board: shows new news without rejoining
+・Area Shield will be easier to cast
+・Unsealed Wand: fixing the wing shape
 
 [ko]
 업데이트: 2026년 12월 2일
 # 새로운 것
-・상점 진열대에서 지팡이 외형 4종을 살 수 있습니다 (마법의 위력은 같음, 한 번 사면 계속 사용)
-・에어리어 실드: 안에서 함께 외우면 더 빨리 커집니다. 안에 누군가 있는 동안 사라지지 않습니다
-・Normal: 적의 공격에 크게 날아가지 않습니다 (VR 멀미 완화)
-・단련: 버튼을 가리키면 올리기 전과 후의 숫자가 보입니다
-・대미지 표: 설정의 「화면 UI 위치 조정」 중에 + 와 - 로 표시할 줄 수를 고를 수 있습니다
-・시간 정지 안에서 대미지에 「×2」가 표시되고, 다른 사람의 대미지도 보입니다
-・상점에 지팡이 외형을 손에 들고 시험해 볼 수 있는 받침대가 생겼습니다
-・정령의 제단에 「외형」 탭: GOLD로 오라 색을 고를 수 있습니다(강함은 그대로). 고를 때 거울에 자신이 비칩니다
-・오케스트라나 토네이도를 겹쳐 강해지면 대미지 숫자에 배율이 표시됩니다
+・상점 진열대에서 지팡이 외형 4종을 살 수 있습니다
+・에어리어 실드를 함께 외워 크게 키울 수 있습니다
+・Normal: 적에게 크게 날아가지 않습니다
+・단련: 버튼을 가리키면 올린 후의 숫자가 보입니다
+・상점에서 지팡이 외형을 손에 들고 시험할 수 있습니다
+・정령의 제단에서 오라 색을 고를 수 있습니다
 ・투기장 밖에서 싸워도 EXP와 GOLD를 받습니다
-・적의 기술은 그 적에게서 빛이 날아와 시작되어, 어디서 왔는지 알 수 있습니다
-・보이는 몸 어디를 맞혀도 명중합니다
 # 자잘한 수정
-・작은 표시 수정: 먼 곳의 마법을 보는 거리 설정이 모든 마법에 적용되고, 이름표에 Lv1 이 표시됩니다
-・보스의 단단함과 공격 범위를 보이는 대로 맞추고, 온라인 어긋남 등 플레이 문제를 고쳤습니다
-・대미지 표, 에어리어 실드 남은 시간, 메뉴 배치, 설명문, 번역 등 표시를 고쳤습니다
+・설정의 「화면 UI 위치 조정」에서 대미지 표의 줄 수를 고를 수 있습니다
+・판정과 표시를 보이는 대로 고쳤습니다
 
 업데이트: 2026년 12월 1일
 ・온라인에서 사람마다 화면에 보이는 모습이 어긋나던 문제를 고쳤습니다
@@ -93,28 +81,22 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
-・해방의 지팡이: 날개가 구슬에서 자연스럽게 돋아나도록 다듬습니다
-・공지 보드: 다시 들어오지 않아도 새 공지가 보입니다
+・에어리어 실드가 잘 나가지 않는 문제를 고칩니다
+・해방의 지팡이 날개 모양을 고칩니다
 
 [ja]
 更新: 2026年12月2日
 # 新しいこと
-・売り場の台で、杖の見た目4本を買えるようになりました（魔法の強さは同じ・一度買えばずっと使えます）
-・エリアシールドは、中でみんなで唱えると速く広がります。中にだれかいる間は消えません
-・Normalでは敵の攻撃で大きく吹き飛ばされなくなりました（VR酔いを減らす）
-・鍛錬のボタンに手を向けると、上げる前と後の数字が見えます
-・ダメージ表に出す行の数を、設定の「画面UIの位置調整」の間に＋と－で選べるようになりました
-・刻空の中では与えた傷に「×2」が出て、ほかの人の傷も見えます
-・お店に、杖の見た目を手に取って試せる台ができました
-・精霊の祭壇に「見た目」のタブ：オーラの色をGOLDで選べます（強さはそのまま）。選ぶ時は鏡に自分が映ります
-・オーケストラや竜巻を重ねて強くなった時、ダメージの数字に倍率が出ます
+・杖の見た目4本を、売り場で買えるようになりました
+・エリアシールドを、みんなで唱えて大きく育てられます
+・Normalで、敵に吹き飛ばされなくなりました
+・鍛錬のボタンに手を向けると、上げた後の数字が見えます
+・お店で、杖の見た目を手に取って試せます
+・精霊の祭壇で、オーラの色を選べます
 ・闘技場の外から戦っても、EXPとGOLDが入ります
-・敵の技は、撃った敵から光が飛んできて始まるので、どこから来たか分かります
-・見えている体のどこを撃っても当たるようになりました
 # 細かい直し
-・表示の小さな直し：遠くの魔法を見る距離の設定が全部の魔法に効くように、名札に Lv1 が出るように
-・ボスの硬さや技の当たる範囲を見た目どおりにし、オンラインのずれなど遊びの不具合を直しました
-・ダメージ表・エリアシールドの残り・メニューの並び・説明文・各言語など、表示の細かい所を直しました
+・設定の「画面UIの位置調整」で、ダメージ表の行の数を選べます
+・当たり判定と表示を、見た目どおりに直しました
 
 更新: 2026年12月1日
 ・オンラインで、人によって画面の見え方がずれる不具合を直しました
@@ -170,28 +152,22 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
-・解放の杖の羽が、玉から自然に生えて見えるように直します
-・お知らせの板が、入り直さなくても新しい内容に変わるようにします
+・エリアシールドが出にくいのを直します
+・解放の杖の羽の形を直します
 
 [zh]
 更新：2026年12月2日
 # 新內容
-・商店展示台現在可以購買4款魔杖外觀（魔法威力不變，買一次就能一直使用）
-・區域護盾：在裡面一起詠唱會擴大得更快。只要裡面有人就不會消失
-・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
-・鍛鍊：手指向按鈕時，可以看到提升前後的數值
-・傷害表：在設定的「畫面UI位置調整」中，可以用＋和－選擇顯示的行數
-・在刻空之中，造成的傷害會顯示「×2」，也能看到其他人的傷害
-・商店新增展示台，可以拿起來試用「法杖外觀」
-・精靈祭壇新增「外觀」分頁：可用 GOLD 選擇靈氣顏色（強度不變）。選擇時鏡子會映出自己
-・疊加管弦樂或龍捲風變強時，傷害數字會顯示倍率
-・在競技場外戰鬥也能獲得 EXP 和 GOLD
-・敵人的招式會從敵人身上飛出光芒後才發動，看得出從哪裡來
-・擊中敵人可見身體的任何部位都會命中
+・商店展示台可以購買4款魔杖外觀
+・區域護盾：大家一起詠唱，就能讓它長得更大
+・普通：不會再被敵人擊飛很遠
+・鍛鍊：手指向按鈕，就能看到提升後的數值
+・商店：可以拿起魔杖外觀試用
+・精靈祭壇：可以選擇靈氣的顏色
+・在競技場外戰鬥也能獲得EXP和GOLD
 # 細節修正
-・顯示的小修正：觀看遠處魔法的距離設定對所有魔法都有效，名牌上會顯示 Lv1
-・頭目的硬度與招式範圍改為和外觀一致，並修正線上不同步等遊玩問題
-・修正傷害表、區域護盾剩餘時間、選單排列、說明文與各語言等顯示細節
+・在設定的「畫面UI位置調整」中，可以選擇傷害表的行數
+・判定和顯示已改成與畫面一致
 
 更新：2026年12月1日
 ・修正了線上遊玩時，每個人畫面上看到的狀況不一致的問題
@@ -247,5 +223,5 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
-・解放之杖：讓翅膀自然地從寶珠長出來
-・公告板：不用重新進入也能看到新的公告
+・修正區域護盾不容易施放的問題
+・修正解放之杖的翅膀形狀
