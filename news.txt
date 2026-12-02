@@ -1,6 +1,6 @@
 [en]
 Update: Dec 2, 2026
-■New
+# New
 ・4 Wand Appearances are now on sale at the shop stand (spell power stays the same; once bought, yours forever)
 ・Area Shield: everyone casting inside grows it together, faster. It stays while anyone is inside
 ・Normal: enemy attacks no longer knock you far away (less VR motion sickness)
@@ -13,7 +13,7 @@ Update: Dec 2, 2026
 ・Fighting from outside the arena now earns EXP and GOLD too
 ・Enemy attacks now start with light flying from the enemy, so you can see where they come from
 ・Shots now hit anywhere on an enemy's visible body
-■Small fixes
+# Small fixes
 ・Fixed small display issues: the far-away spell distance setting now works for every spell, and Lv1 now shows on name tags
 ・Fixed gameplay issues: boss toughness and attack areas now match what you see, and online sync issues are fixed
 ・Fixed small display issues: damage table, Area Shield time left, menu layout, descriptions and translations
@@ -30,7 +30,7 @@ Update: Dec 1, 2026
 
 [ko]
 업데이트: 2026년 12월 2일
-■새로운 것
+# 새로운 것
 ・상점 진열대에서 지팡이 외형 4종을 살 수 있습니다 (마법의 위력은 같음, 한 번 사면 계속 사용)
 ・에어리어 실드: 안에서 함께 외우면 더 빨리 커집니다. 안에 누군가 있는 동안 사라지지 않습니다
 ・Normal: 적의 공격에 크게 날아가지 않습니다 (VR 멀미 완화)
@@ -43,7 +43,7 @@ Update: Dec 1, 2026
 ・투기장 밖에서 싸워도 EXP와 GOLD를 받습니다
 ・적의 기술은 그 적에게서 빛이 날아와 시작되어, 어디서 왔는지 알 수 있습니다
 ・보이는 몸 어디를 맞혀도 명중합니다
-■자잘한 수정
+# 자잘한 수정
 ・작은 표시 수정: 먼 곳의 마법을 보는 거리 설정이 모든 마법에 적용되고, 이름표에 Lv1 이 표시됩니다
 ・보스의 단단함과 공격 범위를 보이는 대로 맞추고, 온라인 어긋남 등 플레이 문제를 고쳤습니다
 ・대미지 표, 에어리어 실드 남은 시간, 메뉴 배치, 설명문, 번역 등 표시를 고쳤습니다
@@ -90,7 +90,7 @@ Update: Dec 1, 2026
 
 [ja]
 更新: 2026年12月2日
-■新しいこと
+# 新しいこと
 ・売り場の台で、杖の見た目4本を買えるようになりました（魔法の強さは同じ・一度買えばずっと使えます）
 ・エリアシールドは、中でみんなで唱えると速く広がります。中にだれかいる間は消えません
 ・Normalでは敵の攻撃で大きく吹き飛ばされなくなりました（VR酔いを減らす）
@@ -103,7 +103,7 @@ Update: Dec 1, 2026
 ・闘技場の外から戦っても、EXPとGOLDが入ります
 ・敵の技は、撃った敵から光が飛んできて始まるので、どこから来たか分かります
 ・見えている体のどこを撃っても当たるようになりました
-■細かい直し
+# 細かい直し
 ・表示の小さな直し：遠くの魔法を見る距離の設定が全部の魔法に効くように、名札に Lv1 が出るように
 ・ボスの硬さや技の当たる範囲を見た目どおりにし、オンラインのずれなど遊びの不具合を直しました
 ・ダメージ表・エリアシールドの残り・メニューの並び・説明文・各言語など、表示の細かい所を直しました
@@ -164,7 +164,7 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
 [zh]
 更新：2026年12月2日
-■新內容
+# 新內容
 ・商店展示台現在可以購買4款魔杖外觀（魔法威力不變，買一次就能一直使用）
 ・區域護盾：在裡面一起詠唱會擴大得更快。只要裡面有人就不會消失
 ・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
@@ -177,7 +177,7 @@ Update: Dec 1, 2026
 ・在競技場外戰鬥也能獲得 EXP 和 GOLD
 ・敵人的招式會從敵人身上飛出光芒後才發動，看得出從哪裡來
 ・擊中敵人可見身體的任何部位都會命中
-■細節修正
+# 細節修正
 ・顯示的小修正：觀看遠處魔法的距離設定對所有魔法都有效，名牌上會顯示 Lv1
 ・頭目的硬度與招式範圍改為和外觀一致，並修正線上不同步等遊玩問題
 ・修正傷害表、區域護盾剩餘時間、選單排列、說明文與各語言等顯示細節
