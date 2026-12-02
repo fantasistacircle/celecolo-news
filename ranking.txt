@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796166596
+t 1796172667
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -20,7 +20,7 @@ H	187	幽蓝晶crystal
 H	185	名もなき魔法使い	1
 H	175	くまさん01
 H	175	名もなき魔法使い	1
-L	109	Okazaki・楽
+L	110	Okazaki・楽
 L	103	＊アルフィン＊
 L	96	Lorzen
 L	96	Wíllíam
@@ -58,8 +58,8 @@ R	121481	Rurukia
 R	113819	うにゃ㌠
 R	111444	yuuto0410
 R	106661	白狐の嫁入り
+R	105817	名もなき魔法使い	1
 R	103535	名もなき魔法使い	1
-R	103461	Rsk_bk
 A	148733	ʚあやなɞ
 A	84445	tazunora
 A	64538	__zumi
@@ -108,8 +108,8 @@ r	121481	Rurukia
 r	113819	うにゃ㌠
 r	111444	yuuto0410
 r	106661	白狐の嫁入り
+r	105817	名もなき魔法使い	1
 r	103535	名もなき魔法使い	1
-r	103461	Rsk_bk
 a	148733	ʚあやなɞ
 a	84445	tazunora
 a	64538	__zumi
