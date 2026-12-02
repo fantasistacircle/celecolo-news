@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796188626
+t 1796197279
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -20,13 +20,13 @@ H	189	白狐の嫁入り
 H	187	幽蓝晶crystal
 H	185	名もなき魔法使い	1
 H	175	くまさん01
-L	111	Okazaki・楽
+L	112	Okazaki・楽
 L	103	＊アルフィン＊
 L	96	Lorzen
 L	96	Wíllíam
 L	95	S3roRin
+L	92	aokudrop
 L	88	名もなき魔法使い	1
-L	88	aokudrop
 L	87	tazunora
 L	85	しゃる-sharuJP
 L	85	Nagomi-なごみ-
@@ -82,7 +82,7 @@ g	4905455513	くまさん01
 g	4490772387	しゃる-sharuJP
 d	2311151872	niezheti
 d	582770048	tazunora
-d	369920128	aokudrop
+d	405241632	aokudrop
 d	353736896	FaoraRest
 d	308709472	ʜʜʜʜ
 d	267965216	名もなき魔法使い	1
