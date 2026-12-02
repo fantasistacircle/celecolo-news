@@ -1,20 +1,15 @@
 [en]
 Update: Dec 2, 2026
+■New
 ・The shop now has a stand where you can pick up and try Wand Appearances
-・Hits now land anywhere on an enemy's visible body (legs, head, wings, arms, and from above), for every enemy
-・Enemy attacks now start with light flying from the enemy that cast them
-・Crimson Fiend, Bronze Warden and Spirit King no longer get tougher with more players or at range. The Night-Wing Knight's dive and other attack areas now match what you see
-・Players fighting from outside the arena now get EXP and GOLD too. Players idling outside get none, and their best record and ranking don't go up
-・Your Sugar partner going down in the arena no longer sends you back to the entrance when you are outside
-・Fixed online issues where enemy attacks didn't appear for some players and damage was counted too high
-・The "All" damage table shows the top players, so it is now called "Top"
-・When Orchestra or stacked Tornadoes make attacks stronger, the damage numbers now show the multiplier
-・Area Shield: the time left shows as a thin bar under the number on the HP row and in the dome's brightness
-・Spirit Altar: the training gain shows on every row. A mirror appears on the left while you choose auras. New 3rd tab "Look": choose aura colors with GOLD, separate from power
-・Menu: the BGM board is back in the center, with the two voice settings right next to it
-・"Wand Appearance": the twist of your grip no longer stops partway
-・Love Beam's description now says the two of you share HP and MP
-・The mirror, music board, Love Beam text and hand-pointer labels now show in 한국어, English and 中文
+・Spirit Altar has a new "Look" tab: choose your aura's color with GOLD (power stays the same). A mirror shows you while you choose
+・When Orchestra or stacked Tornadoes power up attacks, the damage numbers now show the multiplier
+・Fighting from outside the arena now earns EXP and GOLD too
+・Enemy attacks now start with light flying from the enemy, so you can see where they come from
+・Shots now hit anywhere on an enemy's visible body
+■Small fixes
+・Fixed gameplay issues: boss toughness and attack areas now match what you see, and online sync issues are fixed
+・Fixed small display issues: damage table, Area Shield time left, menu layout, descriptions and translations
 
 Update: Dec 1, 2026
 ・Fixed online play where what you see could differ from player to player
@@ -35,21 +30,16 @@ Update: Dec 1, 2026
 
 [ko]
 업데이트: 2026년 12월 2일
-・상점에 지팡이 외형을 손에 들고 시험해 볼 수 있는 진열대를 두었습니다
-・모든 적이 보이는 몸(다리・머리・날개・팔, 위에서도)을 쏘면 맞도록 고쳤습니다
-・적의 기술은 쏜 적의 몸에서 빛이 날아와 시작되도록 했습니다
-・붉은 옷의 마족・청동의 파수꾼・어둠의 영왕의 단단함이 인원수나 공격 거리에 따라 바뀌지 않도록 했습니다. 밤날개 기사의 급강하 등 기술이 맞는 범위도 보이는 모습에 맞췄습니다
-・투기장 밖에서 싸운 사람도 EXP와 GOLD를 받도록 했습니다. 밖에서 아무것도 하지 않는 사람은 받지 않고, 최고 기록과 랭킹도 오르지 않습니다
-・커플 상대가 투기장에서 쓰러져도, 밖에 있는 내가 입구로 돌아가지 않도록 했습니다
-・온라인에서 사람에 따라 적의 기술이 나오지 않거나 대미지가 많이 세어지던 문제를 고쳤습니다
-・대미지 표의 「전원」은 많은 순으로 상위를 보여 주는 표라서 「상위」로 이름을 바꿨습니다
-・오케스트라나 회오리를 겹쳐 강해졌을 때 대미지 숫자에 배율이 나옵니다
-・에리어 실드의 남은 시간이 HP 줄 숫자 아래의 가는 막대와 돔의 밝기로 보입니다
-・정령의 제단: 단련으로 오르는 만큼이 모든 줄에 나옵니다. 오라를 고를 때 왼쪽에 거울이 나옵니다. 세 번째 탭 「모습」에서 위력과 별개로 오라 색을 GOLD로 고를 수 있습니다
-・메뉴의 BGM 판을 가운데로 되돌리고, 목소리 설정 2장을 바로 오른쪽에 놓았습니다
-・「지팡이 외형」에서 쥐는 비틀기가 중간에 멈추지 않게 했습니다
-・러브 빔 설명에 「두 사람이 체력과 MP를 공유」를 적었습니다
-・거울・음악 판・러브 빔의 글자・손을 향했을 때의 글자 등이 한국어・English・中文으로도 나옵니다
+■새로운 것
+・상점에 지팡이 외형을 손에 들고 시험해 볼 수 있는 받침대가 생겼습니다
+・정령의 제단에 「외형」 탭: GOLD로 오라 색을 고를 수 있습니다(강함은 그대로). 고를 때 거울에 자신이 비칩니다
+・오케스트라나 토네이도를 겹쳐 강해지면 대미지 숫자에 배율이 표시됩니다
+・투기장 밖에서 싸워도 EXP와 GOLD를 받습니다
+・적의 기술은 그 적에게서 빛이 날아와 시작되어, 어디서 왔는지 알 수 있습니다
+・보이는 몸 어디를 맞혀도 명중합니다
+■자잘한 수정
+・보스의 단단함과 공격 범위를 보이는 대로 맞추고, 온라인 어긋남 등 플레이 문제를 고쳤습니다
+・대미지 표, 에어리어 실드 남은 시간, 메뉴 배치, 설명문, 번역 등 표시를 고쳤습니다
 
 업데이트: 2026년 12월 1일
 ・온라인에서 사람마다 화면에 보이는 모습이 어긋나던 문제를 고쳤습니다
@@ -100,21 +90,16 @@ Update: Dec 1, 2026
 
 [ja]
 更新: 2026年12月2日
-・お店に、杖の見た目を手に取って試せる台を置きました
-・どの敵も、見えている体（足・頭・翼・腕も、上からも）を撃てば当たるように直しました
-・敵の技は、撃った敵の体から光が飛んできて始まるようにしました
-・紅衣の魔族・青銅の番人・闇の霊王の硬さが、人数や攻撃の距離で変わらないようにしました。夜翼の騎士の急降下などの当たる範囲も見た目に合わせました
-・闘技場の外から戦った人にもEXPとGOLDが入るようにしました。外で何もしていない人には入らず、最高記録とランキングも伸びません
-・お砂糖の相手が闘技場で倒れても、外にいる自分が入口へ戻されないようにしました
-・オンラインで、人によって敵の技が出ない不具合と、ダメージが多く数えられる不具合を直しました
-・ダメージ表の「全員」は、多い順の上位を出す表なので「上位」という名前にしました
+■新しいこと
+・お店に、杖の見た目を手に取って試せる台ができました
+・精霊の祭壇に「見た目」のタブ：オーラの色をGOLDで選べます（強さはそのまま）。選ぶ時は鏡に自分が映ります
 ・オーケストラや竜巻を重ねて強くなった時、ダメージの数字に倍率が出ます
-・エリアシールドの残りが、HPの行の数字の下の細い棒とドームの明るさで分かります
-・精霊の祭壇：鍛錬で上がる分がどの行にも出ます。オーラを選ぶ時は左に鏡が出ます。3つ目のタブ「見た目」で、強さとは別にオーラの色をGOLDで選べます
-・メニューのBGMの板を真ん中に戻し、声の設定の2枚をそのすぐ右に並べました
-・「杖の見た目」の持ち方のひねりが、途中で止まらなくなりました
-・ラブビームの説明に「ふたりの体力とMPを共有」を書きました
-・鏡・音楽の板・ラブビームの字・手を向けた時の字などが、韓国語・英語・中国語でも出るようにしました
+・闘技場の外から戦っても、EXPとGOLDが入ります
+・敵の技は、撃った敵から光が飛んできて始まるので、どこから来たか分かります
+・見えている体のどこを撃っても当たるようになりました
+■細かい直し
+・ボスの硬さや技の当たる範囲を見た目どおりにし、オンラインのずれなど遊びの不具合を直しました
+・ダメージ表・エリアシールドの残り・メニューの並び・説明文・各言語など、表示の細かい所を直しました
 
 更新: 2026年12月1日
 ・オンラインで、人によって画面の見え方がずれる不具合を直しました
@@ -179,21 +164,16 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
 [zh]
 更新：2026年12月2日
-・商店新增展示台，可以拿起法杖外觀試用
-・修正為：所有敵人只要打中看得到的身體（腳、頭、翅膀、手臂，從上方也可以）就會命中
-・敵人的招式，現在會先從施放的敵人身上飛出光芒再發動
-・紅衣魔族・青銅守衛・黑暗靈王的耐打程度，不再因人數或攻擊距離而改變。夜翼騎士的俯衝等招式的命中範圍，也和看到的樣子一致了
-・從鬥技場外參與戰鬥的人，現在也能獲得EXP和GOLD。在場外什麼都沒做的人不會獲得，最高紀錄和排行榜也不會提升
-・情侶的對象在鬥技場倒下時，人在場外的自己不會再被送回入口
-・修正了線上遊玩時，部分玩家看不到敵人招式、傷害被多算的問題
-・傷害表的「全員」其實是依多寡顯示前幾名的表，因此改名為「前幾名」
-・管弦樂團或疊加龍捲風讓招式變強時，傷害數字會顯示倍率
-・區域護盾的剩餘時間，會顯示在HP列數字下方的細條和圓頂的亮度上
-・精靈祭壇：每一列都會顯示訓練提升的數值。選擇靈氣時左邊會出現鏡子。第3個分頁「外觀」可以和強度分開，用GOLD選擇靈氣的顏色
-・選單的BGM看板回到正中央，聲音設定的2片放在它的右邊
-・「法杖外觀」的握杖扭轉角度不會再中途停住
-・愛心光束的說明加上了「兩人共享體力與MP」
-・鏡子、音樂看板、愛心光束的文字、手指向時的文字等，現在也會以한국어・English・中文顯示
+■新內容
+・商店新增展示台，可以拿起來試用「法杖外觀」
+・精靈祭壇新增「外觀」分頁：可用 GOLD 選擇靈氣顏色（強度不變）。選擇時鏡子會映出自己
+・疊加管弦樂或龍捲風變強時，傷害數字會顯示倍率
+・在競技場外戰鬥也能獲得 EXP 和 GOLD
+・敵人的招式會從敵人身上飛出光芒後才發動，看得出從哪裡來
+・擊中敵人可見身體的任何部位都會命中
+■細節修正
+・頭目的硬度與招式範圍改為和外觀一致，並修正線上不同步等遊玩問題
+・修正傷害表、區域護盾剩餘時間、選單排列、說明文與各語言等顯示細節
 
 更新：2026年12月1日
 ・修正了線上遊玩時，每個人畫面上看到的狀況不一致的問題
