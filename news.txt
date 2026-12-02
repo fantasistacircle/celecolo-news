@@ -1,8 +1,20 @@
 [en]
-【Bug notice (Dec 1)】
-・Fixed the Night-Wing Knight (flying enemy) being far too tough. Damage now always lands normally, and its HP is about the same as other mid-sized enemies
-・The enemies that appear with the knight are also back to normal toughness
-・Also fixed the Night-Wing Knight's position appearing to jump around
+Update: Dec 2, 2026
+・The shop now has a stand where you can pick up and try Wand Appearances
+・Hits now land anywhere on an enemy's visible body (legs, head, wings, arms, and from above), for every enemy
+・Enemy attacks now start with light flying from the enemy that cast them
+・Crimson Fiend, Bronze Warden and Spirit King no longer get tougher with more players or at range. The Night-Wing Knight's dive and other attack areas now match what you see
+・Players fighting from outside the arena now get EXP and GOLD too. Players idling outside get none, and their best record and ranking don't go up
+・Your Sugar partner going down in the arena no longer sends you back to the entrance when you are outside
+・Fixed online issues where enemy attacks didn't appear for some players and damage was counted too high
+・The "All" damage table shows the top players, so it is now called "Top"
+・When Orchestra or stacked Tornadoes make attacks stronger, the damage numbers now show the multiplier
+・Area Shield: the time left shows as a thin bar under the number on the HP row and in the dome's brightness
+・Spirit Altar: the training gain shows on every row. A mirror appears on the left while you choose auras. New 3rd tab "Look": choose aura colors with GOLD, separate from power
+・Menu: the BGM board is back in the center, with the two voice settings right next to it
+・"Wand Appearance": the twist of your grip no longer stops partway
+・Love Beam's description now says the two of you share HP and MP
+・The mirror, music board, Love Beam text and hand-pointer labels now show in 한국어, English and 中文
 
 Update: Dec 1, 2026
 ・Fixed online play where what you see could differ from player to player
@@ -12,51 +24,32 @@ Update: Dec 1, 2026
 ・HP/MP panel and damage table: while holding them, resize with the mouse wheel (VR: stick)
 ・When "Hear far-away voices" is ON, you can now set the voice volume
 ・The Endless Wave result board now stays until the next match starts
-・"Wand Look": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
-
-Update: Nov 30, 2026
-・Spell balance adjustments
-　- Music spells and more: like other attack spells, they now grow stronger with Max MP (MP cost grows too)
-　- Issen: no more upkeep while active, so you can keep it out
-　- Snowman Summon: healing growth reduced
-　- Lumina Burst: power and MP cost now ramp up gradually faster the longer you hold it
-・Added Achievements. Point at the stars in the plaza sky for details (if you've played before, your past records count all at once)
-・New spellbook in the shop: "Area Shield". A dome of light protects allies inside. When anyone casts it inside, it stacks: stronger, wider, longer
-・Up to Lv25, you get the GOLD and EXP for clearing a Wave even while down
-・Leveling up fully restores HP and MP (and gets you back up if you're down)
-・Fixed Hard enemies hitting far too hard (now just a bit stronger than Normal)
-・Endurance Wave from Wave 100: the arena now widens in Hard instead of Normal (Normal no longer widens)
-・Still Rift: enemies inside the space take 2x damage
-・Try element combos (2x) on the training dummy
-・Damage by spell: choose Hide / Me / All for the in-match table in Settings
-・New settings: "Others' magic range", SFX volume, and "Hear far-away voices". BGM volume is now saved
-・You can now choose how your wand looks from "Wand Look" in the menu (including the 20 wands placed in the plaza)
-・Spirit Altar: new aura "Max HP". Choose how training cards are laid out: "2 Rows" or "Normal"
-・Fixed getting EXP and being hit by boss attacks while outside the arena
-・Fixed spells sometimes not following the wand's direction on other players' screens
-・Other small display fixes
-
-Update: Nov 29, 2026
-・Spell balance adjustments
-・New spellbook in the shop: "My Name Is――!"
-・At the altar and the shop, VR players now get an aiming line from the wand tip
-・Added a board next to the altar explaining how MP cost is decided (higher max MP = higher cost and power)
-・Fusion Beam: also fuses when two players fire at each other
-・Fixed the Clover card display
+・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
 ・Normal: enemy attacks will no longer knock you far away (less VR motion sickness)
-・Hits will land anywhere on an enemy's visible body (bosses too)
 ・Quick fixes to enemy strength without a world update, so bugs get fixed sooner
 ・Review of the performance settings
 ・Bug fixes, balance changes and more
 ・More spells
 
 [ko]
-【버그 안내 (12/1)】
-・밤날개 기사(하늘을 나는 적)가 지나치게 단단한 문제를 고쳤습니다. 대미지가 항상 정상적으로 들어가고, 체력도 다른 중간 크기의 적과 비슷해집니다
-・기사와 함께 나오는 적도 똑같이 보통 단단함으로 고쳤습니다
-・밤날개 기사의 위치가 순간이동하듯 보이는 문제도 고쳤습니다
+업데이트: 2026년 12월 2일
+・상점에 지팡이 외형을 손에 들고 시험해 볼 수 있는 진열대를 두었습니다
+・모든 적이 보이는 몸(다리・머리・날개・팔, 위에서도)을 쏘면 맞도록 고쳤습니다
+・적의 기술은 쏜 적의 몸에서 빛이 날아와 시작되도록 했습니다
+・붉은 옷의 마족・청동의 파수꾼・어둠의 영왕의 단단함이 인원수나 공격 거리에 따라 바뀌지 않도록 했습니다. 밤날개 기사의 급강하 등 기술이 맞는 범위도 보이는 모습에 맞췄습니다
+・투기장 밖에서 싸운 사람도 EXP와 GOLD를 받도록 했습니다. 밖에서 아무것도 하지 않는 사람은 받지 않고, 최고 기록과 랭킹도 오르지 않습니다
+・커플 상대가 투기장에서 쓰러져도, 밖에 있는 내가 입구로 돌아가지 않도록 했습니다
+・온라인에서 사람에 따라 적의 기술이 나오지 않거나 대미지가 많이 세어지던 문제를 고쳤습니다
+・대미지 표의 「전원」은 많은 순으로 상위를 보여 주는 표라서 「상위」로 이름을 바꿨습니다
+・오케스트라나 회오리를 겹쳐 강해졌을 때 대미지 숫자에 배율이 나옵니다
+・에리어 실드의 남은 시간이 HP 줄 숫자 아래의 가는 막대와 돔의 밝기로 보입니다
+・정령의 제단: 단련으로 오르는 만큼이 모든 줄에 나옵니다. 오라를 고를 때 왼쪽에 거울이 나옵니다. 세 번째 탭 「모습」에서 위력과 별개로 오라 색을 GOLD로 고를 수 있습니다
+・메뉴의 BGM 판을 가운데로 되돌리고, 목소리 설정 2장을 바로 오른쪽에 놓았습니다
+・「지팡이 외형」에서 쥐는 비틀기가 중간에 멈추지 않게 했습니다
+・러브 빔 설명에 「두 사람이 체력과 MP를 공유」를 적었습니다
+・거울・음악 판・러브 빔의 글자・손을 향했을 때의 글자 등이 한국어・English・中文으로도 나옵니다
 
 업데이트: 2026년 12월 1일
 ・온라인에서 사람마다 화면에 보이는 모습이 어긋나던 문제를 고쳤습니다
@@ -66,7 +59,7 @@ Update: Nov 29, 2026
 ・HP・MP 판과 대미지 표: 잡은 채로 휠(VR은 스틱)로 크기를 바꿀 수 있습니다
 ・「멀리 있는 목소리도 듣기」를 ON으로 하면 목소리 음량을 바꿀 수 있습니다
 ・내구 Wave의 결과 카드가 다음 경기가 시작될 때까지 남습니다
-・「지팡이 모습」에서 지팡이를 쥐는 비틀기 각도를 바꾸고(PC는 지팡이를 든 채 휠), 상점에서 산 지팡이도 고를 수 있습니다
+・「지팡이 외형」에서 지팡이를 쥐는 비틀기 각도를 바꾸고(PC는 지팡이를 든 채 휠), 상점에서 산 지팡이도 고를 수 있습니다
 
 업데이트: 2026년 11월 30일
 ・마법 밸런스를 조정했습니다
@@ -84,7 +77,7 @@ Update: Nov 29, 2026
 ・훈련 인형으로 속성 조합(2배)을 시험할 수 있습니다
 ・기술별 대미지 표: 경기 중 표시를 설정에서 「숨김／나／전원」 중에서 고를 수 있습니다.
 ・설정에 「다른 사람 마법 보는 거리」(슬라이더)・「효과음」 음량・「멀리 있는 목소리도 듣기」(처음은 OFF)를 추가했습니다. BGM 음량을 기억합니다
-・메뉴의 「지팡이 모습」에서 들고 있는 지팡이의 모습을 고를 수 있게 되었습니다 (광장에 놓인 지팡이 20개도 고를 수 있습니다)
+・메뉴의 「지팡이 외형」에서 들고 있는 지팡이의 모습을 고를 수 있게 되었습니다 (광장에 놓인 지팡이 20개도 고를 수 있습니다)
 ・정령의 제단: 오라에 「최대 HP」를 추가했습니다. 단련 카드의 배치를 「2줄」「보통」 중에서 고를 수 있습니다
 ・투기장 밖에서 경험치가 들어오고 보스의 공격이 닿던 문제를 고쳤습니다
 ・다른 사람 화면에서 마법이 지팡이 방향으로 나가지 않던 문제를 고쳤습니다
@@ -98,31 +91,30 @@ Update: Nov 29, 2026
 ・퓨전 빔: 서로를 향해 쏴도 합체합니다
 ・클로버 카드 표시를 고쳤습니다
 
-업데이트: 2026년 11월 28일 (3)
-・적의 강함과 Wave를 크게 조정했습니다
-・Wave 표지의 색이 적의 강함에 따라 바뀝니다 (Hard는 보라 계열)
-・전투 중 BGM과 로비 BGM을 따로, 메뉴 아래에서도 고를 수 있습니다
-・눈사람의 MP 회복이 동료 모두에게 닿습니다
-・회오리를 겹치면 위력이 2배, 4배, 8배로 커집니다 (겹치는 동안 최대 MP의 1%/초)
-・젖은 적은 번개, 덩굴이 감긴 적은 불 대미지를 2배 받습니다
-・설정에 「가장 가볍게 하기」를 추가했습니다
-・Wave 결과판에 참가한 모두가 나옵니다
-・월드 랭킹: 자기 기록을 지울 수 있습니다 (수동 전송 화면은 없앴습니다)
-・Sea the sky 효과 시간을 5초로 했습니다 (합계 대미지는 같음)
-・대미지 등 숫자의 상한을 없앴습니다
-
 ■업데이트 예정
 ・Normal: 적의 공격에 크게 날아가지 않게 됩니다 (VR 멀미 완화)
-・모든 적(보스 포함)이 보이는 몸(발끝부터 머리까지) 어디를 쏴도 맞도록 고칩니다
 ・월드를 다시 만들지 않고도 적의 강함 등을 밖에서 빠르게 고칠 수 있는 구조를 넣습니다 (문제를 바로 고칠 수 있도록)
 ・경량화 설정 재검토
 ・버그 수정・밸런스 조정 등
 ・마법 추가
+
 [ja]
-【不具合のお知らせ（12/1）】
-・夜翼の騎士（空を飛ぶ敵）が硬すぎる不具合を直しました。ダメージがいつも普通に入り、体力もほかの中くらいの敵と同じくらいになります
-・騎士と一緒に出る敵も、同じく普通の硬さに直しました
-・夜翼の騎士の位置が飛んで見える不具合も直しました
+更新: 2026年12月2日
+・お店に、杖の見た目を手に取って試せる台を置きました
+・どの敵も、見えている体（足・頭・翼・腕も、上からも）を撃てば当たるように直しました
+・敵の技は、撃った敵の体から光が飛んできて始まるようにしました
+・紅衣の魔族・青銅の番人・闇の霊王の硬さが、人数や攻撃の距離で変わらないようにしました。夜翼の騎士の急降下などの当たる範囲も見た目に合わせました
+・闘技場の外から戦った人にもEXPとGOLDが入るようにしました。外で何もしていない人には入らず、最高記録とランキングも伸びません
+・お砂糖の相手が闘技場で倒れても、外にいる自分が入口へ戻されないようにしました
+・オンラインで、人によって敵の技が出ない不具合と、ダメージが多く数えられる不具合を直しました
+・ダメージ表の「全員」は、多い順の上位を出す表なので「上位」という名前にしました
+・オーケストラや竜巻を重ねて強くなった時、ダメージの数字に倍率が出ます
+・エリアシールドの残りが、HPの行の数字の下の細い棒とドームの明るさで分かります
+・精霊の祭壇：鍛錬で上がる分がどの行にも出ます。オーラを選ぶ時は左に鏡が出ます。3つ目のタブ「見た目」で、強さとは別にオーラの色をGOLDで選べます
+・メニューのBGMの板を真ん中に戻し、声の設定の2枚をそのすぐ右に並べました
+・「杖の見た目」の持ち方のひねりが、途中で止まらなくなりました
+・ラブビームの説明に「ふたりの体力とMPを共有」を書きました
+・鏡・音楽の板・ラブビームの字・手を向けた時の字などが、韓国語・英語・中国語でも出るようにしました
 
 更新: 2026年12月1日
 ・オンラインで、人によって画面の見え方がずれる不具合を直しました
@@ -179,18 +171,29 @@ Update: Nov 29, 2026
 
 ■更新予定
 ・Normalでは敵の攻撃で大きく吹き飛ばされなくなります（VR酔いを減らす）
-・どの敵も（ボスも）、見えている体（足元から頭まで）に撃てば当たるように直します
 ・ワールドを組み直さなくても、敵の強さなどを外から素早く直せる仕組みを入れます（不具合をすぐ直すため）
 ・軽量化設定の見直し
 ・不具合修正・バランス調整等
 ・魔法の追加
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
 [zh]
-【問題通知（12/1）】
-・修正了夜翼騎士（會飛的敵人）太過耐打的問題。傷害現在都會正常打進去，HP也和其他中型敵人差不多
-・和騎士一起出現的敵人也同樣修正為普通的耐打程度
-・也修正了夜翼騎士的位置看起來會跳動的問題
+更新：2026年12月2日
+・商店新增展示台，可以拿起法杖外觀試用
+・修正為：所有敵人只要打中看得到的身體（腳、頭、翅膀、手臂，從上方也可以）就會命中
+・敵人的招式，現在會先從施放的敵人身上飛出光芒再發動
+・紅衣魔族・青銅守衛・黑暗靈王的耐打程度，不再因人數或攻擊距離而改變。夜翼騎士的俯衝等招式的命中範圍，也和看到的樣子一致了
+・從鬥技場外參與戰鬥的人，現在也能獲得EXP和GOLD。在場外什麼都沒做的人不會獲得，最高紀錄和排行榜也不會提升
+・情侶的對象在鬥技場倒下時，人在場外的自己不會再被送回入口
+・修正了線上遊玩時，部分玩家看不到敵人招式、傷害被多算的問題
+・傷害表的「全員」其實是依多寡顯示前幾名的表，因此改名為「前幾名」
+・管弦樂團或疊加龍捲風讓招式變強時，傷害數字會顯示倍率
+・區域護盾的剩餘時間，會顯示在HP列數字下方的細條和圓頂的亮度上
+・精靈祭壇：每一列都會顯示訓練提升的數值。選擇靈氣時左邊會出現鏡子。第3個分頁「外觀」可以和強度分開，用GOLD選擇靈氣的顏色
+・選單的BGM看板回到正中央，聲音設定的2片放在它的右邊
+・「法杖外觀」的握杖扭轉角度不會再中途停住
+・愛心光束的說明加上了「兩人共享體力與MP」
+・鏡子、音樂看板、愛心光束的文字、手指向時的文字等，現在也會以한국어・English・中文顯示
 
 更新：2026年12月1日
 ・修正了線上遊玩時，每個人畫面上看到的狀況不一致的問題
@@ -247,7 +250,6 @@ Update: Nov 29, 2026
 
 ■預定更新
 ・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
-・將修正為：所有敵人（包括首領）只要打中看得到的身體（從腳到頭）就會命中
 ・加入不必重建世界、也能從外部快速調整敵人強度等數值的機制，讓問題能馬上修正
 ・重新檢討效能設定
 ・修正問題、調整平衡等
