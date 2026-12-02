@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796213937
+t 1796222800
 N	350	tazunora
 N	350	aokudrop
 N	313	__zumi
@@ -10,6 +10,7 @@ N	273	FaoraRest
 N	267	白狐の嫁入り
 N	261	Okazaki・楽
 N	259	ウール105
+H	191	nyannyako
 H	190	aokudrop
 H	190	Akn_
 H	190	FaoraRest
@@ -19,38 +20,38 @@ H	189	SAKANAKUN_紫穩
 H	189	白狐の嫁入り
 H	187	幽蓝晶crystal
 H	185	名もなき魔法使い	1
-H	175	くまさん01
 L	112	Okazaki・楽
-L	104	＊アルフィン＊
-L	100	Wíllíam
+L	106	＊アルフィン＊
+L	103	Wíllíam
 L	96	Lorzen
+L	96	aokudrop
 L	95	S3roRin
-L	93	aokudrop
-L	89	名もなき魔法使い	1
+L	92	名もなき魔法使い	1
+L	89	Nagomi-なごみ-
+L	89	nyannyako
 L	87	tazunora
-L	87	Nagomi-なごみ-
-L	86	しゃる-sharuJP
 D	999999	niezheti
 D	999999	tazunora
 D	999999	くまさん01
 D	999999	aokudrop
 D	999999	FaoraRest
+D	999999	Akn_
 D	999999	ʜʜʜʜ
 D	999999	名もなき魔法使い	1
 D	999999	名もなき魔法使い	1
 D	999999	yuuto0410
-D	999999	ウール105
 S	999999	Akn_
 S	841828	SAKANAKUN_紫穩
 S	792734	くまさん01
+S	707621	nyannyako
 S	643987	FaoraRest
 S	481308	aokudrop
 S	423371	ʚあやなɞ
 S	405161	Nagomi-なごみ-
 S	313925	白狐の嫁入り
 S	276319	しゃる-sharuJP
-S	267670	nyannyako
 R	241065	tazunora
+R	169050	Akn_
 R	155188	ウール105
 R	141308	Wíllíam
 R	138873	S3roRin
@@ -59,14 +60,13 @@ R	113819	うにゃ㌠
 R	111444	yuuto0410
 R	106661	白狐の嫁入り
 R	105817	名もなき魔法使い	1
-R	103535	名もなき魔法使い	1
 A	148733	ʚあやなɞ
 A	84445	tazunora
 A	64538	__zumi
 A	58988	FaoraRest
 A	58330	aokudrop
 A	57548	S3roRin
-A	48848	nyannyako
+A	56648	nyannyako
 A	43893	すかい_zZ
 A	43882	sakuto251
 A	41401	私は水の中です
@@ -78,29 +78,30 @@ g	30865262021	FaoraRest
 g	29914664087	くまさん01
 g	15126186566	名もなき魔法使い	1
 g	13334475893	ʜʜʜʜ
+g	10548822569	Akn_
 g	9531466150	Wíllíam
-g	7437234685	名もなき魔法使い	1
 d	2311151872	niezheti
 d	582770048	tazunora
 d	415336544	くまさん01
 d	405241632	aokudrop
 d	353736896	FaoraRest
+d	324173120	Akn_
 d	308709472	ʜʜʜʜ
 d	267965216	名もなき魔法使い	1
 d	233915648	名もなき魔法使い	1
 d	194300288	yuuto0410
-d	186859024	ウール105
 s	2892516	Akn_
 s	841828	SAKANAKUN_紫穩
 s	792734	くまさん01
+s	707621	nyannyako
 s	643987	FaoraRest
 s	481308	aokudrop
 s	423371	ʚあやなɞ
 s	405161	Nagomi-なごみ-
 s	313925	白狐の嫁入り
 s	276319	しゃる-sharuJP
-s	267670	nyannyako
 r	241065	tazunora
+r	169050	Akn_
 r	155188	ウール105
 r	141308	Wíllíam
 r	138873	S3roRin
@@ -109,14 +110,13 @@ r	113819	うにゃ㌠
 r	111444	yuuto0410
 r	106661	白狐の嫁入り
 r	105817	名もなき魔法使い	1
-r	103535	名もなき魔法使い	1
 a	148733	ʚあやなɞ
 a	84445	tazunora
 a	64538	__zumi
 a	58988	FaoraRest
 a	58330	aokudrop
 a	57548	S3roRin
-a	48848	nyannyako
+a	56648	nyannyako
 a	43893	すかい_zZ
 a	43882	sakuto251
 a	41401	私は水の中です
