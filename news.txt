@@ -23,9 +23,9 @@ Update: Dec 1, 2026
 
 ■Upcoming
 ・Normal: enemy attacks will no longer knock you far away (less VR motion sickness)
-・Quick fixes to enemy strength without a world update, so bugs get fixed sooner
-・Review of the performance settings
-・Bug fixes, balance changes and more
+・Area Shield: everyone can add to the same shield to make it bigger and stronger together
+・Damage table: choose how many spells and players it shows
+・Training: point at the button to see the numbers before and after
 ・More spells
 
 [ko]
@@ -83,9 +83,9 @@ Update: Dec 1, 2026
 
 ■업데이트 예정
 ・Normal: 적의 공격에 크게 날아가지 않게 됩니다 (VR 멀미 완화)
-・월드를 다시 만들지 않고도 적의 강함 등을 밖에서 빠르게 고칠 수 있는 구조를 넣습니다 (문제를 바로 고칠 수 있도록)
-・경량화 설정 재검토
-・버그 수정・밸런스 조정 등
+・에어리어 실드: 모두가 같은 실드에 더해 함께 넓고 강하게 키울 수 있습니다
+・대미지 표: 표시할 마법 수와 인원 수를 직접 고를 수 있습니다
+・단련: 버튼에 손을 향하면 올리기 전과 후의 숫자가 보입니다
 ・마법 추가
 
 [ja]
@@ -156,9 +156,9 @@ Update: Dec 1, 2026
 
 ■更新予定
 ・Normalでは敵の攻撃で大きく吹き飛ばされなくなります（VR酔いを減らす）
-・ワールドを組み直さなくても、敵の強さなどを外から素早く直せる仕組みを入れます（不具合をすぐ直すため）
-・軽量化設定の見直し
-・不具合修正・バランス調整等
+・エリアシールドを、みんなで継ぎ足して広く強く育てられるようになります
+・ダメージ表に出す魔法の数と人数を、自分で選べるようになります
+・鍛錬のボタンに手を向けると、上げる前と後の数字が見えます
 ・魔法の追加
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
@@ -230,7 +230,7 @@ Update: Dec 1, 2026
 
 ■預定更新
 ・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
-・加入不必重建世界、也能從外部快速調整敵人強度等數值的機制，讓問題能馬上修正
-・重新檢討效能設定
-・修正問題、調整平衡等
+・區域護盾：大家可以一起疊加同一個護盾，讓它變得更大更強
+・傷害表：可以自己選擇要顯示的魔法數量和人數
+・鍛鍊：手指向按鈕時，可以看到提升前後的數值
 ・更多魔法
