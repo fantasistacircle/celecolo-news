@@ -1,6 +1,12 @@
 [en]
 Update: Dec 2, 2026
 ■New
+・4 Wand Appearances are now on sale at the shop stand (spell power stays the same; once bought, yours forever)
+・Area Shield: everyone casting inside grows it together, faster. It stays while anyone is inside
+・Normal: enemy attacks no longer knock you far away (less VR motion sickness)
+・Training: point at a button to see the numbers before and after
+・Damage table: choose how many rows it shows with + and -
+・Inside Time Halt, damage shows "×2", and you can see other players' damage too
 ・The shop now has a stand where you can pick up and try Wand Appearances
 ・Spirit Altar has a new "Look" tab: choose your aura's color with GOLD (power stays the same). A mirror shows you while you choose
 ・When Orchestra or stacked Tornadoes power up attacks, the damage numbers now show the multiplier
@@ -8,6 +14,7 @@ Update: Dec 2, 2026
 ・Enemy attacks now start with light flying from the enemy, so you can see where they come from
 ・Shots now hit anywhere on an enemy's visible body
 ■Small fixes
+・Fixed small display issues: the far-away spell distance setting now works for every spell, and Lv1 now shows on name tags
 ・Fixed gameplay issues: boss toughness and attack areas now match what you see, and online sync issues are fixed
 ・Fixed small display issues: damage table, Area Shield time left, menu layout, descriptions and translations
 
@@ -21,16 +28,15 @@ Update: Dec 1, 2026
 ・The Endless Wave result board now stays until the next match starts
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
-■Upcoming
-・Normal: enemy attacks will no longer knock you far away (less VR motion sickness)
-・Area Shield: everyone can add to the same shield to make it bigger and stronger together
-・Damage table: choose how many spells and players it shows
-・Training: point at the button to see the numbers before and after
-・More spells
-
 [ko]
 업데이트: 2026년 12월 2일
 ■새로운 것
+・상점 진열대에서 지팡이 외형 4종을 살 수 있습니다 (마법의 위력은 같음, 한 번 사면 계속 사용)
+・에어리어 실드: 안에서 함께 외우면 더 빨리 커집니다. 안에 누군가 있는 동안 사라지지 않습니다
+・Normal: 적의 공격에 크게 날아가지 않습니다 (VR 멀미 완화)
+・단련: 버튼을 가리키면 올리기 전과 후의 숫자가 보입니다
+・대미지 표: + 와 - 로 표시할 줄 수를 고를 수 있습니다
+・시간 정지 안에서 대미지에 「×2」가 표시되고, 다른 사람의 대미지도 보입니다
 ・상점에 지팡이 외형을 손에 들고 시험해 볼 수 있는 받침대가 생겼습니다
 ・정령의 제단에 「외형」 탭: GOLD로 오라 색을 고를 수 있습니다(강함은 그대로). 고를 때 거울에 자신이 비칩니다
 ・오케스트라나 토네이도를 겹쳐 강해지면 대미지 숫자에 배율이 표시됩니다
@@ -38,6 +44,7 @@ Update: Dec 1, 2026
 ・적의 기술은 그 적에게서 빛이 날아와 시작되어, 어디서 왔는지 알 수 있습니다
 ・보이는 몸 어디를 맞혀도 명중합니다
 ■자잘한 수정
+・작은 표시 수정: 먼 곳의 마법을 보는 거리 설정이 모든 마법에 적용되고, 이름표에 Lv1 이 표시됩니다
 ・보스의 단단함과 공격 범위를 보이는 대로 맞추고, 온라인 어긋남 등 플레이 문제를 고쳤습니다
 ・대미지 표, 에어리어 실드 남은 시간, 메뉴 배치, 설명문, 번역 등 표시를 고쳤습니다
 
@@ -81,16 +88,15 @@ Update: Dec 1, 2026
 ・퓨전 빔: 서로를 향해 쏴도 합체합니다
 ・클로버 카드 표시를 고쳤습니다
 
-■업데이트 예정
-・Normal: 적의 공격에 크게 날아가지 않게 됩니다 (VR 멀미 완화)
-・에어리어 실드: 모두가 같은 실드에 더해 함께 넓고 강하게 키울 수 있습니다
-・대미지 표: 표시할 마법 수와 인원 수를 직접 고를 수 있습니다
-・단련: 버튼에 손을 향하면 올리기 전과 후의 숫자가 보입니다
-・마법 추가
-
 [ja]
 更新: 2026年12月2日
 ■新しいこと
+・売り場の台で、杖の見た目4本を買えるようになりました（魔法の強さは同じ・一度買えばずっと使えます）
+・エリアシールドは、中でみんなで唱えると速く広がります。中にだれかいる間は消えません
+・Normalでは敵の攻撃で大きく吹き飛ばされなくなりました（VR酔いを減らす）
+・鍛錬のボタンに手を向けると、上げる前と後の数字が見えます
+・ダメージ表に出す行の数を、＋と－で選べるようになりました
+・刻空の中では与えた傷に「×2」が出て、ほかの人の傷も見えます
 ・お店に、杖の見た目を手に取って試せる台ができました
 ・精霊の祭壇に「見た目」のタブ：オーラの色をGOLDで選べます（強さはそのまま）。選ぶ時は鏡に自分が映ります
 ・オーケストラや竜巻を重ねて強くなった時、ダメージの数字に倍率が出ます
@@ -98,6 +104,7 @@ Update: Dec 1, 2026
 ・敵の技は、撃った敵から光が飛んできて始まるので、どこから来たか分かります
 ・見えている体のどこを撃っても当たるようになりました
 ■細かい直し
+・表示の小さな直し：遠くの魔法を見る距離の設定が全部の魔法に効くように、名札に Lv1 が出るように
 ・ボスの硬さや技の当たる範囲を見た目どおりにし、オンラインのずれなど遊びの不具合を直しました
 ・ダメージ表・エリアシールドの残り・メニューの並び・説明文・各言語など、表示の細かい所を直しました
 
@@ -154,17 +161,16 @@ Update: Dec 1, 2026
 ・Sea the sky: 5秒間続きます（ダメージの合計は同じ）
 ・ダメージなどの数字の上限をなくしました
 
-■更新予定
-・Normalでは敵の攻撃で大きく吹き飛ばされなくなります（VR酔いを減らす）
-・エリアシールドを、みんなで継ぎ足して広く強く育てられるようになります
-・ダメージ表に出す魔法の数と人数を、自分で選べるようになります
-・鍛錬のボタンに手を向けると、上げる前と後の数字が見えます
-・魔法の追加
-
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
 [zh]
 更新：2026年12月2日
 ■新內容
+・商店展示台現在可以購買4款魔杖外觀（魔法威力不變，買一次就能一直使用）
+・區域護盾：在裡面一起詠唱會擴大得更快。只要裡面有人就不會消失
+・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
+・鍛鍊：手指向按鈕時，可以看到提升前後的數值
+・傷害表：可以用＋和－選擇顯示的行數
+・在刻空之中，造成的傷害會顯示「×2」，也能看到其他人的傷害
 ・商店新增展示台，可以拿起來試用「法杖外觀」
 ・精靈祭壇新增「外觀」分頁：可用 GOLD 選擇靈氣顏色（強度不變）。選擇時鏡子會映出自己
 ・疊加管弦樂或龍捲風變強時，傷害數字會顯示倍率
@@ -172,6 +178,7 @@ Update: Dec 1, 2026
 ・敵人的招式會從敵人身上飛出光芒後才發動，看得出從哪裡來
 ・擊中敵人可見身體的任何部位都會命中
 ■細節修正
+・顯示的小修正：觀看遠處魔法的距離設定對所有魔法都有效，名牌上會顯示 Lv1
 ・頭目的硬度與招式範圍改為和外觀一致，並修正線上不同步等遊玩問題
 ・修正傷害表、區域護盾剩餘時間、選單排列、說明文與各語言等顯示細節
 
@@ -227,10 +234,3 @@ Update: Dec 1, 2026
 ・世界排行榜：可以刪除自己的紀錄（取消了手動傳送的畫面）
 ・Sea the sky：持續5秒（總傷害不變）
 ・取消了傷害等數字的上限
-
-■預定更新
-・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
-・區域護盾：大家可以一起疊加同一個護盾，讓它變得更大更強
-・傷害表：可以自己選擇要顯示的魔法數量和人數
-・鍛鍊：手指向按鈕時，可以看到提升前後的數值
-・更多魔法
