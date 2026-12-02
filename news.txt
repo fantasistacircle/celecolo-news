@@ -1,16 +1,12 @@
 [en]
 Update: Dec 2, 2026
-# New
-・4 Wand Appearances are now on sale at the shop stand
-・Area Shield: cast it together to grow it bigger
-・Normal: enemies no longer knock you far away
+・Paid wands (Wand Appearances) are now available
+・Area Shield is being tuned
+・Normal: knockback adjusted to prevent motion sickness
 ・Training: point at a button to see the number after
-・Shop: pick up Wand Appearances to try them
-・Spirit Altar: choose your aura color
-・Fighting from outside the arena now earns EXP and GOLD
-# Small fixes
-・Settings > Screen UI Position: choose how many damage table rows to show
-・Hits and displays now match what you see
+・Spirit Altar: you can now change your aura's look
+# Misc fixes
+・Settings > Screen UI Position: you can now adjust how much the damage table shows.
 
 Update: Dec 1, 2026
 ・Fixed online play where what you see could differ from player to player
@@ -23,22 +19,17 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
-・Area Shield will be easier to cast
-・Unsealed Wand: fixing the wing shape
+・Better play experience (e.g. making hard-to-cast spells easier)
 
 [ko]
 업데이트: 2026년 12월 2일
-# 새로운 것
-・상점 진열대에서 지팡이 외형 4종을 살 수 있습니다
-・에어리어 실드를 함께 외워 크게 키울 수 있습니다
-・Normal: 적에게 크게 날아가지 않습니다
+・유료 지팡이(지팡이 외형)를 추가했습니다
+・에어리어 실드는 성능 조정 중입니다
+・Normal: 화면 멀미 방지를 위해 넉백 양을 조정했습니다
 ・단련: 버튼을 가리키면 올린 후의 숫자가 보입니다
-・상점에서 지팡이 외형을 손에 들고 시험할 수 있습니다
-・정령의 제단에서 오라 색을 고를 수 있습니다
-・투기장 밖에서 싸워도 EXP와 GOLD를 받습니다
-# 자잘한 수정
-・설정의 「화면 UI 위치 조정」에서 대미지 표의 줄 수를 고를 수 있습니다
-・판정과 표시를 보이는 대로 고쳤습니다
+・정령의 제단에서 오라의 외형을 바꿀 수 있게 되었습니다
+# 기타 수정
+・설정의 「화면 UI 위치 조정」에서 대미지 표의 표시량을 조정할 수 있게 했습니다.
 
 업데이트: 2026년 12월 1일
 ・온라인에서 사람마다 화면에 보이는 모습이 어긋나던 문제를 고쳤습니다
@@ -81,22 +72,17 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
-・에어리어 실드가 잘 나가지 않는 문제를 고칩니다
-・해방의 지팡이 날개 모양을 고칩니다
+・플레이 경험 향상 (잘 나가지 않는 주문을 쉽게 나가게 하는 등)
 
 [ja]
 更新: 2026年12月2日
-# 新しいこと
-・杖の見た目4本を、売り場で買えるようになりました
-・エリアシールドを、みんなで唱えて大きく育てられます
-・Normalで、敵に吹き飛ばされなくなりました
+・有料杖（杖の見た目）を実装しました
+・エリアシールドは性能調整中です
+・Normalでは、画面酔い防止のため、ノックバック量を調整しました
 ・鍛錬のボタンに手を向けると、上げた後の数字が見えます
-・お店で、杖の見た目を手に取って試せます
-・精霊の祭壇で、オーラの色を選べます
-・闘技場の外から戦っても、EXPとGOLDが入ります
-# 細かい直し
-・設定の「画面UIの位置調整」で、ダメージ表の行の数を選べます
-・当たり判定と表示を、見た目どおりに直しました
+・精霊の祭壇では、オーラの見た目を変更できるようになりました
+# 雑多修正
+・設定の「画面UIの位置調整」で、ダメージ表の表示量を調整できるようにしました。
 
 更新: 2026年12月1日
 ・オンラインで、人によって画面の見え方がずれる不具合を直しました
@@ -152,22 +138,17 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
-・エリアシールドが出にくいのを直します
-・解放の杖の羽の形を直します
+・ユーザー体験の向上（出しづらい呪文を出しやすくするなど）
 
 [zh]
 更新：2026年12月2日
-# 新內容
-・商店展示台可以購買4款魔杖外觀
-・區域護盾：大家一起詠唱，就能讓它長得更大
-・普通：不會再被敵人擊飛很遠
+・已推出付費魔杖（魔杖外觀）
+・區域護盾正在調整性能
+・普通：為了防止暈眩，調整了擊退量
 ・鍛鍊：手指向按鈕，就能看到提升後的數值
-・商店：可以拿起魔杖外觀試用
-・精靈祭壇：可以選擇靈氣的顏色
-・在競技場外戰鬥也能獲得EXP和GOLD
-# 細節修正
-・在設定的「畫面UI位置調整」中，可以選擇傷害表的行數
-・判定和顯示已改成與畫面一致
+・精靈祭壇：現在可以變更靈氣的外觀
+# 其他修正
+・在設定的「畫面UI位置調整」中，可以調整傷害表的顯示量。
 
 更新：2026年12月1日
 ・修正了線上遊玩時，每個人畫面上看到的狀況不一致的問題
@@ -223,5 +204,4 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
-・修正區域護盾不容易施放的問題
-・修正解放之杖的翅膀形狀
+・提升遊玩體驗（例如讓不好施放的咒文更容易施放）
