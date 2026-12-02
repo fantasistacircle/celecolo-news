@@ -5,7 +5,7 @@ Update: Dec 2, 2026
 ・Area Shield: everyone casting inside grows it together, faster. It stays while anyone is inside
 ・Normal: enemy attacks no longer knock you far away (less VR motion sickness)
 ・Training: point at a button to see the numbers before and after
-・Damage table: choose how many rows it shows with + and -
+・Damage table: in Settings > Screen UI Position, choose how many rows it shows with + and -
 ・Inside Time Halt, damage shows "×2", and you can see other players' damage too
 ・The shop now has a stand where you can pick up and try Wand Appearances
 ・Spirit Altar has a new "Look" tab: choose your aura's color with GOLD (power stays the same). A mirror shows you while you choose
@@ -39,7 +39,7 @@ Update: Dec 1, 2026
 ・에어리어 실드: 안에서 함께 외우면 더 빨리 커집니다. 안에 누군가 있는 동안 사라지지 않습니다
 ・Normal: 적의 공격에 크게 날아가지 않습니다 (VR 멀미 완화)
 ・단련: 버튼을 가리키면 올리기 전과 후의 숫자가 보입니다
-・대미지 표: + 와 - 로 표시할 줄 수를 고를 수 있습니다
+・대미지 표: 설정의 「화면 UI 위치 조정」 중에 + 와 - 로 표시할 줄 수를 고를 수 있습니다
 ・시간 정지 안에서 대미지에 「×2」가 표시되고, 다른 사람의 대미지도 보입니다
 ・상점에 지팡이 외형을 손에 들고 시험해 볼 수 있는 받침대가 생겼습니다
 ・정령의 제단에 「외형」 탭: GOLD로 오라 색을 고를 수 있습니다(강함은 그대로). 고를 때 거울에 자신이 비칩니다
@@ -103,7 +103,7 @@ Update: Dec 1, 2026
 ・エリアシールドは、中でみんなで唱えると速く広がります。中にだれかいる間は消えません
 ・Normalでは敵の攻撃で大きく吹き飛ばされなくなりました（VR酔いを減らす）
 ・鍛錬のボタンに手を向けると、上げる前と後の数字が見えます
-・ダメージ表に出す行の数を、＋と－で選べるようになりました
+・ダメージ表に出す行の数を、設定の「画面UIの位置調整」の間に＋と－で選べるようになりました
 ・刻空の中では与えた傷に「×2」が出て、ほかの人の傷も見えます
 ・お店に、杖の見た目を手に取って試せる台ができました
 ・精霊の祭壇に「見た目」のタブ：オーラの色をGOLDで選べます（強さはそのまま）。選ぶ時は鏡に自分が映ります
@@ -180,7 +180,7 @@ Update: Dec 1, 2026
 ・區域護盾：在裡面一起詠唱會擴大得更快。只要裡面有人就不會消失
 ・普通：敵人的攻擊不會再把你擊飛很遠，減少VR暈眩
 ・鍛鍊：手指向按鈕時，可以看到提升前後的數值
-・傷害表：可以用＋和－選擇顯示的行數
+・傷害表：在設定的「畫面UI位置調整」中，可以用＋和－選擇顯示的行數
 ・在刻空之中，造成的傷害會顯示「×2」，也能看到其他人的傷害
 ・商店新增展示台，可以拿起來試用「法杖外觀」
 ・精靈祭壇新增「外觀」分頁：可用 GOLD 選擇靈氣顏色（強度不變）。選擇時鏡子會映出自己
