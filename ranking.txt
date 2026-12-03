@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796249875
+t 1796257408
 N	376	Wíllíam
 N	376	niezheti
 N	370	名もなき魔法使い	1
@@ -20,7 +20,7 @@ H	189	SAKANAKUN_紫穩
 H	189	白狐の嫁入り
 H	187	幽蓝晶crystal
 H	185	名もなき魔法使い	1
-L	114	Okazaki・楽
+L	115	Okazaki・楽
 L	111	Wíllíam
 L	108	＊アルフィン＊
 L	101	aokudrop
@@ -28,7 +28,7 @@ L	100	S3roRin
 L	96	Lorzen
 L	93	名もなき魔法使い	1
 L	92	Nagomi-なごみ-
-L	89	nyannyako
+L	90	nyannyako
 L	89	しゃる-sharuJP
 D	999999	niezheti
 D	999999	tazunora
