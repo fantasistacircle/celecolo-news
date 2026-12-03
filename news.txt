@@ -2,7 +2,7 @@
 Update: Dec 4, 2026
 ・Area Shield adjusted: its MP cost was tuned, and a deployed Area Shield's shield value now slowly goes down.
 ・As an apology for the reset, everyone who was on the rankings gets 1,000,000 gold.
-・The rankings have been reset. Sorry for releasing broken, still-in-tuning spells to the live version.
+・Sorry for releasing broken, still-in-tuning spells to the live version. The rankings will be reset when the new season starts.
 ・Magic Mirror (trial): a mirror now appears automatically when you want to check how you look. *You'll be able to turn it ON/OFF in Settings.
 # Misc fixes
 ・Fixed damage sometimes not landing in crowded instances
@@ -29,13 +29,14 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
+・Ranking season change (records reset; last season's records can be viewed in a tab)
 ・Better play experience (e.g. making hard-to-cast spells easier)
 
 [ko]
 업데이트: 2026년 12월 4일
 ・에리어 실드를 조정했습니다. 소비 MP량을 조정하고, 펼친 에리어 실드는 실드 수치가 조금씩 줄어들게 되었습니다.
 ・랭킹 초기화에 대한 사과로, 랭킹에 있던 분들께 100만 골드를 드립니다.
-・랭킹을 초기화했습니다. 조정 중이던 망가진 마법을 정식 버전에 내보내 버려서 죄송합니다.
+・조정 중이던 망가진 마법을 정식 버전에 내보내 버려서 죄송합니다. 랭킹은 새 시즌이 시작될 때 초기화합니다.
 ・마법의 거울(시험 구현 중): 자신의 모습을 확인하고 싶을 때 자동으로 거울이 나오도록 했습니다. ※설정에서 ON/OFF할 수 있게 할 예정입니다.
 # 기타 수정
 ・사람이 많은 방에서 피해가 들어가지 않는 경우가 있던 문제를 고쳤습니다.
@@ -92,13 +93,14 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
+・랭킹 시즌 전환 (기록 초기화, 지난 시즌 기록은 탭에서 볼 수 있습니다)
 ・플레이 경험 향상 (잘 나가지 않는 주문을 쉽게 나가게 하는 등)
 
 [ja]
 更新: 2026年12月4日
 ・エリアシールドを調整しました。消費MP量を調整し、展開したエリアシールドはシールド値が少しずつ減るようになりました。
 ・ランキングに載っていた方へ、リセットのおわびとして100万ゴールドをお届けします。
-・ランキングをリセットしました。調整中の壊れ魔法を本番環境にリリースしちゃってごめんなさい。
+・調整中の壊れ魔法を本番環境にリリースしちゃってごめんなさい。ランキングは新しいシーズンの開始時にリセットします。
 ・魔法の鏡（お試し実装中）：自分の姿を確認したいときに自動で鏡がでるように。※設定からON/OFFできるようにします。
 # 雑多修正
 ・混んでいる部屋で、ダメージが入らないことがある不具合を直しました。
@@ -168,6 +170,7 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
+・ランキングのシーズン切り替え（記録をリセットし、前のシーズンの記録はタブで見られます）
 ・ユーザー体験の向上（出しづらい呪文を出しやすくするなど）
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
@@ -175,7 +178,7 @@ Update: Dec 1, 2026
 更新：2026年12月4日
 ・區域護盾已調整：調整了MP消耗量，展開後的區域護盾，護盾值會慢慢減少。
 ・為了表達重置排行榜的歉意，向曾登上排行榜的各位贈送100萬金幣。
-・排行榜已重置。不小心把還在調整中、壞掉的魔法發佈到正式版，真的很抱歉。
+・不小心把還在調整中、壞掉的魔法發佈到正式版，真的很抱歉。排行榜會在新賽季開始時重置。
 ・魔法鏡子（試作中）：想確認自己的樣子時，會自動出現鏡子。※之後可以在設定中開啟／關閉。
 # 其他修正
 ・修正了人多的房間裡，有時打不出傷害的問題。
@@ -245,4 +248,5 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
+・排行榜賽季切換（重置紀錄，上個賽季的紀錄可在分頁中查看）
 ・提升遊玩體驗（例如讓不好施放的咒文更容易施放）
