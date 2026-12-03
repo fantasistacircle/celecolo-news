@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796309761
+t 1796316943
 N	376	Wíllíam
 N	376	niezheti
 N	375	aokudrop
@@ -10,34 +10,34 @@ N	303	安室はると
 N	288	ʜʜʜʜ
 N	274	しゃる-sharuJP
 N	273	FaoraRest
-H	257	sAkn_
-H	223	Akn_
+H	562	Akn_
+H	562	sAkn_
 H	203	aokudrop
+H	203	mokkumoku
 H	200	くまさん01
 H	200	糖秋11
 H	200	ウール105
 H	194	名もなき魔法使い	1
 H	193	夏咲 咏
 H	191	nyannyako
-H	190	FaoraRest
+L	119	Wíllíam
 L	118	Okazaki・楽
 L	118	＊アルフィン＊
-L	116	Wíllíam
+L	110	Akn_
+L	107	sAkn_
 L	105	aokudrop
-L	102	ウール105
+L	104	ウール105
 L	100	S3roRin
 L	98	安室はると
-L	97	Nagomi-なごみ-
-L	96	Lorzen
-L	93	名もなき魔法使い	1
+L	98	Nagomi-なごみ-
 D	999999	niezheti
+D	999999	Akn_
 D	999999	tazunora
 D	999999	Wíllíam
 D	999999	くまさん01
 D	999999	aokudrop
 D	999999	FaoraRest
 D	999999	糖秋11
-D	999999	Akn_
 D	999999	ʜʜʜʜ
 D	999999	名もなき魔法使い	1
 S	999999	Akn_
@@ -47,9 +47,9 @@ S	999999	名もなき魔法使い	1
 S	999999	aokudrop
 S	999999	くまさん01
 S	963100	niezheti
+S	891064	Stella_ステラ
 S	855227	Wíllíam
 S	792536	白狐の嫁入り
-S	707621	nyannyako
 R	241065	tazunora
 R	169050	Akn_
 R	155188	ウール105
@@ -65,29 +65,29 @@ A	126821	名もなき魔法使い	1
 A	94897	Akn_
 A	84445	tazunora
 A	69936	aokudrop
+A	66818	FaoraRest
 A	64538	__zumi
-A	58988	FaoraRest
 A	57548	S3roRin
 A	56648	nyannyako
 A	56486	sAkn_
 g	155875099837	tazunora
 g	134473958479	niezheti
+g	67475160759	Akn_
 g	54677824892	糖秋11
+g	53419076787	sAkn_
 g	40140602820	Wíllíam
 g	35439287773	aokudrop
 g	32808712128	nyannyako
 g	30865262021	FaoraRest
 g	29914664087	くまさん01
-g	19600605456	Akn_
-g	16572103915	sAkn_
 d	2311151872	niezheti
+d	684624896	Akn_
 d	582770048	tazunora
 d	576139520	Wíllíam
 d	415336544	くまさん01
 d	405241632	aokudrop
 d	388380640	FaoraRest
 d	329940448	糖秋11
-d	324173120	Akn_
 d	308709472	ʜʜʜʜ
 d	233915648	名もなき魔法使い	1
 s	3435397	Akn_
@@ -97,9 +97,9 @@ s	2314316	名もなき魔法使い	1
 s	1785831	aokudrop
 s	1589510	くまさん01
 s	963100	niezheti
+s	891064	Stella_ステラ
 s	855227	Wíllíam
 s	792536	白狐の嫁入り
-s	707621	nyannyako
 r	241065	tazunora
 r	169050	Akn_
 r	155188	ウール105
@@ -115,8 +115,8 @@ a	126821	名もなき魔法使い	1
 a	94897	Akn_
 a	84445	tazunora
 a	69936	aokudrop
+a	66818	FaoraRest
 a	64538	__zumi
-a	58988	FaoraRest
 a	57548	S3roRin
 a	56648	nyannyako
 a	56486	sAkn_
