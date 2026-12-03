@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796301243
+t 1796309761
 N	376	Wíllíam
 N	376	niezheti
 N	375	aokudrop
@@ -12,23 +12,23 @@ N	274	しゃる-sharuJP
 N	273	FaoraRest
 H	257	sAkn_
 H	223	Akn_
+H	203	aokudrop
 H	200	くまさん01
 H	200	糖秋11
+H	200	ウール105
+H	194	名もなき魔法使い	1
+H	193	夏咲 咏
 H	191	nyannyako
-H	190	aokudrop
 H	190	FaoraRest
-H	190	Marutehu
-H	190	ろころあ
-H	190	Stella_ステラ
 L	118	Okazaki・楽
-L	117	＊アルフィン＊
-L	115	Wíllíam
-L	101	aokudrop
+L	118	＊アルフィン＊
+L	116	Wíllíam
+L	105	aokudrop
+L	102	ウール105
 L	100	S3roRin
-L	99	ウール105
 L	98	安室はると
+L	97	Nagomi-なごみ-
 L	96	Lorzen
-L	94	Nagomi-なごみ-
 L	93	名もなき魔法使い	1
 D	999999	niezheti
 D	999999	tazunora
@@ -43,13 +43,13 @@ D	999999	名もなき魔法使い	1
 S	999999	Akn_
 S	999999	糖秋11
 S	999999	sAkn_
+S	999999	名もなき魔法使い	1
+S	999999	aokudrop
 S	999999	くまさん01
 S	963100	niezheti
 S	855227	Wíllíam
 S	792536	白狐の嫁入り
 S	707621	nyannyako
-S	667414	フィードラ
-S	643987	FaoraRest
 R	241065	tazunora
 R	169050	Akn_
 R	155188	ウール105
@@ -61,15 +61,15 @@ R	111444	yuuto0410
 R	106661	白狐の嫁入り
 R	105817	名もなき魔法使い	1
 A	148733	ʚあやなɞ
+A	126821	名もなき魔法使い	1
 A	94897	Akn_
 A	84445	tazunora
+A	69936	aokudrop
 A	64538	__zumi
 A	58988	FaoraRest
-A	58330	aokudrop
 A	57548	S3roRin
 A	56648	nyannyako
 A	56486	sAkn_
-A	55006	くまさん01
 g	155875099837	tazunora
 g	134473958479	niezheti
 g	54677824892	糖秋11
@@ -93,13 +93,13 @@ d	233915648	名もなき魔法使い	1
 s	3435397	Akn_
 s	2976895	糖秋11
 s	2577473	sAkn_
+s	2314316	名もなき魔法使い	1
+s	1785831	aokudrop
 s	1589510	くまさん01
 s	963100	niezheti
 s	855227	Wíllíam
 s	792536	白狐の嫁入り
 s	707621	nyannyako
-s	667414	フィードラ
-s	643987	FaoraRest
 r	241065	tazunora
 r	169050	Akn_
 r	155188	ウール105
@@ -111,12 +111,12 @@ r	111444	yuuto0410
 r	106661	白狐の嫁入り
 r	105817	名もなき魔法使い	1
 a	148733	ʚあやなɞ
+a	126821	名もなき魔法使い	1
 a	94897	Akn_
 a	84445	tazunora
+a	69936	aokudrop
 a	64538	__zumi
 a	58988	FaoraRest
-a	58330	aokudrop
 a	57548	S3roRin
 a	56648	nyannyako
 a	56486	sAkn_
-a	55006	くまさん01
