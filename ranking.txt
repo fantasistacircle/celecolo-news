@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796293017
+t 1796301243
 N	376	Wíllíam
 N	376	niezheti
 N	375	aokudrop
@@ -10,8 +10,8 @@ N	303	安室はると
 N	288	ʜʜʜʜ
 N	274	しゃる-sharuJP
 N	273	FaoraRest
+H	257	sAkn_
 H	223	Akn_
-H	223	sAkn_
 H	200	くまさん01
 H	200	糖秋11
 H	191	nyannyako
@@ -19,17 +19,17 @@ H	190	aokudrop
 H	190	FaoraRest
 H	190	Marutehu
 H	190	ろころあ
-H	189	SAKANAKUN_紫穩
-L	117	Okazaki・楽
-L	116	＊アルフィン＊
-L	113	Wíllíam
+H	190	Stella_ステラ
+L	118	Okazaki・楽
+L	117	＊アルフィン＊
+L	115	Wíllíam
 L	101	aokudrop
 L	100	S3roRin
+L	99	ウール105
 L	98	安室はると
 L	96	Lorzen
+L	94	Nagomi-なごみ-
 L	93	名もなき魔法使い	1
-L	93	糖秋11
-L	92	Nagomi-なごみ-
 D	999999	niezheti
 D	999999	tazunora
 D	999999	Wíllíam
@@ -46,9 +46,9 @@ S	999999	sAkn_
 S	999999	くまさん01
 S	963100	niezheti
 S	855227	Wíllíam
-S	841828	SAKANAKUN_紫穩
 S	792536	白狐の嫁入り
 S	707621	nyannyako
+S	667414	フィードラ
 S	643987	FaoraRest
 R	241065	tazunora
 R	169050	Akn_
@@ -96,9 +96,9 @@ s	2577473	sAkn_
 s	1589510	くまさん01
 s	963100	niezheti
 s	855227	Wíllíam
-s	841828	SAKANAKUN_紫穩
 s	792536	白狐の嫁入り
 s	707621	nyannyako
+s	667414	フィードラ
 s	643987	FaoraRest
 r	241065	tazunora
 r	169050	Akn_
