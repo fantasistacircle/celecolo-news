@@ -1,6 +1,8 @@
 celecolo-rank 1
-t 1796331403
+t 1796332738
+H	777	sAkn_
 H	91	mira165987
+L	128	sAkn_
 L	119	Okazaki・楽
 L	88	白狐の嫁入り
 L	79	yuuto0410
@@ -8,6 +10,7 @@ L	78	いちごミルク_
 L	48	mira165987
 S	382667	mira165987
 S	33132	yuuto0410
+g	58841427683	sAkn_
 g	42993484	mira165987
 s	382667	mira165987
 s	33132	yuuto0410
