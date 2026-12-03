@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796282448
+t 1796293017
 N	376	Wíllíam
 N	376	niezheti
 N	375	aokudrop
@@ -10,26 +10,26 @@ N	303	安室はると
 N	288	ʜʜʜʜ
 N	274	しゃる-sharuJP
 N	273	FaoraRest
+H	223	Akn_
+H	223	sAkn_
+H	200	くまさん01
+H	200	糖秋11
 H	191	nyannyako
 H	190	aokudrop
-H	190	Akn_
 H	190	FaoraRest
 H	190	Marutehu
 H	190	ろころあ
 H	189	SAKANAKUN_紫穩
-H	189	白狐の嫁入り
-H	187	幽蓝晶crystal
-H	185	名もなき魔法使い	1
-L	116	Okazaki・楽
-L	113	＊アルフィン＊
-L	111	Wíllíam
+L	117	Okazaki・楽
+L	116	＊アルフィン＊
+L	113	Wíllíam
 L	101	aokudrop
 L	100	S3roRin
+L	98	安室はると
 L	96	Lorzen
-L	95	安室はると
 L	93	名もなき魔法使い	1
+L	93	糖秋11
 L	92	Nagomi-なごみ-
-L	91	ウール105
 D	999999	niezheti
 D	999999	tazunora
 D	999999	Wíllíam
@@ -41,15 +41,15 @@ D	999999	Akn_
 D	999999	ʜʜʜʜ
 D	999999	名もなき魔法使い	1
 S	999999	Akn_
+S	999999	糖秋11
+S	999999	sAkn_
+S	999999	くまさん01
 S	963100	niezheti
 S	855227	Wíllíam
 S	841828	SAKANAKUN_紫穩
-S	792734	くまさん01
 S	792536	白狐の嫁入り
 S	707621	nyannyako
 S	643987	FaoraRest
-S	573652	circle___
-S	481308	aokudrop
 R	241065	tazunora
 R	169050	Akn_
 R	155188	ウール105
@@ -61,15 +61,15 @@ R	111444	yuuto0410
 R	106661	白狐の嫁入り
 R	105817	名もなき魔法使い	1
 A	148733	ʚあやなɞ
+A	94897	Akn_
 A	84445	tazunora
 A	64538	__zumi
 A	58988	FaoraRest
 A	58330	aokudrop
 A	57548	S3roRin
 A	56648	nyannyako
-A	43893	すかい_zZ
-A	43882	sakuto251
-A	41401	私は水の中です
+A	56486	sAkn_
+A	55006	くまさん01
 g	155875099837	tazunora
 g	134473958479	niezheti
 g	54677824892	糖秋11
@@ -78,8 +78,8 @@ g	35439287773	aokudrop
 g	32808712128	nyannyako
 g	30865262021	FaoraRest
 g	29914664087	くまさん01
-g	13334475893	ʜʜʜʜ
-g	10548822569	Akn_
+g	19600605456	Akn_
+g	16572103915	sAkn_
 d	2311151872	niezheti
 d	582770048	tazunora
 d	576139520	Wíllíam
@@ -90,16 +90,16 @@ d	329940448	糖秋11
 d	324173120	Akn_
 d	308709472	ʜʜʜʜ
 d	233915648	名もなき魔法使い	1
-s	2892516	Akn_
+s	3435397	Akn_
+s	2976895	糖秋11
+s	2577473	sAkn_
+s	1589510	くまさん01
 s	963100	niezheti
 s	855227	Wíllíam
 s	841828	SAKANAKUN_紫穩
-s	792734	くまさん01
 s	792536	白狐の嫁入り
 s	707621	nyannyako
 s	643987	FaoraRest
-s	573652	circle___
-s	481308	aokudrop
 r	241065	tazunora
 r	169050	Akn_
 r	155188	ウール105
@@ -111,12 +111,12 @@ r	111444	yuuto0410
 r	106661	白狐の嫁入り
 r	105817	名もなき魔法使い	1
 a	148733	ʚあやなɞ
+a	94897	Akn_
 a	84445	tazunora
 a	64538	__zumi
 a	58988	FaoraRest
 a	58330	aokudrop
 a	57548	S3roRin
 a	56648	nyannyako
-a	43893	すかい_zZ
-a	43882	sakuto251
-a	41401	私は水の中です
+a	56486	sAkn_
+a	55006	くまさん01
