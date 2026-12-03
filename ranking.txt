@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796257408
+t 1796265823
 N	376	Wíllíam
 N	376	niezheti
 N	370	名もなき魔法使い	1
@@ -29,7 +29,7 @@ L	96	Lorzen
 L	93	名もなき魔法使い	1
 L	92	Nagomi-なごみ-
 L	90	nyannyako
-L	89	しゃる-sharuJP
+L	90	安室はると
 D	999999	niezheti
 D	999999	tazunora
 D	999999	Wíllíam
