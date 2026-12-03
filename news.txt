@@ -6,10 +6,10 @@ Update: Dec 4, 2026
 ・As an apology for the reset, everyone who was on the rankings gets 1,000,000 gold.
 ・Sorry for releasing broken, still-in-tuning spells to the live version. The rankings have been reset and a new season has started.
 ・Magic Mirror (trial): a mirror now appears automatically when you want to check how you look. *You'll be able to turn it ON/OFF in Settings.
+・Leveling up now raises automatic MP regeneration by 1.5x as much as before.
 # Misc fixes
 ・Fixed damage sometimes not landing in crowded instances
 ・Adjusted online sync (your screen getting out of step with the people you play with online)
-・Leveling up now raises automatic MP regeneration by 1.5x as much as before.
 
 Update: Dec 2, 2026
 ・Paid wands (Wand Appearances) are now available
@@ -42,10 +42,10 @@ Update: Dec 1, 2026
 ・랭킹 초기화에 대한 사과로, 랭킹에 있던 분들께 100만 골드를 드립니다.
 ・조정 중이던 망가진 마법을 정식 버전에 내보내 버려서 죄송합니다. 랭킹을 초기화하고 새 시즌을 시작했습니다.
 ・마법의 거울(시험 구현 중): 자신의 모습을 확인하고 싶을 때 자동으로 거울이 나오도록 했습니다. ※설정에서 ON/OFF할 수 있게 할 예정입니다.
+・레벨업으로 오르는 MP 자동 회복량을 1.5배로 늘렸습니다.
 # 기타 수정
 ・사람이 많은 방에서 피해가 들어가지 않는 경우가 있던 문제를 고쳤습니다.
 ・온라인 동기화(온라인에서 함께 노는 상대와 화면이 어긋나는 문제) 조정
-・레벨업으로 오르는 MP 자동 회복량을 1.5배로 늘렸습니다.
 
 업데이트: 2026년 12월 2일
 ・유료 지팡이(지팡이 외형)를 추가했습니다
@@ -108,10 +108,10 @@ Update: Dec 1, 2026
 ・ランキングに載っていた方へ、リセットのおわびとして100万ゴールドをお届けします。
 ・調整中の壊れ魔法を本番環境にリリースしちゃってごめんなさい。ランキングをリセットし、新しいシーズンを始めました。
 ・魔法の鏡（お試し実装中）：自分の姿を確認したいときに自動で鏡がでるように。※設定からON/OFFできるようにします。
+・レベルアップによるMP自動回復の上昇量を1.5倍にしました。
 # 雑多修正
 ・混んでいる部屋で、ダメージが入らないことがある不具合を直しました。
 ・オンライン同期（オンラインで遊んでいる相手と画面がずれる）の調整
-・レベルアップによるMP自動回復の上昇量を1.5倍にしました。
 
 更新: 2026年12月2日
 ・有料杖（杖の見た目）を実装しました
@@ -188,10 +188,10 @@ Update: Dec 1, 2026
 ・為了表達重置排行榜的歉意，向曾登上排行榜的各位贈送100萬金幣。
 ・不小心把還在調整中、壞掉的魔法發佈到正式版，真的很抱歉。排行榜已重置，新賽季開始了。
 ・魔法鏡子（試作中）：想確認自己的樣子時，會自動出現鏡子。※之後可以在設定中開啟／關閉。
+・升級時MP自動回復的提升量改為1.5倍。
 # 其他修正
 ・修正了人多的房間裡，有時打不出傷害的問題。
 ・調整線上同步（和線上一起玩的人畫面不一致的問題）
-・升級時MP自動回復的提升量改為1.5倍。
 
 更新：2026年12月2日
 ・已推出付費魔杖（魔杖外觀）
