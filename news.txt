@@ -8,7 +8,7 @@ Update: Dec 4, 2026
 ・Magic Mirror: when you power up or change your aura at the Spirit Altar, or change your wand's look, a full-length mirror appears beside you. It doesn't appear during battle. Turn it ON/OFF in Settings > Other > Magic Mirror.
 ・Leveling up now raises automatic MP regeneration by 1.5x as much as before.
 # Misc fixes
-・Fixed damage sometimes not landing in crowded instances
+・Made changes to sync handling for damage sometimes not landing in crowded instances
 ・Adjusted online sync (your screen getting out of step with the people you play with online)
 
 Update: Dec 2, 2026
@@ -44,7 +44,7 @@ Update: Dec 1, 2026
 ・마법의 거울: 정령의 제단에서 오라를 강화하거나 모습을 바꿀 때, 그리고 지팡이의 모습을 바꿀 때 전신이 비치는 거울이 옆에 나타납니다. 전투 중에는 나타나지 않습니다. 설정의 「기타」→「마법의 거울」에서 ON/OFF할 수 있습니다.
 ・레벨업으로 오르는 MP 자동 회복량을 1.5배로 늘렸습니다.
 # 기타 수정
-・사람이 많은 방에서 피해가 들어가지 않는 경우가 있던 문제를 고쳤습니다.
+・사람이 많은 방에서 피해가 들어가지 않는 경우가 있는 문제에 대해 동기화 처리를 수정했습니다.
 ・온라인 동기화(온라인에서 함께 노는 상대와 화면이 어긋나는 문제) 조정
 
 업데이트: 2026년 12월 2일
@@ -110,7 +110,7 @@ Update: Dec 1, 2026
 ・魔法の鏡：精霊の祭壇でオーラを強くしたり見た目を変えた時と、杖の見た目を変えた時に、全身が映る鏡がそばに出ます。戦いの最中は出ません。設定の「その他」→「魔法の鏡」でON/OFFできます。
 ・レベルアップによるMP自動回復の上昇量を1.5倍にしました。
 # 雑多修正
-・混んでいる部屋で、ダメージが入らないことがある不具合を直しました。
+・混んでいる部屋でダメージが入らないことがある件について、同期処理の修正を行いました。
 ・オンライン同期（オンラインで遊んでいる相手と画面がずれる）の調整
 
 更新: 2026年12月2日
@@ -190,7 +190,7 @@ Update: Dec 1, 2026
 ・魔法鏡子：在精靈祭壇強化或改變光環外觀時，以及改變魔杖外觀時，身旁會出現能照出全身的鏡子。戰鬥中不會出現。可在設定的「其他」→「魔法鏡子」開啟／關閉。
 ・升級時MP自動回復的提升量改為1.5倍。
 # 其他修正
-・修正了人多的房間裡，有時打不出傷害的問題。
+・針對人多的房間裡有時打不出傷害的問題，修改了同步處理。
 ・調整線上同步（和線上一起玩的人畫面不一致的問題）
 
 更新：2026年12月2日
