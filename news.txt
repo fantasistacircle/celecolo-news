@@ -1,4 +1,9 @@
 [en]
+Update: Dec 4, 2026
+・Magic Mirror (trial): a mirror now appears automatically when you want to check how you look. *You'll be able to turn it ON/OFF in Settings.
+# Misc fixes
+・Adjusted online sync (your screen getting out of step with the people you play with online)
+
 Update: Dec 2, 2026
 ・Paid wands (Wand Appearances) are now available
 ・Area Shield is being tuned
@@ -22,6 +27,11 @@ Update: Dec 1, 2026
 ・Better play experience (e.g. making hard-to-cast spells easier)
 
 [ko]
+업데이트: 2026년 12월 4일
+・마법의 거울(시험 구현 중): 자신의 모습을 확인하고 싶을 때 자동으로 거울이 나오도록 했습니다. ※설정에서 ON/OFF할 수 있게 할 예정입니다.
+# 기타 수정
+・온라인 동기화(온라인에서 함께 노는 상대와 화면이 어긋나는 문제) 조정
+
 업데이트: 2026년 12월 2일
 ・유료 지팡이(지팡이 외형)를 추가했습니다
 ・에어리어 실드는 성능 조정 중입니다
@@ -75,6 +85,11 @@ Update: Dec 1, 2026
 ・플레이 경험 향상 (잘 나가지 않는 주문을 쉽게 나가게 하는 등)
 
 [ja]
+更新: 2026年12月4日
+・魔法の鏡（お試し実装中）：自分の姿を確認したいときに自動で鏡がでるように。※設定からON/OFFできるようにします。
+# 雑多修正
+・オンライン同期（オンラインで遊んでいる相手と画面がずれる）の調整
+
 更新: 2026年12月2日
 ・有料杖（杖の見た目）を実装しました
 ・エリアシールドは性能調整中です
@@ -140,7 +155,13 @@ Update: Dec 1, 2026
 ■更新予定
 ・ユーザー体験の向上（出しづらい呪文を出しやすくするなど）
 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 [zh]
+更新：2026年12月4日
+・魔法鏡子（試作中）：想確認自己的樣子時，會自動出現鏡子。※之後可以在設定中開啟／關閉。
+# 其他修正
+・調整線上同步（和線上一起玩的人畫面不一致的問題）
+
 更新：2026年12月2日
 ・已推出付費魔杖（魔杖外觀）
 ・區域護盾正在調整性能
