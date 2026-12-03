@@ -1,17 +1,17 @@
 celecolo-rank 1
-t 1796316943
-N	376	Wíllíam
+t 1796324373
+N	400	Wíllíam
 N	376	niezheti
 N	375	aokudrop
 N	370	糖秋11
+N	370	名もなき魔法使い	1
 N	350	tazunora
 N	313	__zumi
 N	303	安室はると
 N	288	ʜʜʜʜ
 N	274	しゃる-sharuJP
-N	273	FaoraRest
-H	562	Akn_
-H	562	sAkn_
+H	605	Akn_
+H	605	sAkn_
 H	203	aokudrop
 H	203	mokkumoku
 H	200	くまさん01
@@ -20,20 +20,20 @@ H	200	ウール105
 H	194	名もなき魔法使い	1
 H	193	夏咲 咏
 H	191	nyannyako
-L	119	Wíllíam
+L	126	Wíllíam
+L	120	＊アルフィン＊
 L	118	Okazaki・楽
-L	118	＊アルフィン＊
-L	110	Akn_
-L	107	sAkn_
+L	115	Akn_
+L	112	sAkn_
 L	105	aokudrop
 L	104	ウール105
-L	100	S3roRin
+L	102	S3roRin
+L	99	Nagomi-なごみ-
 L	98	安室はると
-L	98	Nagomi-なごみ-
 D	999999	niezheti
 D	999999	Akn_
-D	999999	tazunora
 D	999999	Wíllíam
+D	999999	tazunora
 D	999999	くまさん01
 D	999999	aokudrop
 D	999999	FaoraRest
@@ -46,10 +46,10 @@ S	999999	sAkn_
 S	999999	名もなき魔法使い	1
 S	999999	aokudrop
 S	999999	くまさん01
+S	999999	Chococo87
 S	963100	niezheti
 S	891064	Stella_ステラ
 S	855227	Wíllíam
-S	792536	白狐の嫁入り
 R	241065	tazunora
 R	169050	Akn_
 R	155188	ウール105
@@ -72,18 +72,18 @@ A	56648	nyannyako
 A	56486	sAkn_
 g	155875099837	tazunora
 g	134473958479	niezheti
+g	108561149397	Wíllíam
 g	67475160759	Akn_
 g	54677824892	糖秋11
 g	53419076787	sAkn_
-g	40140602820	Wíllíam
 g	35439287773	aokudrop
 g	32808712128	nyannyako
 g	30865262021	FaoraRest
 g	29914664087	くまさん01
 d	2311151872	niezheti
 d	684624896	Akn_
+d	623339456	Wíllíam
 d	582770048	tazunora
-d	576139520	Wíllíam
 d	415336544	くまさん01
 d	405241632	aokudrop
 d	388380640	FaoraRest
@@ -96,10 +96,10 @@ s	2577473	sAkn_
 s	2314316	名もなき魔法使い	1
 s	1785831	aokudrop
 s	1589510	くまさん01
+s	1121045	Chococo87
 s	963100	niezheti
 s	891064	Stella_ステラ
 s	855227	Wíllíam
-s	792536	白狐の嫁入り
 r	241065	tazunora
 r	169050	Akn_
 r	155188	ウール105
