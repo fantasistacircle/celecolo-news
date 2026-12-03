@@ -1,16 +1,122 @@
 celecolo-rank 1
-t 1796332738
+t 1796338811
+N	400	Wíllíam
+N	376	niezheti
+N	375	aokudrop
+N	370	糖秋11
+N	370	名もなき魔法使い	1
+N	350	tazunora
+N	313	__zumi
+N	303	安室はると
+N	288	ʜʜʜʜ
+N	274	しゃる-sharuJP
 H	777	sAkn_
-H	91	mira165987
+H	605	Akn_
+H	203	aokudrop
+H	203	mokkumoku
+H	200	くまさん01
+H	200	糖秋11
+H	200	ウール105
+H	194	名もなき魔法使い	1
+H	193	夏咲 咏
+H	191	nyannyako
 L	128	sAkn_
+L	127	Wíllíam
+L	121	＊アルフィン＊
 L	119	Okazaki・楽
-L	88	白狐の嫁入り
-L	79	yuuto0410
-L	78	いちごミルク_
-L	48	mira165987
-S	382667	mira165987
-S	33132	yuuto0410
+L	115	Akn_
+L	105	aokudrop
+L	105	ウール105
+L	102	S3roRin
+L	99	Nagomi-なごみ-
+L	98	安室はると
+D	999999	niezheti
+D	999999	Akn_
+D	999999	Wíllíam
+D	999999	tazunora
+D	999999	くまさん01
+D	999999	aokudrop
+D	999999	FaoraRest
+D	999999	糖秋11
+D	999999	ʜʜʜʜ
+D	999999	名もなき魔法使い	1
+S	999999	Akn_
+S	999999	糖秋11
+S	999999	sAkn_
+S	999999	名もなき魔法使い	1
+S	999999	aokudrop
+S	999999	くまさん01
+S	999999	いちごミルク_
+S	999999	Chococo87
+S	963100	niezheti
+S	891064	Stella_ステラ
+R	241065	tazunora
+R	169050	Akn_
+R	155188	ウール105
+R	141308	Wíllíam
+R	138873	S3roRin
+R	121481	Rurukia
+R	113819	うにゃ㌠
+R	111444	yuuto0410
+R	106661	白狐の嫁入り
+R	105817	名もなき魔法使い	1
+A	148733	ʚあやなɞ
+A	126821	名もなき魔法使い	1
+A	94897	Akn_
+A	84445	tazunora
+A	69936	aokudrop
+A	66818	FaoraRest
+A	64538	__zumi
+A	57548	S3roRin
+A	56648	nyannyako
+A	56486	sAkn_
+g	155875099837	tazunora
+g	134473958479	niezheti
+g	108561149397	Wíllíam
+g	67475160759	Akn_
 g	58841427683	sAkn_
-g	42993484	mira165987
-s	382667	mira165987
-s	33132	yuuto0410
+g	54677824892	糖秋11
+g	35439287773	aokudrop
+g	32808712128	nyannyako
+g	30865262021	FaoraRest
+g	29914664087	くまさん01
+d	2311151872	niezheti
+d	684624896	Akn_
+d	623339456	Wíllíam
+d	582770048	tazunora
+d	415336544	くまさん01
+d	405241632	aokudrop
+d	388380640	FaoraRest
+d	329940448	糖秋11
+d	308709472	ʜʜʜʜ
+d	233915648	名もなき魔法使い	1
+s	3435397	Akn_
+s	2976895	糖秋11
+s	2577473	sAkn_
+s	2314316	名もなき魔法使い	1
+s	1785831	aokudrop
+s	1589510	くまさん01
+s	1381280	いちごミルク_
+s	1121045	Chococo87
+s	963100	niezheti
+s	891064	Stella_ステラ
+r	241065	tazunora
+r	169050	Akn_
+r	155188	ウール105
+r	141308	Wíllíam
+r	138873	S3roRin
+r	121481	Rurukia
+r	113819	うにゃ㌠
+r	111444	yuuto0410
+r	106661	白狐の嫁入り
+r	105817	名もなき魔法使い	1
+a	148733	ʚあやなɞ
+a	126821	名もなき魔法使い	1
+a	94897	Akn_
+a	84445	tazunora
+a	69936	aokudrop
+a	66818	FaoraRest
+a	64538	__zumi
+a	57548	S3roRin
+a	56648	nyannyako
+a	56486	sAkn_
