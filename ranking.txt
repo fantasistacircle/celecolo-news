@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1796381209
-N	201	Wíllíam
+t 1796385001
+N	233	Stella_ステラ
+N	232	夏咲 咏
+N	230	Wíllíam
+N	228	tazunora
 N	165	いちごミルク_
-N	158	tazunora
 N	142	赤い羽根募金
 N	142	くまさん01
-N	140	夏咲 咏
 N	130	FaoraRest
 N	129	SAKANAKUN_紫穩
 N	122	よるみあ
-N	121	Akn_
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
@@ -21,33 +21,33 @@ H	111	Akn_
 H	109	赤い羽根募金
 H	109	くまさん01
 L	152	Akn_
-L	129	Wíllíam
+L	130	Wíllíam
+L	105	tazunora
 L	101	安室はると
-L	101	tazunora
 L	98	糖秋11
 L	96	くまさん01
 L	94	nyannyako
 L	89	FaoraRest
 L	87	SAKANAKUN_紫穩
 L	86	いちごミルク_
+D	999999	夏咲 咏
+D	999999	tazunora
+D	999999	Wíllíam
 D	999999	ʚあやなɞ
 D	999999	nyannyako
-D	999999	tazunora
 D	999999	いちごミルク_
 D	999999	赤い羽根募金
 D	999999	くまさん01
 D	999999	FaoraRest
 D	999999	Akn_
-D	999999	SAKANAKUN_紫穩
-D	999999	夏咲 咏
 S	603754	nyannyako
 S	355710	tazunora
+S	271814	夏咲 咏
 S	229590	赤い羽根募金
 S	229511	ʚあやなɞ
 S	151337	SAKANAKUN_紫穩
 S	125659	Akn_
 S	90770	gabi。
-S	72703	夏咲 咏
 S	69631	いちごミルク_
 S	64796	FaoraRest
 R	51752	パラドックスVT
@@ -61,8 +61,8 @@ R	4186	よるみあ
 R	3539	Akn_
 R	1506	FaoraRest
 A	188248	ʚあやなɞ
+A	58295	tazunora
 A	39829	nyannyako
-A	20794	tazunora
 A	17537	SAKANAKUN_紫穩
 A	16847	夏咲 咏
 A	14644	いちごミルク_
@@ -70,34 +70,34 @@ A	9414	赤い羽根募金
 A	8799	パラドックスVT
 A	8238	Akn_
 A	4899	FaoraRest
+g	17759990976	夏咲 咏
 g	17637704115	nyannyako
+g	10402941390	tazunora
 g	2523044097	ʚあやなɞ
+g	1706050221	Wíllíam
 g	1037369272	いちごミルク_
-g	642527096	tazunora
-g	311851400	Wíllíam
 g	269065238	くまさん01
 g	261843687	赤い羽根募金
 g	239546697	Akn_
 g	156423749	FaoraRest
-g	65320388	SAKANAKUN_紫穩
+d	406749728	夏咲 咏
+d	154690256	tazunora
+d	58568100	Wíllíam
 d	54267712	ʚあやなɞ
 d	40781312	nyannyako
-d	22824276	tazunora
 d	19274464	いちごミルク_
 d	12192289	赤い羽根募金
 d	9454798	くまさん01
 d	5628216	FaoraRest
 d	5460261	Akn_
-d	5330121	SAKANAKUN_紫穩
-d	3406863	夏咲 咏
 s	603754	nyannyako
 s	355710	tazunora
+s	271814	夏咲 咏
 s	229590	赤い羽根募金
 s	229511	ʚあやなɞ
 s	151337	SAKANAKUN_紫穩
 s	125659	Akn_
 s	90770	gabi。
-s	72703	夏咲 咏
 s	69631	いちごミルク_
 s	64796	FaoraRest
 r	51752	パラドックスVT
@@ -111,8 +111,8 @@ r	4186	よるみあ
 r	3539	Akn_
 r	1506	FaoraRest
 a	188248	ʚあやなɞ
+a	58295	tazunora
 a	39829	nyannyako
-a	20794	tazunora
 a	17537	SAKANAKUN_紫穩
 a	16847	夏咲 咏
 a	14644	いちごミルク_
@@ -120,16 +120,16 @@ a	9414	赤い羽根募金
 a	8799	パラドックスVT
 a	8238	Akn_
 a	4899	FaoraRest
-PN	201	Wíllíam	0
+PN	233	Stella_ステラ	0
+PN	232	夏咲 咏	0
+PN	230	Wíllíam	0
+PN	228	tazunora	0
 PN	165	いちごミルク_	0
-PN	158	tazunora	0
 PN	142	赤い羽根募金	0
 PN	142	くまさん01	0
-PN	140	夏咲 咏	0
 PN	130	FaoraRest	0
 PN	129	SAKANAKUN_紫穩	0
 PN	122	よるみあ	0
-PN	121	Akn_	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
