@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1796377124
+t 1796381209
+N	201	Wíllíam
 N	165	いちごミルク_
 N	158	tazunora
-N	156	Wíllíam
 N	142	赤い羽根募金
 N	142	くまさん01
 N	140	夏咲 咏
 N	130	FaoraRest
 N	129	SAKANAKUN_紫穩
+N	122	よるみあ
 N	121	Akn_
-N	101	糖秋11
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
@@ -21,6 +21,7 @@ H	111	Akn_
 H	109	赤い羽根募金
 H	109	くまさん01
 L	152	Akn_
+L	129	Wíllíam
 L	101	安室はると
 L	101	tazunora
 L	98	糖秋11
@@ -29,7 +30,6 @@ L	94	nyannyako
 L	89	FaoraRest
 L	87	SAKANAKUN_紫穩
 L	86	いちごミルク_
-L	81	ʚあやなɞ
 D	999999	ʚあやなɞ
 D	999999	nyannyako
 D	999999	tazunora
@@ -57,9 +57,9 @@ R	11726	赤い羽根募金
 R	7806	nyannyako
 R	7265	SAKANAKUN_紫穩
 R	5179	ʚあやなɞ
+R	4186	よるみあ
 R	3539	Akn_
 R	1506	FaoraRest
-R	550	PoppyKoinu
 A	188248	ʚあやなɞ
 A	39829	nyannyako
 A	20794	tazunora
@@ -74,7 +74,7 @@ g	17637704115	nyannyako
 g	2523044097	ʚあやなɞ
 g	1037369272	いちごミルク_
 g	642527096	tazunora
-g	270713740	Wíllíam
+g	311851400	Wíllíam
 g	269065238	くまさん01
 g	261843687	赤い羽根募金
 g	239546697	Akn_
@@ -107,9 +107,9 @@ r	11726	赤い羽根募金
 r	7806	nyannyako
 r	7265	SAKANAKUN_紫穩
 r	5179	ʚあやなɞ
+r	4186	よるみあ
 r	3539	Akn_
 r	1506	FaoraRest
-r	550	PoppyKoinu
 a	188248	ʚあやなɞ
 a	39829	nyannyako
 a	20794	tazunora
@@ -120,16 +120,16 @@ a	9414	赤い羽根募金
 a	8799	パラドックスVT
 a	8238	Akn_
 a	4899	FaoraRest
+PN	201	Wíllíam	0
 PN	165	いちごミルク_	0
 PN	158	tazunora	0
-PN	156	Wíllíam	0
 PN	142	赤い羽根募金	0
 PN	142	くまさん01	0
 PN	140	夏咲 咏	0
 PN	130	FaoraRest	0
 PN	129	SAKANAKUN_紫穩	0
+PN	122	よるみあ	0
 PN	121	Akn_	0
-PN	101	糖秋11	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
