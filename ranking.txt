@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796421712
+t 1796425443
 N	337	ʜʜʜʜ
 N	337	Wíllíam
 N	337	糖秋11
@@ -25,7 +25,7 @@ L	137	Wíllíam
 L	114	aokudrop
 L	113	ウール105
 L	106	tazunora
-L	105	Nagomi-なごみ-
+L	106	Nagomi-なごみ-
 L	103	安室はると
 L	100	くまさん01
 L	100	糖秋11
