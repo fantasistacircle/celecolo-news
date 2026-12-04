@@ -1,2 +1,25 @@
 celecolo-rank 1
-t 1796347566
+t 1796352531
+N	85	tazunora
+N	8	くまさん01
+H	79	mira165987
+L	91	tazunora
+L	50	mira165987
+L	23	名もなき魔法使い	1
+D	441600	mira165987
+D	131750	tazunora
+D	455	くまさん01
+S	19768	tazunora
+S	7824	mira165987
+S	212	くまさん01
+A	21	名もなき魔法使い	1
+g	16913350	mira165987
+g	11211673	tazunora
+g	10080	くまさん01
+d	441600	mira165987
+d	131750	tazunora
+d	455	くまさん01
+s	19768	tazunora
+s	7824	mira165987
+s	212	くまさん01
+a	21	名もなき魔法使い	1
