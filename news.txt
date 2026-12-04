@@ -4,7 +4,7 @@ Update: Dec 5, 2026
 ・VR: you can now draw two different spells at the same time, one with each hand
 ・You can now also draw spells with your index finger pointed out
 ・VR: press in the right stick to open and close the menu
-・If your Lv is below the 10th place of a ranking, you now get 5% more EXP
+・If your Lv is below the 10th place of the Lv ranking, you now get 5% more EXP
 ・Rankings: Waves reached together in the same room now share one row, with the names of everyone who fought together
 ・Settings: new "Spell Light Brightness" (turn it down if spells feel too bright)
 ・"Distance to see others' magic" can now go down to 0m, and effects other than spells now follow this distance too
@@ -60,7 +60,7 @@ Update: Dec 1, 2026
 ・VR에서 두 손으로 동시에 각각 다른 마법을 그릴 수 있게 되었습니다
 ・검지를 편 손 모양으로도 마법을 그릴 수 있게 되었습니다
 ・VR: 오른쪽 스틱을 눌러 메뉴를 열고 닫을 수 있게 되었습니다
-・각 랭킹 10위인 분보다 Lv가 낮은 분은 받는 EXP가 5% 늘어나도록 했습니다
+・Lv 랭킹 10위인 분보다 Lv가 낮은 분은 받는 EXP가 5% 늘어나도록 했습니다
 ・랭킹: 같은 방에서 함께 도달한 Wave는 한 줄로 모으고, 함께 싸운 동료의 이름을 나란히 보여 줍니다
 ・설정에 「마법 빛의 밝기」를 추가했습니다 (눈부실 때 낮출 수 있습니다)
 ・「다른 사람의 마법을 보는 거리」를 0m까지 낮출 수 있게 하고, 마법 이외의 연출도 이 거리를 따르게 했습니다
@@ -146,7 +146,7 @@ Update: Dec 1, 2026
 ・VRで、両手で同時にそれぞれ別の魔法を描けるようになりました
 ・人差し指を立てた形でも魔法を描けるようになりました
 ・VR: 右スティックの押し込みでメニューを開け閉めできるようになりました
-・各ランキングの10位の方よりLvが低い方は、もらえるEXPが5%増えるようにしました
+・Lvランキングの10位の方よりLvが低い方は、もらえるEXPが5%増えるようにしました
 ・ランキング：同じ部屋で一緒に届いたWaveは1行にまとめ、一緒に戦った仲間の名前を並べるようにしました
 ・設定に「魔法の光の明るさ」を追加しました（まぶしい時に下げられます）
 ・「ほかの人の魔法を見る距離」を0mまで下げられるようにし、魔法以外の演出もこの距離に合わせるようにしました
@@ -246,7 +246,7 @@ Update: Dec 1, 2026
 ・VR中，現在可以用雙手同時畫出各自不同的魔法
 ・現在伸出食指的手勢也能畫魔法
 ・VR：按下右搖桿即可開關選單
-・等級低於各排行榜第10名的玩家，獲得的EXP增加5%
+・等級低於Lv排行榜第10名的玩家，獲得的EXP增加5%
 ・排行榜：在同一房間一起到達的Wave合併為一行，並列出一起戰鬥的夥伴名字
 ・設定新增「魔法光的亮度」（覺得刺眼時可以調低）
 ・「觀看他人魔法的距離」現在可以調到0m，魔法以外的演出也會依照這個距離
