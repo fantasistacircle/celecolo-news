@@ -29,7 +29,7 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
-・Investigating and fixing sync issues (e.g. the Wave count getting out of sync)
+・Investigating and fixing sync issues
 ・VR: Open the menu by pressing in the right stick
 ・Fix for the "Distance to see others' magic" setting
 ・Better play experience
@@ -96,7 +96,7 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
-・동기화 어긋남 버그(Wave 수 등) 조사·수정
+・동기화 어긋남 버그 조사·수정
 ・VR: 오른쪽 스틱을 눌러 메뉴를 열 수 있도록
 ・「다른 사람의 마법을 보는 거리」 설정 수정
 ・플레이 경험 향상
@@ -176,7 +176,7 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
-・同期ずれ不具合（Wave数など）の調査・修正
+・同期ずれ不具合の調査・修正
 ・VR: 右スティック押し込みでメニューを開けるように
 ・「ほかの人の魔法を見る距離」の設定の修正
 ・ユーザー体験の向上
@@ -257,7 +257,7 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
-・調查並修正同步錯位問題（Wave數等）
+・調查並修正同步錯位問題
 ・VR：按下右搖桿即可開啟選單
 ・修正「觀看他人魔法的距離」設定
 ・提升遊玩體驗
