@@ -29,6 +29,7 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
+・VR: Open the menu by pressing in the right stick
 ・Better play experience
 ・Balance adjustments
 
@@ -93,6 +94,7 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
+・VR: 오른쪽 스틱을 눌러 메뉴를 열 수 있도록
 ・플레이 경험 향상
 ・밸런스 조정
 
@@ -170,6 +172,7 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
+・VR: 右スティック押し込みでメニューを開けるように
 ・ユーザー体験の向上
 ・バランス調整
 
@@ -248,5 +251,6 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
+・VR：按下右搖桿即可開啟選單
 ・提升遊玩體驗
 ・平衡調整
