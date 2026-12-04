@@ -30,6 +30,7 @@ Update: Dec 1, 2026
 
 ■Upcoming
 ・VR: Open the menu by pressing in the right stick
+・Fix for the "Distance to see others' magic" setting
 ・Better play experience
 ・Balance adjustments
 
@@ -95,6 +96,7 @@ Update: Dec 1, 2026
 
 ■업데이트 예정
 ・VR: 오른쪽 스틱을 눌러 메뉴를 열 수 있도록
+・「다른 사람의 마법을 보는 거리」 설정 수정
 ・플레이 경험 향상
 ・밸런스 조정
 
@@ -173,6 +175,7 @@ Update: Dec 1, 2026
 
 ■更新予定
 ・VR: 右スティック押し込みでメニューを開けるように
+・「ほかの人の魔法を見る距離」の設定の修正
 ・ユーザー体験の向上
 ・バランス調整
 
@@ -252,5 +255,6 @@ Update: Dec 1, 2026
 
 ■預定更新
 ・VR：按下右搖桿即可開啟選單
+・修正「觀看他人魔法的距離」設定
 ・提升遊玩體驗
 ・平衡調整
