@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796327492
+t 1796331403
 N	400	Wíllíam
 N	376	niezheti
 N	375	aokudrop
@@ -22,7 +22,7 @@ H	193	夏咲 咏
 H	191	nyannyako
 L	127	Wíllíam
 L	121	＊アルフィン＊
-L	118	Okazaki・楽
+L	119	Okazaki・楽
 L	115	Akn_
 L	112	sAkn_
 L	105	aokudrop
