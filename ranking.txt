@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1796405247
+t 1796408155
+N	337	ʜʜʜʜ
+N	337	Wíllíam
+N	337	糖秋11
 N	336	Stella_ステラ
-N	326	Wíllíam
 N	326	永遠の下
 N	311	FaoraRest
 N	311	aokudrop
 N	311	名もなき魔法使い	1
 N	307	Akn_
 N	232	夏咲 咏
-N	228	tazunora
-N	165	いちごミルク_
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
@@ -21,14 +21,14 @@ H	116	ウール105
 H	114	いちごミルク_
 H	109	赤い羽根募金
 L	156	Akn_
-L	135	Wíllíam
+L	136	Wíllíam
 L	114	aokudrop
-L	107	ウール105
+L	110	ウール105
 L	106	tazunora
 L	103	Nagomi-なごみ-
-L	101	安室はると
+L	102	安室はると
 L	100	くまさん01
-L	98	糖秋11
+L	99	糖秋11
 L	96	FaoraRest
 D	999999	Akn_
 D	999999	Wíllíam
@@ -38,8 +38,8 @@ D	999999	FaoraRest
 D	999999	夏咲 咏
 D	999999	永遠の下
 D	999999	tazunora
+D	999999	ʜʜʜʜ
 D	999999	ʚあやなɞ
-D	999999	nyannyako
 S	845419	aokudrop
 S	728953	Akn_
 S	603754	nyannyako
@@ -52,30 +52,30 @@ S	229511	ʚあやなɞ
 S	224472	名もなき魔法使い	1
 R	51752	パラドックスVT
 R	31017	tazunora
+R	26681	名もなき魔法使い	1
 R	24779	糖秋11
 R	15679	くまさん01
 R	14692	FaoraRest
 R	13141	Akn_
-R	12325	名もなき魔法使い	1
+R	12245	まりー。
 R	11726	赤い羽根募金
 R	9653	Wíllíam
-R	7806	nyannyako
 A	188248	ʚあやなɞ
 A	146939	FaoraRest
 A	58295	tazunora
 A	46101	aokudrop
 A	39829	nyannyako
 A	36649	名もなき魔法使い	1
+A	23020	名もなき魔法使い	1
 A	17537	SAKANAKUN_紫穩
 A	16847	夏咲 咏
 A	15788	Wíllíam
-A	14790	Stella_ステラ
 g	57950474502	FaoraRest
 g	52754299688	名もなき魔法使い	1
 g	34115603767	Akn_
 g	17759990976	夏咲 咏
 g	17637704115	nyannyako
-g	12016660498	Wíllíam
+g	12835590272	Wíllíam
 g	10402941390	tazunora
 g	9386650836	aokudrop
 g	4977270964	永遠の下
@@ -88,8 +88,8 @@ d	537685760	FaoraRest
 d	406749728	夏咲 咏
 d	159237776	永遠の下
 d	154690256	tazunora
+d	96245528	ʜʜʜʜ
 d	54267712	ʚあやなɞ
-d	40781312	nyannyako
 s	845419	aokudrop
 s	728953	Akn_
 s	603754	nyannyako
@@ -102,34 +102,34 @@ s	229511	ʚあやなɞ
 s	224472	名もなき魔法使い	1
 r	51752	パラドックスVT
 r	31017	tazunora
+r	26681	名もなき魔法使い	1
 r	24779	糖秋11
 r	15679	くまさん01
 r	14692	FaoraRest
 r	13141	Akn_
-r	12325	名もなき魔法使い	1
+r	12245	まりー。
 r	11726	赤い羽根募金
 r	9653	Wíllíam
-r	7806	nyannyako
 a	188248	ʚあやなɞ
 a	146939	FaoraRest
 a	58295	tazunora
 a	46101	aokudrop
 a	39829	nyannyako
 a	36649	名もなき魔法使い	1
+a	23020	名もなき魔法使い	1
 a	17537	SAKANAKUN_紫穩
 a	16847	夏咲 咏
 a	15788	Wíllíam
-a	14790	Stella_ステラ
+PN	337	ʜʜʜʜ	0
+PN	337	Wíllíam	0
+PN	337	糖秋11	0
 PN	336	Stella_ステラ	0
-PN	326	Wíllíam	0
 PN	326	永遠の下	0
 PN	311	FaoraRest	0
 PN	311	aokudrop	0
 PN	311	名もなき魔法使い	1
 PN	307	Akn_	0
 PN	232	夏咲 咏	0
-PN	228	tazunora	0
-PN	165	いちごミルク_	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
