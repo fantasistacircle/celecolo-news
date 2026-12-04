@@ -29,8 +29,8 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
-・Last season's ranking records can be viewed in a tab
 ・Better play experience
+・Balance adjustments
 
 [ko]
 업데이트: 2026년 12월 4일
@@ -93,8 +93,8 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
-・지난 시즌 랭킹 기록을 탭에서 볼 수 있도록
 ・플레이 경험 향상
+・밸런스 조정
 
 [ja]
 更新: 2026年12月4日
@@ -170,8 +170,8 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
-・前のシーズンのランキングの記録を、タブで見られるように
 ・ユーザー体験の向上
+・バランス調整
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
@@ -248,5 +248,5 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
-・可在分頁中查看上個賽季的排行榜紀錄
 ・提升遊玩體驗
+・平衡調整
