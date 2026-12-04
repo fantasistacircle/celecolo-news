@@ -1,130 +1,142 @@
 celecolo-rank 1
-t 1796361247
+t 1796364723
+N	158	tazunora
+N	143	いちごミルク_
 N	142	赤い羽根募金
 N	142	くまさん01
 N	130	FaoraRest
+N	129	SAKANAKUN_紫穩
 N	121	Akn_
-N	116	いちごミルク_
-N	114	tazunora
 N	101	糖秋11
 N	97	安室はると
-N	17	PoppyKoinu
+N	79	gabi。
+H	185	SAKANAKUN_紫穩
 H	136	tazunora
+H	116	FaoraRest
+H	116	安室はると
 H	114	いちごミルク_
 H	111	Akn_
+H	109	赤い羽根募金
+H	109	くまさん01
+H	108	くらりすっ
 H	79	mira165987
-H	74	ʚあやなɞ
-H	73	nyannyako
-H	69	赤い羽根募金
 L	152	Akn_
-L	99	安室はると
+L	100	安室はると
 L	98	糖秋11
-L	95	くまさん01
-L	94	tazunora
-L	87	FaoraRest
-L	84	いちごミルク_
-L	72	赤い羽根募金
+L	97	tazunora
+L	96	くまさん01
+L	89	FaoraRest
+L	87	SAKANAKUN_紫穩
+L	85	いちごミルク_
+L	75	赤い羽根募金
 L	50	mira165987
-L	23	名もなき魔法使い	1
-D	999999	赤い羽根募金
 D	999999	tazunora
+D	999999	赤い羽根募金
 D	999999	くまさん01
-D	999999	Akn_
 D	999999	FaoraRest
+D	999999	Akn_
+D	999999	SAKANAKUN_紫穩
 D	999999	いちごミルク_
+D	846182	くらりすっ
 D	828652	糖秋11
 D	676779	nyannyako
-D	441600	mira165987
-D	276113	安室はると
+S	355710	tazunora
+S	229590	赤い羽根募金
+S	151337	SAKANAKUN_紫穩
 S	125659	Akn_
-S	118382	赤い羽根募金
 S	69631	いちごミルク_
-S	69586	tazunora
 S	64796	FaoraRest
 S	60010	nyannyako
 S	42843	くまさん01
-S	7824	mira165987
-S	3199	ʚあやなɞ
-S	1350	安室はると
+S	34963	くらりすっ
+S	28585	笑世アルト
+R	31017	tazunora
 R	24779	糖秋11
 R	11726	赤い羽根募金
+R	7265	SAKANAKUN_紫穩
 R	3539	Akn_
 R	2326	ʚあやなɞ
+R	1506	FaoraRest
 R	997	nyannyako
-R	994	FaoraRest
 R	550	PoppyKoinu
 R	322	くまさん01
+A	20794	tazunora
+A	17537	SAKANAKUN_紫穩
 A	14644	いちごミルク_
 A	11556	ʚあやなɞ
+A	9414	赤い羽根募金
 A	8238	Akn_
-A	7237	赤い羽根募金
+A	4899	FaoraRest
+A	4747	くまさん01
 A	3226	PoppyKoinu
-A	3126	くまさん01
-A	1300	nyannyako
-A	1258	FaoraRest
-A	360	糖秋11
-A	21	名もなき魔法使い	1
-g	403004079	tazunora
+A	2819	安室はると
+g	642527096	tazunora
+g	337024710	いちごミルク_
 g	269065238	くまさん01
 g	261843687	赤い羽根募金
 g	239546697	Akn_
 g	156423749	FaoraRest
-g	151082381	いちごミルク_
+g	65320388	SAKANAKUN_紫穩
+g	59777910	くらりすっ
 g	49821583	糖秋11
 g	22877484	安室はると
-g	16913350	mira165987
-g	11142346	nyannyako
+d	18252768	tazunora
 d	12192289	赤い羽根募金
-d	10367681	tazunora
 d	9454798	くまさん01
+d	5628216	FaoraRest
 d	5460261	Akn_
-d	2265761	FaoraRest
-d	1024183	いちごミルク_
+d	5330121	SAKANAKUN_紫穩
+d	2900896	いちごミルク_
+d	846182	くらりすっ
 d	828652	糖秋11
 d	676779	nyannyako
-d	441600	mira165987
-d	276113	安室はると
+s	355710	tazunora
+s	229590	赤い羽根募金
+s	151337	SAKANAKUN_紫穩
 s	125659	Akn_
-s	118382	赤い羽根募金
 s	69631	いちごミルク_
-s	69586	tazunora
 s	64796	FaoraRest
 s	60010	nyannyako
 s	42843	くまさん01
-s	7824	mira165987
-s	3199	ʚあやなɞ
-s	1350	安室はると
+s	34963	くらりすっ
+s	28585	笑世アルト
+r	31017	tazunora
 r	24779	糖秋11
 r	11726	赤い羽根募金
+r	7265	SAKANAKUN_紫穩
 r	3539	Akn_
 r	2326	ʚあやなɞ
+r	1506	FaoraRest
 r	997	nyannyako
-r	994	FaoraRest
 r	550	PoppyKoinu
 r	322	くまさん01
+a	20794	tazunora
+a	17537	SAKANAKUN_紫穩
 a	14644	いちごミルク_
 a	11556	ʚあやなɞ
+a	9414	赤い羽根募金
 a	8238	Akn_
-a	7237	赤い羽根募金
+a	4899	FaoraRest
+a	4747	くまさん01
 a	3226	PoppyKoinu
-a	3126	くまさん01
-a	1300	nyannyako
-a	1258	FaoraRest
-a	360	糖秋11
-a	21	名もなき魔法使い	1
+a	2819	安室はると
+PN	158	tazunora	0
+PN	143	いちごミルク_	0
 PN	142	赤い羽根募金	0
 PN	142	くまさん01	0
 PN	130	FaoraRest	0
+PN	129	SAKANAKUN_紫穩	0
 PN	121	Akn_	0
-PN	116	いちごミルク_	0
-PN	114	tazunora	0
 PN	101	糖秋11	0
 PN	97	安室はると	0
-PN	17	PoppyKoinu	0
+PN	79	gabi。	0
+PH	185	SAKANAKUN_紫穩	0
 PH	136	tazunora	0
+PH	116	FaoraRest	0
+PH	116	安室はると	0
 PH	114	いちごミルク_	0
 PH	111	Akn_	0
+PH	109	赤い羽根募金	0
+PH	109	くまさん01	0
+PH	108	くらりすっ	0
 PH	79	mira165987	0
-PH	74	ʚあやなɞ	0
-PH	73	nyannyako	0
-PH	69	赤い羽根募金	0
