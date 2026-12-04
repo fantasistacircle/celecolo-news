@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1796331403
+t 1796341545
 N	400	Wíllíam
 N	376	niezheti
 N	375	aokudrop
 N	370	糖秋11
 N	370	名もなき魔法使い	1
 N	350	tazunora
+N	318	Chococo87
 N	313	__zumi
 N	303	安室はると
 N	288	ʜʜʜʜ
-N	274	しゃる-sharuJP
 H	605	Akn_
 H	605	sAkn_
 H	203	aokudrop
@@ -22,7 +22,7 @@ H	193	夏咲 咏
 H	191	nyannyako
 L	127	Wíllíam
 L	121	＊アルフィン＊
-L	119	Okazaki・楽
+L	120	Okazaki・楽
 L	115	Akn_
 L	112	sAkn_
 L	105	aokudrop
@@ -34,10 +34,10 @@ D	999999	niezheti
 D	999999	Akn_
 D	999999	Wíllíam
 D	999999	tazunora
+D	999999	糖秋11
 D	999999	くまさん01
 D	999999	aokudrop
 D	999999	FaoraRest
-D	999999	糖秋11
 D	999999	ʜʜʜʜ
 D	999999	名もなき魔法使い	1
 S	999999	Akn_
@@ -84,10 +84,10 @@ d	2311151872	niezheti
 d	684624896	Akn_
 d	623339456	Wíllíam
 d	582770048	tazunora
+d	540310464	糖秋11
 d	415336544	くまさん01
 d	405241632	aokudrop
 d	388380640	FaoraRest
-d	329940448	糖秋11
 d	308709472	ʜʜʜʜ
 d	233915648	名もなき魔法使い	1
 s	3435397	Akn_
