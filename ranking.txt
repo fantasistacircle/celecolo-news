@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796456451
+t 1796459697
 N	350	いちごミルク_
 N	341	yumapi
 N	341	名もなき魔法使い	1
@@ -21,7 +21,7 @@ H	136	tazunora
 H	135	FaoraRest
 H	125	gabi。
 L	157	Akn_
-L	137	Wíllíam
+L	138	Wíllíam
 L	114	aokudrop
 L	113	ウール105
 L	113	Nagomi-なごみ-
