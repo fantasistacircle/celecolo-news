@@ -1,9 +1,9 @@
 celecolo-rank 1
-t 1796473494
-N	373	名もなき魔法使い	1
+t 1796477778
+N	501	名もなき魔法使い	1
 N	350	いちごミルク_
 N	341	yumapi
-N	341	名もなき魔法使い	1
+N	341	sin1228
 N	337	ʜʜʜʜ
 N	337	Wíllíam
 N	337	糖秋11
@@ -20,116 +20,116 @@ H	146	yumapi
 H	138	安室はると
 H	138	Miira_みいら
 H	136	tazunora
-L	158	名もなき魔法使い	1
-L	138	Wíllíam
-L	117	Nagomi-なごみ-
-L	114	aokudrop
+L	161	名もなき魔法使い	1
+L	141	Wíllíam
+L	118	Nagomi-なごみ-
+L	117	aokudrop
 L	113	ウール105
 L	112	永遠の下
+L	109	安室はると
 L	108	S3roRin
-L	107	糖秋11
-L	107	安室はると
-L	107	kabo 5555
+L	108	くまさん01
+L	108	tazunora
 D	999999	名もなき魔法使い	1
-D	999999	夏咲 咏
 D	999999	Wíllíam
+D	999999	夏咲 咏
+D	999999	sin1228
 D	999999	aokudrop
-D	999999	名もなき魔法使い	1
 D	999999	FaoraRest
+D	999999	くまさん01
+D	999999	よるみあ
+D	999999	tazunora
 D	999999	S3roRin
-D	999999	いちごミルク_
-D	999999	永遠の下
-D	999999	Nagomi-なごみ-
 S	999999	Nagomi-なごみ-
-S	999999	いちごミルク_
 S	999999	名もなき魔法使い	1
+S	999999	いちごミルク_
+S	999999	sin1228
 S	868031	yumapi
 S	845419	aokudrop
+S	692239	Wíllíam
 S	603754	nyannyako
 S	548034	名もなき魔法使い	1
 S	544557	FaoraRest
-S	432608	永遠の下
-S	355710	tazunora
-R	972897	名もなき魔法使い	1
-R	55896	名もなき魔法使い	1
+R	999999	名もなき魔法使い	1
+R	124492	くまさん01
+R	113546	yumapi
+R	67912	Wíllíam
+R	55896	sin1228
 R	51752	パラドックスVT
 R	48834	糖秋11
+R	46366	tazunora
+R	40772	aokudrop
 R	38794	いちごミルク_
-R	31017	tazunora
-R	26681	名もなき魔法使い	1
-R	26376	Nagomi-なごみ-
-R	23437	S3roRin
-R	19630	Miira_みいら
 A	211326	S3roRin
 A	188248	ʚあやなɞ
 A	146939	FaoraRest
+A	89662	sin1228
 A	87962	いちごミルク_
 A	58295	tazunora
 A	57073	Nagomi-なごみ-
 A	46101	aokudrop
 A	39829	nyannyako
-A	36649	名もなき魔法使い	1
 A	33342	yumapi
+g	256687469593	名もなき魔法使い	1
 g	136685597063	いちごミルク_
-g	67654568366	名もなき魔法使い	1
+g	74285645579	くまさん01
+g	58150543900	Wíllíam
 g	57950474502	FaoraRest
-g	52754299688	名もなき魔法使い	1
+g	52754299688	sin1228
+g	35606973221	tazunora
 g	24234448948	夏咲 咏
 g	23097826013	Nagomi-なごみ-
 g	17637704115	nyannyako
-g	17166781585	S3roRin
-g	12835590272	Wíllíam
-g	10402941390	tazunora
-d	841910720	名もなき魔法使い	1
+d	1062818944	名もなき魔法使い	1
+d	701585920	Wíllíam
 d	617927808	夏咲 咏
-d	563925888	Wíllíam
+d	570659968	sin1228
 d	552875648	aokudrop
-d	539264256	名もなき魔法使い	1
 d	537685760	FaoraRest
+d	523062208	くまさん01
+d	493934912	よるみあ
+d	332505312	tazunora
 d	290637504	S3roRin
-d	198340112	いちごミルク_
-d	192501728	永遠の下
-d	189666432	Nagomi-なごみ-
 s	6565211	Nagomi-なごみ-
+s	4547910	名もなき魔法使い	1
 s	1735495	いちごミルク_
-s	1018188	名もなき魔法使い	1
+s	1087495	sin1228
 s	868031	yumapi
 s	845419	aokudrop
+s	692239	Wíllíam
 s	603754	nyannyako
 s	548034	名もなき魔法使い	1
 s	544557	FaoraRest
-s	432608	永遠の下
-s	355710	tazunora
-r	972897	名もなき魔法使い	1
-r	55896	名もなき魔法使い	1
+r	3316997	名もなき魔法使い	1
+r	124492	くまさん01
+r	113546	yumapi
+r	67912	Wíllíam
+r	55896	sin1228
 r	51752	パラドックスVT
 r	48834	糖秋11
+r	46366	tazunora
+r	40772	aokudrop
 r	38794	いちごミルク_
-r	31017	tazunora
-r	26681	名もなき魔法使い	1
-r	26376	Nagomi-なごみ-
-r	23437	S3roRin
-r	19630	Miira_みいら
 a	211326	S3roRin
 a	188248	ʚあやなɞ
 a	146939	FaoraRest
+a	89662	sin1228
 a	87962	いちごミルク_
 a	58295	tazunora
 a	57073	Nagomi-なごみ-
 a	46101	aokudrop
 a	39829	nyannyako
-a	36649	名もなき魔法使い	1
 a	33342	yumapi
-PN	373	名もなき魔法使い	1
+PN	501	名もなき魔法使い	1
 PN	350	いちごミルク_	0
-PN	341	yumapi	0	名もなき魔法使い	1
+PN	341	yumapi	0	sin1228	0
 PN	337	ʜʜʜʜ	0
 PN	337	Wíllíam	0
 PN	337	糖秋11	0
 PN	336	Stella_ステラ	0
 PN	331	夏咲 咏	0
 PN	326	永遠の下	0
-PN	311	FaoraRest	0
+PN	316	aokudrop	0	くまさん01	0
 PH	208	Nagomi-なごみ-	0	S3roRin	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
