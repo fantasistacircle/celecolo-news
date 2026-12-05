@@ -13,6 +13,7 @@ Update: Dec 5, 2026
 ・Training wall: point at a card to bring its buttons and the "after" card up close and large
 ・Polished the effects of the paid wands
 # Misc fixes
+・Fixed an issue where, after entering the arena mid-battle, enemies ignored you for a few seconds and you could walk out through the barrier
 ・Fixed personal settings such as aura display going back to default after rejoining
 ・Fixed the large wings of paid wands showing in only one eye in VR
 ・Ranking boards: names and records now line up, and long names are no longer cut off
@@ -70,6 +71,7 @@ Update: Dec 1, 2026
 ・단련의 벽: 카드를 가리키면 버튼과 「올린 후」 카드가 앞쪽에 크게 나옵니다
 ・유료 지팡이의 연출을 다듬었습니다
 # 기타 수정
+・전투 도중 투기장에 들어갔을 때, 몇 초 동안 적에게 노려지지 않고 결계 밖으로 나갈 수 있던 문제를 고쳤습니다
 ・오라 표시 등 개인 설정이 다시 들어오면 초기화되던 문제를 고쳤습니다
 ・유료 지팡이의 큰 날개가 VR에서 한쪽 눈에만 보이던 문제를 고쳤습니다
 ・랭킹 판에서 이름과 기록의 줄이 어긋나던 점과, 긴 이름이 중간에 잘리던 점을 고쳤습니다
@@ -157,6 +159,7 @@ Update: Dec 1, 2026
 ・鍛錬の壁：札を指すと、ボタンと「上げた後」の札が手前に大きく出るようにしました
 ・有料杖の演出を磨きました
 # 雑多修正
+・戦いの途中で闘技場に入った時、数秒のあいだ敵に狙われず、結界の外へ出られてしまう不具合を直しました
 ・オーラの表示などの個人設定が、入り直すと元に戻ってしまう不具合を直しました
 ・有料杖の大きな翼が、VRで片目にしか映らない不具合を直しました
 ・ランキングの板で、名前と記録の行がずれる所と、長い名前が途中で切れる所を直しました
@@ -258,6 +261,7 @@ Update: Dec 1, 2026
 ・鍛鍊牆：指向卡片時，按鈕和「提升後」的卡片會在眼前放大顯示
 ・改良了付費魔杖的演出
 # 其他修正
+・修正了戰鬥途中進入競技場時，有幾秒不會被敵人鎖定、還能走出結界的問題
 ・修正了光環顯示等個人設定在重新進入後會被重置的問題
 ・修正了付費魔杖的大翅膀在VR中只出現在單眼的問題
 ・排行榜看板：修正了名字與紀錄的行對不齊，以及長名字被截斷的問題
