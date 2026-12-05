@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796437391
+t 1796441113
 N	337	ʜʜʜʜ
 N	337	Wíllíam
 N	337	糖秋11
@@ -14,12 +14,12 @@ H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
 H	185	Akn_
+H	146	yumapi
 H	136	tazunora
 H	135	FaoraRest
 H	119	糖秋11
 H	119	永遠の下
 H	118	ウール105
-H	116	安室はると
 L	157	Akn_
 L	137	Wíllíam
 L	114	aokudrop
@@ -40,6 +40,7 @@ D	999999	永遠の下
 D	999999	tazunora
 D	999999	ʜʜʜʜ
 D	999999	ʚあやなɞ
+S	868031	yumapi
 S	845419	aokudrop
 S	728953	Akn_
 S	603754	nyannyako
@@ -49,7 +50,6 @@ S	355710	tazunora
 S	271814	夏咲 咏
 S	268173	Stella_ステラ
 S	229590	赤い羽根募金
-S	229511	ʚあやなɞ
 R	51752	パラドックスVT
 R	31017	tazunora
 R	26681	名もなき魔法使い	1
@@ -66,10 +66,10 @@ A	58295	tazunora
 A	46101	aokudrop
 A	39829	nyannyako
 A	36649	名もなき魔法使い	1
+A	33342	yumapi
 A	28005	永遠の下
 A	23020	名もなき魔法使い	1
 A	17537	SAKANAKUN_紫穩
-A	16847	夏咲 咏
 g	57950474502	FaoraRest
 g	54976114937	Akn_
 g	52754299688	名もなき魔法使い	1
@@ -90,6 +90,7 @@ d	159237776	永遠の下
 d	154690256	tazunora
 d	96245528	ʜʜʜʜ
 d	54267712	ʚあやなɞ
+s	868031	yumapi
 s	845419	aokudrop
 s	728953	Akn_
 s	603754	nyannyako
@@ -99,7 +100,6 @@ s	355710	tazunora
 s	271814	夏咲 咏
 s	268173	Stella_ステラ
 s	229590	赤い羽根募金
-s	229511	ʚあやなɞ
 r	51752	パラドックスVT
 r	31017	tazunora
 r	26681	名もなき魔法使い	1
@@ -116,10 +116,10 @@ a	58295	tazunora
 a	46101	aokudrop
 a	39829	nyannyako
 a	36649	名もなき魔法使い	1
+a	33342	yumapi
 a	28005	永遠の下
 a	23020	名もなき魔法使い	1
 a	17537	SAKANAKUN_紫穩
-a	16847	夏咲 咏
 PN	337	ʜʜʜʜ	0
 PN	337	Wíllíam	0
 PN	337	糖秋11	0
@@ -134,9 +134,9 @@ PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
 PH	185	Akn_	0
+PH	146	yumapi	0
 PH	136	tazunora	0
 PH	135	FaoraRest	0
 PH	119	糖秋11	0
 PH	119	永遠の下	0
 PH	118	ウール105	0
-PH	116	安室はると	0
