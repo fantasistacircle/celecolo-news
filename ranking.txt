@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796445204
+t 1796448240
 N	337	ʜʜʜʜ
 N	337	Wíllíam
 N	337	糖秋11
@@ -19,17 +19,17 @@ H	138	安室はると
 H	138	Miira_みいら
 H	136	tazunora
 H	135	FaoraRest
-H	119	糖秋11
+H	125	gabi。
 L	157	Akn_
 L	137	Wíllíam
 L	114	aokudrop
 L	113	ウール105
-L	111	永遠の下
-L	110	Nagomi-なごみ-
+L	112	永遠の下
+L	111	Nagomi-なごみ-
+L	107	糖秋11
 L	106	tazunora
-L	106	糖秋11
-L	103	安室はると
-L	101	くまさん01
+L	104	安室はると
+L	102	くまさん01
 D	999999	Akn_
 D	999999	Wíllíam
 D	999999	aokudrop
@@ -46,10 +46,10 @@ S	728953	Akn_
 S	603754	nyannyako
 S	548034	名もなき魔法使い	1
 S	544557	FaoraRest
+S	432608	永遠の下
 S	355710	tazunora
 S	271814	夏咲 咏
 S	268173	Stella_ステラ
-S	229590	赤い羽根募金
 R	51752	パラドックスVT
 R	48834	糖秋11
 R	31017	tazunora
@@ -67,9 +67,9 @@ A	46101	aokudrop
 A	39829	nyannyako
 A	36649	名もなき魔法使い	1
 A	33342	yumapi
-A	28005	永遠の下
+A	31364	永遠の下
 A	23020	名もなき魔法使い	1
-A	17537	SAKANAKUN_紫穩
+A	22806	gabi。
 g	57950474502	FaoraRest
 g	54976114937	Akn_
 g	52754299688	名もなき魔法使い	1
@@ -78,7 +78,7 @@ g	17637704115	nyannyako
 g	12835590272	Wíllíam
 g	10402941390	tazunora
 g	9386650836	aokudrop
-g	4977270964	永遠の下
+g	7592052803	永遠の下
 g	2523044097	ʚあやなɞ
 d	637844864	Akn_
 d	563925888	Wíllíam
@@ -86,7 +86,7 @@ d	552875648	aokudrop
 d	539264256	名もなき魔法使い	1
 d	537685760	FaoraRest
 d	406749728	夏咲 咏
-d	159237776	永遠の下
+d	192501728	永遠の下
 d	154690256	tazunora
 d	96245528	ʜʜʜʜ
 d	54267712	ʚあやなɞ
@@ -96,10 +96,10 @@ s	728953	Akn_
 s	603754	nyannyako
 s	548034	名もなき魔法使い	1
 s	544557	FaoraRest
+s	432608	永遠の下
 s	355710	tazunora
 s	271814	夏咲 咏
 s	268173	Stella_ステラ
-s	229590	赤い羽根募金
 r	51752	パラドックスVT
 r	48834	糖秋11
 r	31017	tazunora
@@ -117,9 +117,9 @@ a	46101	aokudrop
 a	39829	nyannyako
 a	36649	名もなき魔法使い	1
 a	33342	yumapi
-a	28005	永遠の下
+a	31364	永遠の下
 a	23020	名もなき魔法使い	1
-a	17537	SAKANAKUN_紫穩
+a	22806	gabi。
 PN	337	ʜʜʜʜ	0
 PN	337	Wíllíam	0
 PN	337	糖秋11	0
@@ -138,5 +138,5 @@ PH	146	yumapi	0
 PH	138	安室はると	0	Miira_みいら	0
 PH	136	tazunora	0
 PH	135	FaoraRest	0
+PH	125	gabi。	0
 PH	119	糖秋11	0
-PH	119	永遠の下	0
