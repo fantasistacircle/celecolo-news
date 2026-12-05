@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796441113
+t 1796445204
 N	337	ʜʜʜʜ
 N	337	Wíllíam
 N	337	糖秋11
@@ -15,11 +15,11 @@ H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
 H	185	Akn_
 H	146	yumapi
+H	138	安室はると
+H	138	Miira_みいら
 H	136	tazunora
 H	135	FaoraRest
 H	119	糖秋11
-H	119	永遠の下
-H	118	ウール105
 L	157	Akn_
 L	137	Wíllíam
 L	114	aokudrop
@@ -27,9 +27,9 @@ L	113	ウール105
 L	111	永遠の下
 L	110	Nagomi-なごみ-
 L	106	tazunora
+L	106	糖秋11
 L	103	安室はると
 L	101	くまさん01
-L	101	糖秋11
 D	999999	Akn_
 D	999999	Wíllíam
 D	999999	aokudrop
@@ -51,15 +51,15 @@ S	271814	夏咲 咏
 S	268173	Stella_ステラ
 S	229590	赤い羽根募金
 R	51752	パラドックスVT
+R	48834	糖秋11
 R	31017	tazunora
 R	26681	名もなき魔法使い	1
-R	24779	糖秋11
+R	19630	Miira_みいら
 R	15679	くまさん01
 R	14692	FaoraRest
 R	13141	Akn_
 R	12245	まりー。
 R	11726	赤い羽根募金
-R	9653	Wíllíam
 A	188248	ʚあやなɞ
 A	146939	FaoraRest
 A	58295	tazunora
@@ -101,15 +101,15 @@ s	271814	夏咲 咏
 s	268173	Stella_ステラ
 s	229590	赤い羽根募金
 r	51752	パラドックスVT
+r	48834	糖秋11
 r	31017	tazunora
 r	26681	名もなき魔法使い	1
-r	24779	糖秋11
+r	19630	Miira_みいら
 r	15679	くまさん01
 r	14692	FaoraRest
 r	13141	Akn_
 r	12245	まりー。
 r	11726	赤い羽根募金
-r	9653	Wíllíam
 a	188248	ʚあやなɞ
 a	146939	FaoraRest
 a	58295	tazunora
@@ -135,8 +135,8 @@ PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
 PH	185	Akn_	0
 PH	146	yumapi	0
+PH	138	安室はると	0	Miira_みいら	0
 PH	136	tazunora	0
 PH	135	FaoraRest	0
 PH	119	糖秋11	0
 PH	119	永遠の下	0
-PH	118	ウール105	0
