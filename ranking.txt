@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796448240
+t 1796451954
 N	337	ʜʜʜʜ
 N	337	Wíllíam
 N	337	糖秋11
@@ -24,12 +24,12 @@ L	157	Akn_
 L	137	Wíllíam
 L	114	aokudrop
 L	113	ウール105
+L	113	Nagomi-なごみ-
 L	112	永遠の下
-L	111	Nagomi-なごみ-
 L	107	糖秋11
 L	106	tazunora
 L	104	安室はると
-L	102	くまさん01
+L	104	S3roRin
 D	999999	Akn_
 D	999999	Wíllíam
 D	999999	aokudrop
@@ -39,7 +39,7 @@ D	999999	夏咲 咏
 D	999999	永遠の下
 D	999999	tazunora
 D	999999	ʜʜʜʜ
-D	999999	ʚあやなɞ
+D	999999	Nagomi-なごみ-
 S	868031	yumapi
 S	845419	aokudrop
 S	728953	Akn_
@@ -63,13 +63,13 @@ R	11726	赤い羽根募金
 A	188248	ʚあやなɞ
 A	146939	FaoraRest
 A	58295	tazunora
+A	50937	S3roRin
 A	46101	aokudrop
 A	39829	nyannyako
 A	36649	名もなき魔法使い	1
 A	33342	yumapi
 A	31364	永遠の下
 A	23020	名もなき魔法使い	1
-A	22806	gabi。
 g	57950474502	FaoraRest
 g	54976114937	Akn_
 g	52754299688	名もなき魔法使い	1
@@ -79,7 +79,7 @@ g	12835590272	Wíllíam
 g	10402941390	tazunora
 g	9386650836	aokudrop
 g	7592052803	永遠の下
-g	2523044097	ʚあやなɞ
+g	6301610692	Nagomi-なごみ-
 d	637844864	Akn_
 d	563925888	Wíllíam
 d	552875648	aokudrop
@@ -89,7 +89,7 @@ d	406749728	夏咲 咏
 d	192501728	永遠の下
 d	154690256	tazunora
 d	96245528	ʜʜʜʜ
-d	54267712	ʚあやなɞ
+d	81392984	Nagomi-なごみ-
 s	868031	yumapi
 s	845419	aokudrop
 s	728953	Akn_
@@ -113,13 +113,13 @@ r	11726	赤い羽根募金
 a	188248	ʚあやなɞ
 a	146939	FaoraRest
 a	58295	tazunora
+a	50937	S3roRin
 a	46101	aokudrop
 a	39829	nyannyako
 a	36649	名もなき魔法使い	1
 a	33342	yumapi
 a	31364	永遠の下
 a	23020	名もなき魔法使い	1
-a	22806	gabi。
 PN	337	ʜʜʜʜ	0
 PN	337	Wíllíam	0
 PN	337	糖秋11	0
