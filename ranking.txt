@@ -1,5 +1,6 @@
 celecolo-rank 1
-t 1796477778
+t 1796480653
+N	501	名もなき魔法使い	1
 N	501	名もなき魔法使い	1
 N	350	いちごミルク_
 N	341	yumapi
@@ -9,27 +10,26 @@ N	337	Wíllíam
 N	337	糖秋11
 N	336	Stella_ステラ
 N	331	夏咲 咏
-N	326	永遠の下
 H	208	Nagomi-なごみ-
 H	208	S3roRin
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
 H	185	名もなき魔法使い	1
+H	183	名もなき魔法使い	1
 H	146	yumapi
 H	138	安室はると
 H	138	Miira_みいら
-H	136	tazunora
-L	161	名もなき魔法使い	1
+L	162	名もなき魔法使い	1
 L	141	Wíllíam
-L	118	Nagomi-なごみ-
+L	119	Nagomi-なごみ-
 L	117	aokudrop
 L	113	ウール105
 L	112	永遠の下
+L	110	tazunora
 L	109	安室はると
 L	108	S3roRin
 L	108	くまさん01
-L	108	tazunora
 D	999999	名もなき魔法使い	1
 D	999999	Wíllíam
 D	999999	夏咲 咏
@@ -42,6 +42,7 @@ D	999999	tazunora
 D	999999	S3roRin
 S	999999	Nagomi-なごみ-
 S	999999	名もなき魔法使い	1
+S	999999	名もなき魔法使い	1
 S	999999	いちごミルク_
 S	999999	sin1228
 S	868031	yumapi
@@ -49,7 +50,6 @@ S	845419	aokudrop
 S	692239	Wíllíam
 S	603754	nyannyako
 S	548034	名もなき魔法使い	1
-S	544557	FaoraRest
 R	999999	名もなき魔法使い	1
 R	124492	くまさん01
 R	113546	yumapi
@@ -63,13 +63,13 @@ R	38794	いちごミルク_
 A	211326	S3roRin
 A	188248	ʚあやなɞ
 A	146939	FaoraRest
+A	101190	名もなき魔法使い	1
 A	89662	sin1228
 A	87962	いちごミルク_
 A	58295	tazunora
 A	57073	Nagomi-なごみ-
 A	46101	aokudrop
 A	39829	nyannyako
-A	33342	yumapi
 g	256687469593	名もなき魔法使い	1
 g	136685597063	いちごミルク_
 g	74285645579	くまさん01
@@ -91,6 +91,7 @@ d	493934912	よるみあ
 d	332505312	tazunora
 d	290637504	S3roRin
 s	6565211	Nagomi-なごみ-
+s	5641237	名もなき魔法使い	1
 s	4547910	名もなき魔法使い	1
 s	1735495	いちごミルク_
 s	1087495	sin1228
@@ -99,7 +100,6 @@ s	845419	aokudrop
 s	692239	Wíllíam
 s	603754	nyannyako
 s	548034	名もなき魔法使い	1
-s	544557	FaoraRest
 r	3316997	名もなき魔法使い	1
 r	124492	くまさん01
 r	113546	yumapi
@@ -113,14 +113,14 @@ r	38794	いちごミルク_
 a	211326	S3roRin
 a	188248	ʚあやなɞ
 a	146939	FaoraRest
+a	101190	名もなき魔法使い	1
 a	89662	sin1228
 a	87962	いちごミルク_
 a	58295	tazunora
 a	57073	Nagomi-なごみ-
 a	46101	aokudrop
 a	39829	nyannyako
-a	33342	yumapi
-PN	501	名もなき魔法使い	1
+PN	501	名もなき魔法使い	1	名もなき魔法使い	1
 PN	350	いちごミルク_	0
 PN	341	yumapi	0	sin1228	0
 PN	337	ʜʜʜʜ	0
@@ -135,8 +135,8 @@ PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
 PH	185	名もなき魔法使い	1
+PH	183	名もなき魔法使い	1
 PH	146	yumapi	0
 PH	138	安室はると	0	Miira_みいら	0
 PH	136	tazunora	0
 PH	135	FaoraRest	0
-PH	125	gabi。	0
