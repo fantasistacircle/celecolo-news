@@ -9,6 +9,7 @@ Update: Dec 5, 2026
 ・Settings: new "Spell Light Brightness" (turn it down if spells feel too bright)
 ・"Distance to see others' magic" can now go down to 0m, and effects other than spells now follow this distance too
 ・The effects list at the bottom left now shows the seconds left
+・Inside an Area Shield, 20–30% of an enemy's big attacks now get through the dome
 ・Training wall: point at a card to bring its buttons and the "after" card up close and large
 ・Polished the effects of the paid wands
 # Misc fixes
@@ -65,6 +66,7 @@ Update: Dec 1, 2026
 ・설정에 「마법 빛의 밝기」를 추가했습니다 (눈부실 때 낮출 수 있습니다)
 ・「다른 사람의 마법을 보는 거리」를 0m까지 낮출 수 있게 하고, 마법 이외의 연출도 이 거리를 따르게 했습니다
 ・왼쪽 아래 효과 칸에 남은 초를 보여 줍니다
+・에리어 실드 안에 있어도 적의 큰 기술은 2~3할이 막을 뚫고 닿도록 했습니다
 ・단련의 벽: 카드를 가리키면 버튼과 「올린 후」 카드가 앞쪽에 크게 나옵니다
 ・유료 지팡이의 연출을 다듬었습니다
 # 기타 수정
@@ -151,6 +153,7 @@ Update: Dec 1, 2026
 ・設定に「魔法の光の明るさ」を追加しました（まぶしい時に下げられます）
 ・「ほかの人の魔法を見る距離」を0mまで下げられるようにし、魔法以外の演出もこの距離に合わせるようにしました
 ・左下の効果欄に、残りの秒数を出すようにしました
+・エリアシールドの中にいても、敵の大きな技は2〜3割が膜を抜けて届くようにしました
 ・鍛錬の壁：札を指すと、ボタンと「上げた後」の札が手前に大きく出るようにしました
 ・有料杖の演出を磨きました
 # 雑多修正
@@ -251,6 +254,7 @@ Update: Dec 1, 2026
 ・設定新增「魔法光的亮度」（覺得刺眼時可以調低）
 ・「觀看他人魔法的距離」現在可以調到0m，魔法以外的演出也會依照這個距離
 ・左下的效果欄會顯示剩餘秒數
+・即使在區域護盾內，敵人的大招也會有2～3成穿透護盾命中
 ・鍛鍊牆：指向卡片時，按鈕和「提升後」的卡片會在眼前放大顯示
 ・改良了付費魔杖的演出
 # 其他修正
