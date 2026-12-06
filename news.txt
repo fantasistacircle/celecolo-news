@@ -1,4 +1,13 @@
 [en]
+Update: Dec 6, 2026
+・While you pour into an Area Shield, a small orb of light now appears at the tip of your wand
+・Training wall: the buttons now float up large when you select a card, so they are easier to press
+・The Magic Mirror now closes only when you press the × at its top or bottom
+・The World Ranking board now notes that records take a few minutes to appear
+# Misc fixes
+・Fixed an issue in multiplayer where Wave progress and enemy techniques could look different from player to player
+・Fixed an issue where a cleared Wave was sometimes not counted for records and rewards
+
 Update: Dec 5, 2026
 ・Season 0 rewards: the top 10 of each ranking get gold based on their rank (you receive it when you enter the world)
 ・VR: you can now draw two different spells at the same time, one with each hand
@@ -57,6 +66,15 @@ Update: Dec 1, 2026
 ・Balance adjustments
 
 [ko]
+업데이트: 2026년 12월 6일
+・에어리어 실드에 마력을 붓는 동안 지팡이 끝에 작은 빛의 구슬이 나타나도록 했습니다
+・단련의 벽: 카드를 고르면 버튼이 크게 떠올라 누르기 쉬워졌습니다
+・마법의 거울은 위와 아래의 ×를 눌렀을 때만 닫히도록 했습니다
+・월드 랭킹 보드에 기록이 실리기까지 몇 분 걸린다는 안내를 넣었습니다
+# 기타 수정
+・여러 명이 플레이할 때 사람마다 Wave 진행이나 적의 기술이 다르게 보이는 문제를 고쳤습니다
+・넘은 Wave가 기록이나 보상에 들어가지 않는 일이 있던 문제를 고쳤습니다
+
 업데이트: 2026년 12월 5일
 ・시즌0 랭킹 상위 10위 분들께 순위에 따른 골드를 드렸습니다 (월드에 들어올 때 받을 수 있습니다)
 ・VR에서 두 손으로 동시에 각각 다른 마법을 그릴 수 있게 되었습니다
@@ -145,6 +163,15 @@ Update: Dec 1, 2026
 ・밸런스 조정
 
 [ja]
+更新: 2026年12月6日
+・エリアシールドを注いでいる間、杖の先に小さな光の玉が出るようになりました
+・鍛錬の壁のボタンが、選んだ時に大きく浮いて押しやすくなりました
+・魔法の鏡は、上と下の × を押した時だけ閉じるようになりました
+・世界ランキングの板に、記録が載るまで数分かかることを書きました
+# 雑多修正
+・複数人で遊ぶ時、人によって Wave の進みや敵の技の見え方がずれる不具合を直しました
+・越えた Wave が記録や報酬に入らないことがある不具合を直しました
+
 更新: 2026年12月5日
 ・シーズン0のランキング上位10位の方へ、順位に応じたゴールドをお届けしました（ワールドに入った時に受け取れます）
 ・VRで、両手で同時にそれぞれ別の魔法を描けるようになりました
@@ -247,6 +274,15 @@ Update: Dec 1, 2026
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
+更新：2026年12月6日
+・往區域護盾注入魔力時，法杖前端會出現一顆小光球
+・鍛鍊之牆：選擇卡片時按鈕會放大浮出，更容易按到
+・魔法之鏡改為只有按下上方或下方的 × 時才會關閉
+・世界排行榜的看板上加註了「紀錄需要幾分鐘才會顯示」
+# 其他修正
+・修正了多人遊玩時，每個人看到的 Wave 進度和敵人招式不一致的問題
+・修正了通過的 Wave 有時沒有計入紀錄和獎勵的問題
+
 更新：2026年12月5日
 ・賽季0排行榜前10名的各位，已依名次贈送金幣（進入世界時即可領取）
 ・VR中，現在可以用雙手同時畫出各自不同的魔法
