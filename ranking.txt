@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796549737
+t 1796552974
 N	777	名もなき魔法使い	1
 N	777	名もなき魔法使い	1
 N	350	いちごミルク_
@@ -23,9 +23,9 @@ H	138	安室はると
 L	191	名もなき魔法使い	1
 L	143	Wíllíam
 L	135	名もなき魔法使い	1
-L	129	Nagomi-なごみ-
-L	127	糖秋11
-L	123	tazunora
+L	130	Nagomi-なごみ-
+L	129	糖秋11
+L	124	tazunora
 L	120	呦白Tan
 L	119	aokudrop
 L	114	ウール105
@@ -57,9 +57,9 @@ R	161001	糖秋11
 R	153454	tazunora
 R	124492	くまさん01
 R	113546	yumapi
+R	85219	飞行雪绒、
 R	67912	Wíllíam
 R	61915	小林Meow
-R	51752	パラドックスVT
 A	211326	S3roRin
 A	188248	ʚあやなɞ
 A	146939	FaoraRest
@@ -107,9 +107,9 @@ r	161001	糖秋11
 r	153454	tazunora
 r	124492	くまさん01
 r	113546	yumapi
+r	85219	飞行雪绒、
 r	67912	Wíllíam
 r	61915	小林Meow
-r	51752	パラドックスVT
 a	211326	S3roRin
 a	188248	ʚあやなɞ
 a	146939	FaoraRest
