@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796562774
+t 1796566521
 N	777	名もなき魔法使い	1
 N	777	名もなき魔法使い	1
 N	350	いちごミルク_
@@ -17,18 +17,18 @@ H	208	S3roRin
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
+H	154	map2e_snow
 H	150	tazunora
 H	146	yumapi
-H	138	安室はると
 L	192	名もなき魔法使い	1
-L	143	Wíllíam
+L	144	Wíllíam
+L	136	糖秋11
 L	135	名もなき魔法使い	1
-L	134	糖秋11
-L	134	Nagomi-なごみ-
+L	135	Nagomi-なごみ-
 L	125	tazunora
 L	120	呦白Tan
 L	120	aokudrop
-L	115	map2e_snow
+L	116	map2e_snow
 L	114	ウール105
 D	999999	名もなき魔法使い	1
 D	999999	Wíllíam
@@ -57,7 +57,7 @@ R	161001	糖秋11
 R	153454	tazunora
 R	124492	くまさん01
 R	113546	yumapi
-R	85219	飞行雪绒、
+R	92549	飞行雪绒、
 R	67912	Wíllíam
 R	61915	小林Meow
 A	211326	S3roRin
@@ -67,9 +67,9 @@ A	103825	名もなき魔法使い	1
 A	89662	sin1228
 A	87962	いちごミルク_
 A	70559	名もなき魔法使い	1
+A	64258	aokudrop
 A	58295	tazunora
 A	57073	Nagomi-なごみ-
-A	46101	aokudrop
 g	349517891079	名もなき魔法使い	1
 g	136685597063	いちごミルク_
 g	74285645579	くまさん01
@@ -107,7 +107,7 @@ r	161001	糖秋11
 r	153454	tazunora
 r	124492	くまさん01
 r	113546	yumapi
-r	85219	飞行雪绒、
+r	92549	飞行雪绒、
 r	67912	Wíllíam
 r	61915	小林Meow
 a	211326	S3roRin
@@ -117,9 +117,9 @@ a	103825	名もなき魔法使い	1
 a	89662	sin1228
 a	87962	いちごミルク_
 a	70559	名もなき魔法使い	1
+a	64258	aokudrop
 a	58295	tazunora
 a	57073	Nagomi-なごみ-
-a	46101	aokudrop
 PN	777	名もなき魔法使い	1	名もなき魔法使い	1
 PN	350	いちごミルク_	0
 PN	341	yumapi	0	sin1228	0	小林Meow	0
@@ -136,7 +136,7 @@ PH	208	Nagomi-なごみ-	0	S3roRin	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
+PH	154	map2e_snow	0
 PH	150	tazunora	0
 PH	146	yumapi	0
 PH	138	安室はると	0	Miira_みいら	0	ウール105	0
-PH	135	FaoraRest	0
