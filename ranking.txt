@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1796574289
+t 1796575930
 N	777	名もなき魔法使い	1
 N	777	名もなき魔法使い	1
 N	350	いちごミルク_
 N	341	yumapi
 N	341	sin1228
 N	341	小林Meow
+N	341	Rsk_bk
 N	337	ʜʜʜʜ
 N	337	Wíllíam
 N	337	糖秋11
-N	336	Stella_ステラ
 H	781	名もなき魔法使い	1
 H	780	名もなき魔法使い	1
 H	208	Nagomi-なごみ-
@@ -23,7 +23,7 @@ H	146	yumapi
 L	192	名もなき魔法使い	1
 L	145	Wíllíam
 L	140	糖秋11
-L	139	Nagomi-なごみ-
+L	140	Nagomi-なごみ-
 L	135	名もなき魔法使い	1
 L	125	tazunora
 L	120	呦白Tan
@@ -33,9 +33,9 @@ L	116	map2e_snow
 D	999999	名もなき魔法使い	1
 D	999999	Wíllíam
 D	999999	夏咲 咏
+D	999999	FaoraRest
 D	999999	sin1228
 D	999999	aokudrop
-D	999999	FaoraRest
 D	999999	tazunora
 D	999999	くまさん01
 D	999999	よるみあ
@@ -83,9 +83,9 @@ g	17637704115	nyannyako
 d	1378995072	名もなき魔法使い	1
 d	701585920	Wíllíam
 d	617927808	夏咲 咏
+d	594764672	FaoraRest
 d	570659968	sin1228
 d	552875648	aokudrop
-d	537685760	FaoraRest
 d	528448032	tazunora
 d	523062208	くまさん01
 d	493934912	よるみあ
@@ -122,7 +122,7 @@ a	58295	tazunora
 a	57073	Nagomi-なごみ-
 PN	777	名もなき魔法使い	1	名もなき魔法使い	1
 PN	350	いちごミルク_	0
-PN	341	yumapi	0	sin1228	0	小林Meow	0
+PN	341	yumapi	0	sin1228	0	小林Meow	0	Rsk_bk	0
 PN	337	ʜʜʜʜ	0
 PN	337	Wíllíam	0
 PN	337	糖秋11	0
