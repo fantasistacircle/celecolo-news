@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796517188
+t 1796524355
 N	777	名もなき魔法使い	1
 N	777	名もなき魔法使い	1
 N	350	いちごミルク_
@@ -22,7 +22,7 @@ H	139	tazunora
 H	138	安室はると
 L	179	名もなき魔法使い	1
 L	143	Wíllíam
-L	122	Nagomi-なごみ-
+L	123	Nagomi-なごみ-
 L	119	tazunora
 L	119	aokudrop
 L	115	糖秋11
