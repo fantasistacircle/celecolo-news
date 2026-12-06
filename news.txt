@@ -62,7 +62,7 @@ Update: Dec 1, 2026
 
 ■Upcoming
 ・Anti-cheat measures
-・Investigating and fixing sync issues
+・Bug fixes
 ・Better play experience
 ・Balance adjustments
 
@@ -160,7 +160,7 @@ Update: Dec 1, 2026
 
 ■업데이트 예정
 ・부정행위 대책
-・동기화 어긋남 버그 조사·수정
+・버그 수정
 ・플레이 경험 향상
 ・밸런스 조정
 
@@ -271,7 +271,7 @@ Update: Dec 1, 2026
 
 ■更新予定
 ・不正対策
-・同期ずれ不具合の調査・修正
+・不具合修正
 ・ユーザー体験の向上
 ・バランス調整
 
@@ -383,6 +383,6 @@ Update: Dec 1, 2026
 
 ■預定更新
 ・防作弊措施
-・調查並修正同步錯位問題
+・錯誤修正
 ・提升遊玩體驗
 ・平衡調整
