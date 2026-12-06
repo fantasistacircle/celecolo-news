@@ -63,7 +63,7 @@ Update: Dec 1, 2026
 ■Upcoming
 ・Anti-cheat measures
 ・Bug fixes
-・Fix: from around Wave 208, enemy HP stopped growing, which turned the game into a grind
+・Fix: enemy HP stopped growing from around Wave 208
 ・Better play experience
 ・Balance adjustments
 
@@ -162,7 +162,7 @@ Update: Dec 1, 2026
 ■업데이트 예정
 ・부정행위 대책
 ・버그 수정
-・Wave 약 208 이후 적의 체력이 늘지 않아 게임이 재미없어지던 버그 수정
+・Wave 약 208 이후 적의 체력이 늘지 않던 버그 수정
 ・플레이 경험 향상
 ・밸런스 조정
 
@@ -274,7 +274,7 @@ Update: Dec 1, 2026
 ■更新予定
 ・不正対策
 ・不具合修正
-・Wave約208以降、敵の体力が増えずに、くそゲー化していた不具合の修正
+・Wave約208以降、敵の体力が増えなくなっていた不具合の修正
 ・ユーザー体験の向上
 ・バランス調整
 
@@ -387,6 +387,6 @@ Update: Dec 1, 2026
 ■預定更新
 ・防作弊措施
 ・錯誤修正
-・修正：約 Wave 208 之後敵人體力不再增加，導致遊戲變得無趣的問題
+・修正：約 Wave 208 之後敵人體力不再增加的問題
 ・提升遊玩體驗
 ・平衡調整
