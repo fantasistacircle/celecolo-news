@@ -1,15 +1,15 @@
 celecolo-rank 1
-t 1796585919
+t 1796588382
 N	777	名もなき魔法使い	1
 N	777	名もなき魔法使い	1
-N	441	Wíllíam
+N	442	Wíllíam
+N	442	niezheti
 N	441	tazunora
 N	441	sin1228
 N	441	FaoraRest
 N	441	いちごミルク_
 N	441	飞行雪绒、
 N	441	糖秋11
-N	433	niezheti
 H	781	名もなき魔法使い	1
 H	780	名もなき魔法使い	1
 H	208	Nagomi-なごみ-
@@ -26,15 +26,15 @@ L	146	糖秋11
 L	140	Nagomi-なごみ-
 L	135	名もなき魔法使い	1
 L	132	tazunora
-L	123	飞行雪绒、
+L	124	飞行雪绒、
 L	121	いちごミルク_
 L	120	呦白Tan
 L	120	aokudrop
 D	999999	名もなき魔法使い	1
+D	999999	niezheti
 D	999999	FaoraRest
 D	999999	糖秋11
 D	999999	Wíllíam
-D	999999	niezheti
 D	999999	夏咲 咏
 D	999999	sin1228
 D	999999	tazunora
@@ -81,10 +81,10 @@ g	44753869852	糖秋11
 g	37094583869	niezheti
 g	24234448948	夏咲 咏
 d	1378995072	名もなき魔法使い	1
+d	1051855040	niezheti
 d	962019456	FaoraRest
 d	908480000	糖秋11
 d	739943552	Wíllíam
-d	703240128	niezheti
 d	617927808	夏咲 咏
 d	601988864	sin1228
 d	594251456	tazunora
@@ -121,8 +121,8 @@ a	64258	aokudrop
 a	58295	tazunora
 a	57073	Nagomi-なごみ-
 PN	777	名もなき魔法使い	1	名もなき魔法使い	1
-PN	441	Wíllíam	0	tazunora	0	sin1228	0	FaoraRest	0	いちごミルク_	0	飞行雪绒、	0	糖秋11	0
-PN	433	niezheti	0
+PN	442	Wíllíam	0	niezheti	0
+PN	441	tazunora	0	sin1228	0	FaoraRest	0	いちごミルク_	0	飞行雪绒、	0	糖秋11	0
 PN	341	yumapi	0	小林Meow	0	Rsk_bk	0
 PN	337	ʜʜʜʜ	0
 PN	336	Stella_ステラ	0
