@@ -61,6 +61,7 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
+・Anti-cheat measures
 ・Investigating and fixing sync issues
 ・Better play experience
 ・Balance adjustments
@@ -158,6 +159,7 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
+・부정행위 대책
 ・동기화 어긋남 버그 조사·수정
 ・플레이 경험 향상
 ・밸런스 조정
@@ -268,6 +270,7 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
+・不正対策
 ・同期ずれ不具合の調査・修正
 ・ユーザー体験の向上
 ・バランス調整
@@ -379,6 +382,7 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
+・防作弊措施
 ・調查並修正同步錯位問題
 ・提升遊玩體驗
 ・平衡調整
