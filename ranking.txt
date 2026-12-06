@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796566521
+t 1796569270
 N	777	名もなき魔法使い	1
 N	777	名もなき魔法使い	1
 N	350	いちごミルク_
@@ -21,10 +21,10 @@ H	154	map2e_snow
 H	150	tazunora
 H	146	yumapi
 L	192	名もなき魔法使い	1
-L	144	Wíllíam
+L	145	Wíllíam
+L	137	Nagomi-なごみ-
 L	136	糖秋11
 L	135	名もなき魔法使い	1
-L	135	Nagomi-なごみ-
 L	125	tazunora
 L	120	呦白Tan
 L	120	aokudrop
@@ -56,8 +56,8 @@ R	230169	sin1228
 R	161001	糖秋11
 R	153454	tazunora
 R	124492	くまさん01
+R	118054	飞行雪绒、
 R	113546	yumapi
-R	92549	飞行雪绒、
 R	67912	Wíllíam
 R	61915	小林Meow
 A	211326	S3roRin
@@ -106,8 +106,8 @@ r	230169	sin1228
 r	161001	糖秋11
 r	153454	tazunora
 r	124492	くまさん01
+r	118054	飞行雪绒、
 r	113546	yumapi
-r	92549	飞行雪绒、
 r	67912	Wíllíam
 r	61915	小林Meow
 a	211326	S3roRin
