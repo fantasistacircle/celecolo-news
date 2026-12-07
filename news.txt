@@ -6,6 +6,7 @@ Update: Dec 7, 2026
 ・The World Ranking board note now says when records are sent and that the board can take up to about 20 minutes to update
 ・The Area Shield row in the effects list no longer shows the "Block" label
 # Misc fixes
+・Fixed an issue where two Sugar partners could keep Clover active forever by casting it in turns. While in Sugar, the time MP does not recover after Clover is now "effect time + 6 seconds (at least 30 seconds)"
 ・Fixed an issue where very large damage showed as "0" and did not hurt enemies
 ・Fixed an issue where glowing decorations behind the ranking and news boards showed over the text
 
@@ -85,6 +86,7 @@ Update: Dec 1, 2026
 ・월드 랭킹 보드의 안내를, 기록이 전송되는 때와 표시 갱신에 최대 약 20분 걸린다는 내용으로 바꿨습니다
 ・효과 목록의 에리어 실드 줄에서 「막는 양」 글자를 뺐습니다
 # 기타 수정
+・커플 중인 두 사람이 번갈아 클로버를 쓰면 끊기지 않고 계속 유지되던 문제를 고쳤습니다. 커플 중에는 효과 후 MP가 회복되지 않는 시간이 「효과 시간 + 6초(최소 30초)」가 됩니다
 ・아주 큰 대미지가 「0」으로 표시되고 적에게 들어가지 않던 문제를 고쳤습니다
 ・랭킹과 공지 보드 뒤의 빛나는 장식이 글자 위에 겹쳐 보이던 문제를 고쳤습니다
 
@@ -194,6 +196,7 @@ Update: Dec 1, 2026
 ・世界ランキングの板の注釈を、記録が送られる時と、表示の更新に最大約20分かかることがわかる文にしました
 ・効果欄のエリアシールドの行から「防げる量」の字を外しました
 # 雑多修正
+・お砂糖中に2人で交互にクローバーを唱えると、途切れずに効き続けた不具合を直しました。お砂糖中は、効果のあとにMPが戻らない時間が「効果時間＋6秒（最低30秒）」になります
 ・とても大きなダメージが「0」と出て、敵に入らなかった不具合を直しました
 ・ランキングやお知らせの板の後ろの光る飾りが、字に重なって見える不具合を直しました
 
@@ -317,6 +320,7 @@ Update: Dec 1, 2026
 ・世界排行榜看板的註記，改為說明紀錄送出的時機，以及顯示更新最多需要約 20 分鐘
 ・效果欄的區域護盾那一行，拿掉了「可擋」字樣
 # 其他修正
+・修正了情侶中的兩人輪流施放幸運草就能一直維持效果的問題。情侶中，效果結束後 MP 不會回復的時間改為「效果時間＋6 秒（至少 30 秒）」
 ・修正了非常大的傷害顯示為「0」且打不進敵人的問題
 ・修正了排行榜和公告看板後方的發光裝飾疊在文字上的問題
 
