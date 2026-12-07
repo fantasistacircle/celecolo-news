@@ -1,4 +1,14 @@
 [en]
+Update: Dec 7, 2026
+・The effect that lets you survive one hit at full HP now works once every 60 seconds. When it is ready, a star glows at the right end of your HP bar
+・In VR, you can now also open and close the menu by pushing the right stick up or down
+・The +5% EXP for players below 10th place in the Lv ranking is paused for now
+・The World Ranking board note now says when records are sent and that the board can take up to about 20 minutes to update
+・The Area Shield row in the effects list no longer shows the "Block" label
+# Misc fixes
+・Fixed an issue where very large damage showed as "0" and did not hurt enemies
+・Fixed an issue where glowing decorations behind the ranking and news boards showed over the text
+
 Update: Dec 6, 2026
 ・While you pour into an Area Shield, a small orb of light now appears at the tip of your wand
 ・Training wall: the buttons now float up large when you select a card, so they are easier to press
@@ -68,6 +78,16 @@ Update: Dec 1, 2026
 ・Balance adjustments
 
 [ko]
+업데이트: 2026년 12월 7일
+・HP가 가득 찼을 때 한 방을 버티는 효과는 60초에 한 번이 되었습니다. 버틸 수 있을 때는 HP 바 오른쪽 끝에 별이 빛납니다
+・VR에서는 오른쪽 스틱을 위나 아래로 밀어도 메뉴를 열고 닫을 수 있게 했습니다
+・Lv 랭킹 10위보다 아래인 분의 EXP +5%는 잠시 중단했습니다
+・월드 랭킹 보드의 안내를, 기록이 전송되는 때와 표시 갱신에 최대 약 20분 걸린다는 내용으로 바꿨습니다
+・효과 목록의 에리어 실드 줄에서 「막는 양」 글자를 뺐습니다
+# 기타 수정
+・아주 큰 대미지가 「0」으로 표시되고 적에게 들어가지 않던 문제를 고쳤습니다
+・랭킹과 공지 보드 뒤의 빛나는 장식이 글자 위에 겹쳐 보이던 문제를 고쳤습니다
+
 업데이트: 2026년 12월 6일
 ・에어리어 실드에 마력을 붓는 동안 지팡이 끝에 작은 빛의 구슬이 나타나도록 했습니다
 ・단련의 벽: 카드를 고르면 버튼이 크게 떠올라 누르기 쉬워졌습니다
@@ -167,6 +187,16 @@ Update: Dec 1, 2026
 ・밸런스 조정
 
 [ja]
+更新: 2026年12月7日
+・HP が満タンの時に一撃を耐える効果は、60 秒に 1 回になりました。耐えられる時は HP バーの右端に星が灯ります
+・VR では、右スティックを上か下に倒してもメニューを開け閉めできるようになりました
+・Lvランキングの10位より下の方の EXP +5% は、いったん取りやめました
+・世界ランキングの板の注釈を、記録が送られる時と、表示の更新に最大約20分かかることがわかる文にしました
+・効果欄のエリアシールドの行から「防げる量」の字を外しました
+# 雑多修正
+・とても大きなダメージが「0」と出て、敵に入らなかった不具合を直しました
+・ランキングやお知らせの板の後ろの光る飾りが、字に重なって見える不具合を直しました
+
 更新: 2026年12月6日
 ・エリアシールドを注いでいる間、杖の先に小さな光の玉が出るようになりました
 ・鍛錬の壁のボタンが、選んだ時に大きく浮いて押しやすくなりました
@@ -280,6 +310,16 @@ Update: Dec 1, 2026
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
+更新：2026年12月7日
+・HP 全滿時撐住一擊的效果，改為每 60 秒一次。可以撐住時，HP 條右端會亮起一顆星
+・VR 中，把右搖桿往上或往下推也能開關選單
+・Lv 排行榜第 10 名以下的玩家 EXP +5%，暫時取消
+・世界排行榜看板的註記，改為說明紀錄送出的時機，以及顯示更新最多需要約 20 分鐘
+・效果欄的區域護盾那一行，拿掉了「可擋」字樣
+# 其他修正
+・修正了非常大的傷害顯示為「0」且打不進敵人的問題
+・修正了排行榜和公告看板後方的發光裝飾疊在文字上的問題
+
 更新：2026年12月6日
 ・往區域護盾注入魔力時，法杖前端會出現一顆小光球
 ・鍛鍊之牆：選擇卡片時按鈕會放大浮出，更容易按到
