@@ -1,11 +1,15 @@
 [en]
 Update: Dec 7, 2026
+・Past Wave 210 (Hard: past 208), enemy HP now grows in a straight line, +2% per Wave. Bosses that used to stop at 500 million now keep growing
 ・The effect that lets you survive one hit at full HP now works once every 60 seconds. When it is ready, a star glows at the right end of your HP bar
 ・In VR, you can now also open and close the menu by pushing the right stick up or down
 ・The +5% EXP for players below 10th place in the Lv ranking is paused for now
 ・The World Ranking board note now says when records are sent and that the board can take up to about 20 minutes to update
 ・The Area Shield row in the effects list no longer shows the "Block" label
 # Misc fixes
+・Fixed an issue where damage from Dragon, Tornado, Sea the Sky and other spells stopped at 2 billion
+・Reduced cases where drawing Clover cast Flamethrower instead
+・Fixed an issue where Sea the Sky, Explosion and others stayed bright even with "Spell light brightness" turned down
 ・Fixed an issue where Explosion damage stopped at 2 billion
 ・Fixed an issue where, inside an Area Shield, only your own effects list showed "0" left and you were no longer protected
 ・Fixed an issue where the per-spell total in the damage board showed "0", and where rejoining reset your damage for the current Wave
@@ -85,12 +89,16 @@ Update: Dec 1, 2026
 
 [ko]
 업데이트: 2026년 12월 7일
+・Wave 210 이후(Hard는 208 이후) 적의 체력이 Wave마다 2%씩 일정하게 늘어나도록 했습니다. 지금까지 5억에서 멈추던 보스도 늘어납니다
 ・HP가 가득 찼을 때 한 방을 버티는 효과는 60초에 한 번이 되었습니다. 버틸 수 있을 때는 HP 바 오른쪽 끝에 별이 빛납니다
 ・VR에서는 오른쪽 스틱을 위나 아래로 밀어도 메뉴를 열고 닫을 수 있게 했습니다
 ・Lv 랭킹 10위보다 아래인 분의 EXP +5%는 잠시 중단했습니다
 ・월드 랭킹 보드의 안내를, 기록이 전송되는 때와 표시 갱신에 최대 약 20분 걸린다는 내용으로 바꿨습니다
 ・효과 목록의 에리어 실드 줄에서 「막는 양」 글자를 뺐습니다
 # 기타 수정
+・드래곤・토네이도・Sea the Sky 등 마법의 대미지가 20억에서 멈추던 문제를 고쳤습니다
+・클로버를 그렸는데 화염 방사가 나가는 경우를 줄였습니다
+・설정의 「마법 빛의 밝기」를 낮춰도 Sea the Sky와 익스플로전 등이 계속 눈부시던 문제를 고쳤습니다
 ・익스플로전의 대미지가 20억에서 멈추던 문제를 고쳤습니다
 ・에리어 실드 안에 있는데도 내 효과 목록에서만 남은 양이 「0」이 되어 보호받지 못하던 문제를 고쳤습니다
 ・대미지 표에서 기술별 합계가 「0」으로 나오던 문제와, 다시 들어오면 Wave 중의 대미지가 0부터 다시 세어지던 문제를 고쳤습니다
@@ -200,12 +208,16 @@ Update: Dec 1, 2026
 
 [ja]
 更新: 2026年12月7日
+・Wave 210 より先（Hard は 208 より先）の敵の体力を、1 Wave ごとに 2% ずつまっすぐ伸びるようにしました。これまで 5 億で止まっていたボスも伸びます
 ・HP が満タンの時に一撃を耐える効果は、60 秒に 1 回になりました。耐えられる時は HP バーの右端に星が灯ります
 ・VR では、右スティックを上か下に倒してもメニューを開け閉めできるようになりました
 ・Lvランキングの10位より下の方の EXP +5% は、いったん取りやめました
 ・世界ランキングの板の注釈を、記録が送られる時と、表示の更新に最大約20分かかることがわかる文にしました
 ・効果欄のエリアシールドの行から「防げる量」の字を外しました
 # 雑多修正
+・ドラゴン・竜巻・Sea the Sky などの魔法のダメージが 20 億で止まっていた不具合を直しました
+・クローバーを描いたのに火炎放射が出ることがある不具合を減らしました
+・設定の「魔法の光の明るさ」を下げても、Sea the Sky やエクスプロージョンなどがまぶしいままだった不具合を直しました
 ・エクスプロージョンのダメージが20億で止まっていた不具合を直しました
 ・エリアシールドの中にいるのに、自分の効果欄だけ残りが「0」になり、守られなくなる不具合を直しました
 ・ダメージの表で、技ごとの合計が「0」と出る不具合と、入り直すとWave中のダメージが0から数え直しになる不具合を直しました
@@ -329,12 +341,16 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
 更新：2026年12月7日
+・Wave 210 之後（Hard 為 208 之後），敵人的體力改為每個 Wave 直線增加 2%。之前停在 5 億的首領也會繼續增加
 ・HP 全滿時撐住一擊的效果，改為每 60 秒一次。可以撐住時，HP 條右端會亮起一顆星
 ・VR 中，把右搖桿往上或往下推也能開關選單
 ・Lv 排行榜第 10 名以下的玩家 EXP +5%，暫時取消
 ・世界排行榜看板的註記，改為說明紀錄送出的時機，以及顯示更新最多需要約 20 分鐘
 ・效果欄的區域護盾那一行，拿掉了「可擋」字樣
 # 其他修正
+・修正了龍、龍捲風、Sea the Sky 等魔法的傷害停在 20 億的問題
+・減少了畫四葉草卻放出火焰放射的情況
+・修正了把設定的「魔法光的亮度」調低後，Sea the Sky 和爆裂魔法（Explosion）等仍然很刺眼的問題
 ・修正了爆裂魔法（Explosion）的傷害停在 20 億的問題
 ・修正了明明在區域護盾內，卻只有自己的效果欄剩餘量變成「0」而失去保護的問題
 ・修正了傷害表中各招式合計顯示為「0」的問題，以及重新進入後 Wave 中的傷害會從 0 重新計算的問題
