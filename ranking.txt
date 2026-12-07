@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796661723
+t 1796665454
 N	1100	糖秋11
 N	999	Akn_
 N	999	sin1228
@@ -26,14 +26,14 @@ L	161	Wíllíam
 L	148	sin1228
 L	144	Nagomi-なごみ-
 L	141	いちごミルク_
-L	138	tazunora
+L	140	tazunora
 L	135	名もなき魔法使い	1
 L	129	くまさん01
 L	126	ウール105
 D	999999	糖秋11
+D	999999	niezheti
 D	999999	Akn_
 D	999999	sin1228
-D	999999	niezheti
 D	999999	Wíllíam
 D	999999	FaoraRest
 D	999999	くまさん01
@@ -81,9 +81,9 @@ g	62406750158	FaoraRest
 g	58150543900	Wíllíam
 g	24234448948	夏咲 咏
 d	3564950528	糖秋11
+d	2853927168	niezheti
 d	2054303232	Akn_
 d	1459487104	sin1228
-d	1344015744	niezheti
 d	1314831744	Wíllíam
 d	1234416896	FaoraRest
 d	1030799872	くまさん01
