@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796668622
+t 1796671071
 N	1100	糖秋11
 N	999	Akn_
 N	999	sin1228
@@ -9,7 +9,7 @@ N	777	Stella_ステラ
 N	777	小林Meow
 N	769	FaoraRest
 N	763	circle___
-N	714	パラドックスVT
+N	763	Wíllíam
 H	999	Akn_
 H	781	名もなき魔法使い	1
 H	208	Nagomi-なごみ-
@@ -22,7 +22,7 @@ H	146	yumapi
 H	138	安室はると
 L	218	Akn_
 L	176	糖秋11
-L	162	Wíllíam
+L	165	Wíllíam
 L	148	sin1228
 L	144	Nagomi-なごみ-
 L	141	いちごミルク_
@@ -70,9 +70,9 @@ A	70559	Akn_
 A	58295	tazunora
 A	57073	Nagomi-なごみ-
 A	43080	niezheti
+g	637341399802	niezheti
 g	349517891079	Akn_
 g	282414151394	糖秋11
-g	208929353009	niezheti
 g	172082784074	いちごミルク_
 g	167385277108	くまさん01
 g	129526764969	sin1228
@@ -81,7 +81,7 @@ g	62406750158	FaoraRest
 g	58150543900	Wíllíam
 g	24234448948	夏咲 咏
 d	5577463808	糖秋11
-d	3332781056	niezheti
+d	4905488384	niezheti
 d	2054303232	Akn_
 d	1934914560	Wíllíam
 d	1459487104	sin1228
@@ -126,8 +126,8 @@ PN	777	名もなき魔法使い	1
 PN	777	Stella_ステラ	0	小林Meow	0
 PN	769	FaoraRest	0
 PN	763	circle___	0
+PN	763	Wíllíam	0	niezheti	0
 PN	714	パラドックスVT	0
-PN	654	Wíllíam	0	niezheti	0
 PN	632	くまさん01	0
 PN	618	ウール105	0
 PH	999	Akn_	0
