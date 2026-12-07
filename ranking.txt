@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796602686
+t 1796604524
 N	777	Akn_
 N	777	名もなき魔法使い	1
 N	618	Wíllíam
@@ -20,7 +20,7 @@ H	185	SAKANAKUN_紫穩
 H	154	map2e_snow
 H	150	tazunora
 H	146	yumapi
-L	203	Akn_
+L	204	Akn_
 L	156	Wíllíam
 L	148	糖秋11
 L	140	Nagomi-なごみ-
@@ -28,7 +28,7 @@ L	135	名もなき魔法使い	1
 L	132	tazunora
 L	125	ウール105
 L	124	飞行雪绒、
-L	123	いちごミルク_
+L	124	いちごミルク_
 L	120	呦白Tan
 D	999999	Akn_
 D	999999	niezheti
