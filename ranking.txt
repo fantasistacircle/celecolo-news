@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796671071
+t 1796676399
 N	1100	糖秋11
 N	999	Akn_
 N	999	sin1228
@@ -14,15 +14,15 @@ H	999	Akn_
 H	781	名もなき魔法使い	1
 H	208	Nagomi-なごみ-
 H	208	S3roRin
+H	201	Wíllíam
+H	201	niezheti
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	154	map2e_snow
 H	150	tazunora
-H	146	yumapi
-H	138	安室はると
 L	218	Akn_
 L	176	糖秋11
-L	165	Wíllíam
+L	167	Wíllíam
 L	148	sin1228
 L	144	Nagomi-なごみ-
 L	141	いちごミルク_
@@ -133,10 +133,10 @@ PN	618	ウール105	0
 PH	999	Akn_	0
 PH	781	名もなき魔法使い	1
 PH	208	Nagomi-なごみ-	0	S3roRin	0
+PH	201	Wíllíam	0	niezheti	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	154	map2e_snow	0
 PH	150	tazunora	0
 PH	146	yumapi	0
 PH	138	安室はると	0	Miira_みいら	0	ウール105	0
-PH	135	FaoraRest	0
