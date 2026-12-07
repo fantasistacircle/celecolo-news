@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796658476
+t 1796661723
 N	1100	糖秋11
 N	999	Akn_
 N	999	sin1228
@@ -22,11 +22,11 @@ H	146	yumapi
 H	138	安室はると
 L	218	Akn_
 L	176	糖秋11
-L	159	Wíllíam
+L	161	Wíllíam
 L	148	sin1228
 L	144	Nagomi-なごみ-
 L	141	いちごミルク_
-L	136	tazunora
+L	138	tazunora
 L	135	名もなき魔法使い	1
 L	129	くまさん01
 L	126	ウール105
