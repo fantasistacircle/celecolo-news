@@ -1,13 +1,13 @@
 celecolo-rank 1
-t 1796733279
+t 1796737958
 N	2222	Akn_
 N	2222	sin1228
 N	2222	SAKANAKUN_紫穩
+N	2222	いちごミルク_
 N	1215	Haru0320
 N	1215	糖秋11
 N	1200	飞行雪绒、
 N	1191	Chococo87
-N	999	いちごミルク_
 N	998	くまさん01
 N	950	circle___
 H	999	Akn_
@@ -22,12 +22,12 @@ H	185	SAKANAKUN_紫穩
 H	154	map2e_snow
 L	270	Akn_
 L	232	sin1228
+L	227	いちごミルク_
 L	222	SAKANAKUN_紫穩
 L	191	糖秋11
 L	178	飞行雪绒、
 L	170	Wíllíam
 L	147	Nagomi-なごみ-
-L	141	いちごミルク_
 L	140	tazunora
 L	140	くまさん01
 D	999999	Akn_
@@ -36,17 +36,17 @@ D	999999	sin1228
 D	999999	くまさん01
 D	999999	niezheti
 D	999999	SAKANAKUN_紫穩
+D	999999	いちごミルク_
 D	999999	飞行雪绒、
 D	999999	Wíllíam
 D	999999	FaoraRest
-D	999999	夏咲 咏
 S	999999	sin1228
 S	999999	Akn_
+S	999999	いちごミルク_
 S	999999	SAKANAKUN_紫穩
 S	999999	Nagomi-なごみ-
 S	999999	名もなき魔法使い	1
 S	999999	Chococo87
-S	999999	いちごミルク_
 S	999999	FaoraRest
 S	999999	くまさん01
 S	943803	tazunora
@@ -55,11 +55,11 @@ R	999999	Akn_
 R	999999	名もなき魔法使い	1
 R	539051	Chococo87
 R	519356	circle___
+R	467453	いちごミルク_
 R	343080	sin1228
 R	255133	tazunora
 R	192916	糖秋11
 R	164426	飞行雪绒、
-R	164337	Wíllíam
 A	225153	sin1228
 A	211326	S3roRin
 A	188248	ʚあやなɞ
@@ -73,10 +73,10 @@ A	43080	niezheti
 g	1099511627775	糖秋11
 g	1099511627775	Akn_
 g	1099511627775	sin1228
+g	1099511627775	いちごミルク_
 g	637341399802	niezheti
 g	231399005309	SAKANAKUN_紫穩
 g	182090325518	Chococo87
-g	172082784074	いちごミルク_
 g	167385277108	くまさん01
 g	69852238912	tazunora
 g	62406750158	FaoraRest
@@ -86,17 +86,17 @@ d	5615827968	sin1228
 d	4991645696	くまさん01
 d	4905488384	niezheti
 d	4323736576	SAKANAKUN_紫穩
+d	2744834048	いちごミルク_
 d	2029999872	飞行雪绒、
 d	1934914560	Wíllíam
 d	1858541568	FaoraRest
-d	1141203584	夏咲 咏
 s	37029917	sin1228
 s	18087000	Akn_
+s	13490074	いちごミルク_
 s	6768717	SAKANAKUN_紫穩
 s	6565211	Nagomi-なごみ-
 s	5641237	名もなき魔法使い	1
 s	3904589	Chococo87
-s	1735495	いちごミルク_
 s	1603433	FaoraRest
 s	1486560	くまさん01
 s	943803	tazunora
@@ -105,11 +105,11 @@ r	3316997	Akn_
 r	2964897	名もなき魔法使い	1
 r	539051	Chococo87
 r	519356	circle___
+r	467453	いちごミルク_
 r	343080	sin1228
 r	255133	tazunora
 r	192916	糖秋11
 r	164426	飞行雪绒、
-r	164337	Wíllíam
 a	225153	sin1228
 a	211326	S3roRin
 a	188248	ʚあやなɞ
@@ -120,16 +120,16 @@ a	70559	Akn_
 a	58295	tazunora
 a	57073	Nagomi-なごみ-
 a	43080	niezheti
-PN	2222	Akn_	0	sin1228	0	SAKANAKUN_紫穩	0
+PN	2222	Akn_	0	sin1228	0	SAKANAKUN_紫穩	0	いちごミルク_	0
 PN	1215	Haru0320	0	糖秋11	0
 PN	1200	飞行雪绒、	0
 PN	1191	Chococo87	0
-PN	999	いちごミルク_	0
 PN	998	くまさん01	0
 PN	950	circle___	0
 PN	777	名もなき魔法使い	1
 PN	777	Stella_ステラ	0	小林Meow	0
 PN	769	FaoraRest	0
+PN	763	Wíllíam	0	niezheti	0
 PH	999	Akn_	0
 PH	781	名もなき魔法使い	1
 PH	208	Nagomi-なごみ-	0	S3roRin	0
