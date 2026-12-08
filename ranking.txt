@@ -1,6 +1,7 @@
 celecolo-rank 1
-t 1796693622
+t 1796695088
 N	1100	糖秋11
+N	1099	飞行雪绒、
 N	999	Akn_
 N	999	sin1228
 N	999	いちごミルク_
@@ -9,7 +10,6 @@ N	777	Stella_ステラ
 N	777	小林Meow
 N	769	FaoraRest
 N	763	circle___
-N	763	Wíllíam
 H	999	Akn_
 H	781	名もなき魔法使い	1
 H	208	Nagomi-なごみ-
@@ -23,13 +23,13 @@ H	150	tazunora
 L	218	Akn_
 L	176	糖秋11
 L	167	Wíllíam
+L	162	飞行雪绒、
 L	148	sin1228
 L	144	Nagomi-なごみ-
 L	141	いちごミルク_
 L	140	tazunora
 L	135	名もなき魔法使い	1
 L	129	くまさん01
-L	126	ウール105
 D	999999	糖秋11
 D	999999	niezheti
 D	999999	Akn_
@@ -56,9 +56,9 @@ R	519356	circle___
 R	343080	sin1228
 R	255133	tazunora
 R	192916	糖秋11
+R	164426	飞行雪绒、
 R	164337	Wíllíam
 R	124492	くまさん01
-R	118311	飞行雪绒、
 R	113546	yumapi
 A	211326	S3roRin
 A	188248	ʚあやなɞ
@@ -106,9 +106,9 @@ r	519356	circle___
 r	343080	sin1228
 r	255133	tazunora
 r	192916	糖秋11
+r	164426	飞行雪绒、
 r	164337	Wíllíam
 r	124492	くまさん01
-r	118311	飞行雪绒、
 r	113546	yumapi
 a	211326	S3roRin
 a	188248	ʚあやなɞ
@@ -121,6 +121,7 @@ a	58295	tazunora
 a	57073	Nagomi-なごみ-
 a	43080	niezheti
 PN	1100	糖秋11	0
+PN	1099	飞行雪绒、	0
 PN	999	Akn_	0	sin1228	0	いちごミルク_	0
 PN	777	名もなき魔法使い	1
 PN	777	Stella_ステラ	0	小林Meow	0
@@ -129,7 +130,6 @@ PN	763	circle___	0
 PN	763	Wíllíam	0	niezheti	0
 PN	714	パラドックスVT	0
 PN	632	くまさん01	0
-PN	618	ウール105	0
 PH	999	Akn_	0
 PH	781	名もなき魔法使い	1
 PH	208	Nagomi-なごみ-	0	S3roRin	0
