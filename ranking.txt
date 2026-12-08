@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796751597
+t 1796754752
 N	2222	Akn_
 N	2222	sin1228
 N	2222	SAKANAKUN_紫穩
@@ -12,23 +12,23 @@ N	998	くまさん01
 N	950	circle___
 H	999	Akn_
 H	781	名もなき魔法使い	1
+H	289	tazunora
+H	289	Wíllíam
 H	208	Nagomi-なごみ-
 H	208	S3roRin
-H	204	Wíllíam
 H	201	niezheti
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
-H	154	map2e_snow
 L	270	Akn_
 L	233	sin1228
 L	229	いちごミルク_
 L	222	SAKANAKUN_紫穩
 L	191	糖秋11
 L	178	飞行雪绒、
-L	175	Wíllíam
+L	176	Wíllíam
+L	149	tazunora
 L	147	Nagomi-なごみ-
-L	145	tazunora
 L	141	くまさん01
 D	999999	Akn_
 D	999999	糖秋11
@@ -37,9 +37,9 @@ D	999999	くまさん01
 D	999999	niezheti
 D	999999	SAKANAKUN_紫穩
 D	999999	いちごミルク_
+D	999999	tazunora
 D	999999	飞行雪绒、
 D	999999	Wíllíam
-D	999999	FaoraRest
 S	999999	sin1228
 S	999999	Akn_
 S	999999	いちごミルク_
@@ -47,9 +47,9 @@ S	999999	SAKANAKUN_紫穩
 S	999999	Nagomi-なごみ-
 S	999999	名もなき魔法使い	1
 S	999999	Chococo87
+S	999999	tazunora
 S	999999	FaoraRest
 S	999999	くまさん01
-S	943803	tazunora
 R	999999	SAKANAKUN_紫穩
 R	999999	Akn_
 R	999999	名もなき魔法使い	1
@@ -76,9 +76,9 @@ g	1099511627775	sin1228
 g	1099511627775	いちごミルク_
 g	637341399802	niezheti
 g	231399005309	SAKANAKUN_紫穩
+g	223145039673	tazunora
 g	182090325518	Chococo87
 g	167385277108	くまさん01
-g	131803050326	tazunora
 g	62406750158	FaoraRest
 d	13201373184	Akn_
 d	9743283200	糖秋11
@@ -87,9 +87,9 @@ d	4991645696	くまさん01
 d	4905488384	niezheti
 d	4323736576	SAKANAKUN_紫穩
 d	2744834048	いちごミルク_
+d	2142542080	tazunora
 d	2029999872	飞行雪绒、
 d	1934914560	Wíllíam
-d	1858541568	FaoraRest
 s	37029917	sin1228
 s	18087000	Akn_
 s	13490074	いちごミルク_
@@ -97,9 +97,9 @@ s	6768717	SAKANAKUN_紫穩
 s	6565211	Nagomi-なごみ-
 s	5641237	名もなき魔法使い	1
 s	3904589	Chococo87
+s	1766921	tazunora
 s	1603433	FaoraRest
 s	1486560	くまさん01
-s	943803	tazunora
 r	11977208	SAKANAKUN_紫穩
 r	3316997	Akn_
 r	2964897	名もなき魔法使い	1
@@ -132,11 +132,11 @@ PN	769	FaoraRest	0
 PN	763	Wíllíam	0	niezheti	0
 PH	999	Akn_	0
 PH	781	名もなき魔法使い	1
+PH	289	tazunora	0	Wíllíam	0
 PH	208	Nagomi-なごみ-	0	S3roRin	0
-PH	204	Wíllíam	0
 PH	201	niezheti	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
 PH	154	map2e_snow	0
-PH	150	tazunora	0
+PH	146	yumapi	0
