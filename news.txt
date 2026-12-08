@@ -1,6 +1,17 @@
 [en]
 Update: Dec 8, 2026
-・In VR, you can now stop the stick from opening the menu (Settings → Other → turn off "Stick opens menu")
+・As a prelude to Christmas, the world is now covered in snow and Christmas lights. The world music and the battle music are now Christmas songs too
+・[Beta] Builds: you can now save several sets of aura and training points and switch between them. When you switch, the gold you paid for your current set comes back, and the chosen build is bought again at the same price (bottom right of the menu, and next to the Spirit Altar)
+・[Beta] Crowd Bonus: with 2 or more players in the world, battle EXP rises by 0.5% per player (+5% with 10). The current bonus shows to the right of the EXP bar
+・[Beta] During an Endless Wave, "End Wave (Vote)" in the menu lets everyone decide together by vote whether to end the Wave
+・[Beta] Press "Pick spells to turn off" above the spell list in the menu, then press a card: that spell no longer casts when you draw it. Each spell turned OFF lowers the damage you deal by 3%
+・[Beta] While in Fusion, you can now end it with "End Fusion" in the menu and on the status board
+・Summons such as the Snowman, Starfish and Castle now turn see-through when they are close to your eyes, so you can see ahead
+・The status board now shows "Total EXP earned" under "To next Lv"
+・[Beta] Settings now have a "VR" group. You can turn menu open/close by right stick "Press in" and "Up/down" ON or OFF separately
+・After casting "My name is——!", the bottom-left effects list now shows the seconds left until MP starts to recover
+・The Clover card now has a "No MP regen if paired" row, so you can always see how long MP stays stopped while in Sugar
+・[Beta] During a battle, a player inside the battle area who uses no magic at all for 10 minutes (no casting, no damage to enemies, no summons out, no healing or shielding friends) is sent to "ほうち♡", a small hut outside the arena (a notice appears at 9 minutes; you can walk out of the hut)
 ・Past Wave 210 (Hard: past 208), enemy HP now grows in a straight line, +2% per Wave. Bosses that used to stop at 500 million now keep growing
 ・The effect that lets you survive one hit at full HP now works once every 60 seconds. When it is ready, a star glows at the right end of your HP bar
 ・In VR, you can now also open and close the menu by pushing the right stick up or down
@@ -8,6 +19,9 @@ Update: Dec 8, 2026
 ・The World Ranking board note now says when records are sent and that the board can take up to about 20 minutes to update
 ・The Area Shield row in the effects list no longer shows the "Block" label
 # Misc fixes
+・Auto Heal: the "per second" number on the card now matches how much you actually heal. Healing no longer grows as much when it is highly trained. While someone else gives you Auto Heal, your own heal is used if it is bigger
+・Shop wand cards: the effect text was smaller on wands with longer text. It is now the same size on every wand
+・Fixed the crystals on top of the gold pillars of the wand tent looking black
 ・Fixed an issue where damage from Dragon, Tornado, Sea the Sky and other spells stopped at 2 billion
 ・Reduced cases where drawing Clover cast Flamethrower instead
 ・Fixed an issue where Sea the Sky, Explosion and others stayed bright even with "Spell light brightness" turned down
@@ -90,7 +104,18 @@ Update: Dec 1, 2026
 
 [ko]
 업데이트: 2026년 12월 8일
-・VR에서 스틱으로 메뉴가 열리지 않게 할 수 있습니다 (설정 → 기타 → 「스틱으로 메뉴 열기」 끄기)
+・크리스마스의 서막으로, 월드가 눈과 일루미네이션의 세계가 되었습니다. 월드 음악과 전투 음악도 크리스마스 음악으로 바뀝니다
+・[테스트 중] 빌드: 오라와 단련의 분배를 여러 개 저장해 두고 바꿀 수 있게 되었습니다. 바꾸면 지금 분배에 쓴 골드가 돌아오고, 고른 빌드를 같은 가격으로 다시 삽니다 (메뉴 오른쪽 아래, 정령의 제단 옆)
+・[테스트 중] 인원 보너스: 월드에 2명 이상 있으면 전투로 얻는 경험치가 1명당 0.5% 늘어납니다 (10명이면 +5%). 지금의 비율은 경험치 바 오른쪽에 표시됩니다
+・[테스트 중] 내구 Wave 중에 메뉴의 「Wave 끝내기 (투표)」로 Wave를 끝낼지 모두 함께 투표로 정할 수 있게 되었습니다
+・[테스트 중] 메뉴의 마법 목록 위에 있는 「발동하지 않을 마법 고르기」를 누른 뒤 카드를 누르면, 그 마법은 그려도 나가지 않습니다. OFF한 마법 1개마다 주는 피해가 3% 줄어듭니다
+・[테스트 중] 퓨전 중에는 메뉴와 상태의 「퓨전 해제」로 퓨전을 끝낼 수 있게 되었습니다
+・눈사람・불가사리・성 등 소환한 것이 눈 가까이에 있으면 비쳐 보이도록 했습니다 (앞이 잘 보입니다)
+・상태의 「다음 Lv까지」 아래에 「지금까지 획득한 경험치」를 넣었습니다
+・[테스트 중] 설정에 「VR」 묶음을 만들었습니다. 오른쪽 스틱의 「누르기」와 「위아래」로 메뉴를 열고 닫을지를 각각 ON/OFF할 수 있습니다
+・「내 이름은――!」을 쓴 뒤 MP가 회복되지 않는 동안, 왼쪽 아래 효과 목록에 남은 초가 나오도록 했습니다
+・클로버 카드에 「커플 중 MP 회복 없음」 줄을 넣었습니다 (커플 중에 MP가 몇 초 회복되지 않는지 늘 보입니다)
+・[테스트 중] 전투 중에 전투 구역 안에서 10분 동안 마법을 전혀 쓰지 않은 사람(마법 쓰기・적에게 대미지 주기・소환한 것 내보내기・회복이나 실드로 동료 돕기를 하나도 하지 않은 사람)은, 투기장 밖의 작은 집 「ほうち♡」로 보내집니다 (9분에 알림이 나옵니다. 집에서는 걸어서 나갈 수 있습니다)
 ・Wave 210 이후(Hard는 208 이후) 적의 체력이 Wave마다 2%씩 일정하게 늘어나도록 했습니다. 지금까지 5억에서 멈추던 보스도 늘어납니다
 ・HP가 가득 찼을 때 한 방을 버티는 효과는 60초에 한 번이 되었습니다. 버틸 수 있을 때는 HP 바 오른쪽 끝에 별이 빛납니다
 ・VR에서는 오른쪽 스틱을 위나 아래로 밀어도 메뉴를 열고 닫을 수 있게 했습니다
@@ -98,6 +123,9 @@ Update: Dec 1, 2026
 ・월드 랭킹 보드의 안내를, 기록이 전송되는 때와 표시 갱신에 최대 약 20분 걸린다는 내용으로 바꿨습니다
 ・효과 목록의 에리어 실드 줄에서 「막는 양」 글자를 뺐습니다
 # 기타 수정
+・오토힐: 카드의 「초당」 회복량과 실제로 회복되는 양이 맞도록 했습니다. 아울러 강하게 키웠을 때의 회복 증가를 줄였습니다. 다른 사람에게 오토힐을 받는 동안에도 내 쪽이 더 크면 내 회복이 들어갑니다
+・상점의 지팡이 카드에서 효과 글자가 긴 지팡이일수록 작아 읽기 어려웠던 것을, 모든 지팡이에서 같은 크기로 읽을 수 있게 했습니다
+・지팡이 천막의 금 기둥 위 결정이 검게 보이던 문제를 고쳤습니다
 ・드래곤・토네이도・Sea the Sky 등 마법의 대미지가 20억에서 멈추던 문제를 고쳤습니다
 ・클로버를 그렸는데 화염 방사가 나가는 경우를 줄였습니다
 ・설정의 「마법 빛의 밝기」를 낮춰도 Sea the Sky와 익스플로전 등이 계속 눈부시던 문제를 고쳤습니다
@@ -210,7 +238,18 @@ Update: Dec 1, 2026
 
 [ja]
 更新: 2026年12月8日
-・VRで、スティックでメニューが開いてしまうのを止められるようにしました（設定 → その他 →「スティックでメニュー」をオフ）
+・クリスマスの序章として、ワールドが雪とイルミネーションの世界になりました。ワールドの曲と戦いの曲もクリスマスの曲に変わります
+・【試験中】ビルド: オーラと鍛錬の振り分けを何通りも保存して、切り替えられるようになりました。切り替えると、今の振り分けに払ったゴールドが戻り、選んだビルドを同じ値段で買い直します（メニューの右下と、精霊の祭壇の横）
+・【試験中】人数ボーナス: ワールドに2人以上いると、戦いで得る経験値が1人につき0.5%増えます（10人で+5%）。今の割合は経験値の棒の右に出ます
+・【試験中】耐久Waveの最中に、メニューの「Wave を終える（投票）」で、Waveを終えるかをみんなで投票して決められるようになりました
+・【試験中】メニューの魔法の一覧の上にある「発動させない魔法を選ぶ」を押してからカードを押すと、その魔法は描いても出なくなります。OFF にした魔法1つにつき、与えるダメージが3%下がります
+・【試験中】フュージョン中は、メニューとステータスの「合体をとく」でフュージョンを終えられるようになりました
+・雪だるま・ヒトデ・お城など、呼び出したものが目の近くにある時は透けて見えるようにしました（前が見やすくなります）
+・ステータスの「次の Lv まで」の下に「これまでに獲得した経験値」を足しました
+・【試験中】設定に「VR」の組を作りました。右スティックの「押し込み」と「上下」で、メニューを開け閉めするかを、それぞれ ON/OFF できます
+・「我が名は――！」を撃ったあと MP が戻らない間、左下の効果欄に残りの秒が出るようにしました
+・クローバーのカードに「お砂糖中のMPが戻らない」の行を足しました（お砂糖中に何秒 MP が戻らないかが、いつも見えます）
+・【試験中】戦いの最中に、戦いの場の中で10分間、魔法を何も使っていない人（唱える・敵にダメージを与える・呼び出したものを出す・回復や盾で仲間を助ける、のどれもしていない人）は、闘技場の外の小屋「ほうち♡」へ送られます（9分で知らせが出ます。小屋からは歩いて出られます）
 ・Wave 210 より先（Hard は 208 より先）の敵の体力を、1 Wave ごとに 2% ずつまっすぐ伸びるようにしました。これまで 5 億で止まっていたボスも伸びます
 ・HP が満タンの時に一撃を耐える効果は、60 秒に 1 回になりました。耐えられる時は HP バーの右端に星が灯ります
 ・VR では、右スティックを上か下に倒してもメニューを開け閉めできるようになりました
@@ -218,6 +257,9 @@ Update: Dec 1, 2026
 ・世界ランキングの板の注釈を、記録が送られる時と、表示の更新に最大約20分かかることがわかる文にしました
 ・効果欄のエリアシールドの行から「防げる量」の字を外しました
 # 雑多修正
+・オートヒール: カードの「毎秒」の回復量と、実際に回復する量がそろうようにしました。あわせて、強く育てた時の回復の伸びをおさえました。人からオートヒールをもらっている間も、自分の分の方が大きければ自分の分が入ります
+・お店の杖のカードで、効き目の字が長い杖ほど小さく読みにくかったのを、どの杖も同じ大きさで読めるようにしました
+・杖の天幕の金の柱の上の結晶が、黒く見えていた不具合を直しました
 ・ドラゴン・竜巻・Sea the Sky などの魔法のダメージが 20 億で止まっていた不具合を直しました
 ・クローバーを描いたのに火炎放射が出ることがある不具合を減らしました
 ・設定の「魔法の光の明るさ」を下げても、Sea the Sky やエクスプロージョンなどがまぶしいままだった不具合を直しました
@@ -344,7 +386,18 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
 更新：2026年12月8日
-・在 VR 中，現在可以讓搖桿不再開啟選單（設定 → 其他 → 關閉「用搖桿開啟選單」）
+・作為聖誕節的序章，世界變成了白雪與燈飾的世界。世界的音樂和戰鬥的音樂也換成了聖誕歌曲
+・【測試中】配點：現在可以把光環與鍛鍊的分配存成好幾組，並隨時切換。切換時，目前分配所花的金幣會退回，再用同樣的價格買回選擇的配點（選單右下方，以及精靈祭壇旁邊）
+・【測試中】人數加成：世界裡有 2 人以上時，戰鬥獲得的經驗值每 1 人增加 0.5%（10 人為 +5%）。目前的比例顯示在經驗值條的右邊
+・【測試中】耐久Wave 進行中，可以用選單的「結束 Wave（投票）」讓大家一起投票決定是否結束 Wave
+・【測試中】先按選單魔法一覽上方的「選擇不發動的魔法」，再按卡片，那個魔法就算畫出來也不會發動。每關閉 1 個魔法，造成的傷害降低 3%
+・【測試中】合體中，現在可以用選單和狀態看板的「解除合體」結束合體
+・雪人・海星・城堡等召喚物靠近眼前時，會變成半透明（更容易看清前方）
+・狀態看板的「下一級」下方，新增了「至今獲得的經驗值」
+・【測試中】設定新增了「VR」分組。可以分別開關「按下」與「上下撥動」右搖桿時是否開關選單
+・施放「吾名乃——！」之後 MP 不回復的期間，左下的效果欄會顯示剩餘秒數
+・幸運草卡片新增了「情侶中 MP 不回復」這一行（隨時都能看到情侶中 MP 不回復幾秒）
+・【測試中】戰鬥中，在戰鬥區域內 10 分鐘完全沒有使用魔法的玩家（沒有施放、沒有對敵人造成傷害、沒有放出召喚物、也沒有用治療或護盾幫助同伴），會被送到競技場外的小屋「ほうち♡」（9 分鐘時會出現提示。可以從小屋走出來）
 ・Wave 210 之後（Hard 為 208 之後），敵人的體力改為每個 Wave 直線增加 2%。之前停在 5 億的首領也會繼續增加
 ・HP 全滿時撐住一擊的效果，改為每 60 秒一次。可以撐住時，HP 條右端會亮起一顆星
 ・VR 中，把右搖桿往上或往下推也能開關選單
@@ -352,6 +405,9 @@ Update: Dec 1, 2026
 ・世界排行榜看板的註記，改為說明紀錄送出的時機，以及顯示更新最多需要約 20 分鐘
 ・效果欄的區域護盾那一行，拿掉了「可擋」字樣
 # 其他修正
+・自動治癒：卡片上「每秒」的回復量，現在和實際回復的量一致。同時降低了練得很強時回復量的成長。別人幫你施加自動治癒時，如果自己的比較大，也會套用自己的回復
+・商店的法杖卡片，效果文字越長的法杖字越小、很難讀，現在每支法杖都用同樣大小的字
+・修正了法杖帳篷金色柱子頂端的結晶看起來是黑色的問題
 ・修正了龍、龍捲風、Sea the Sky 等魔法的傷害停在 20 億的問題
 ・減少了畫四葉草卻放出火焰放射的情況
 ・修正了把設定的「魔法光的亮度」調低後，Sea the Sky 和爆裂魔法（Explosion）等仍然很刺眼的問題
