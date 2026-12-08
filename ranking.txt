@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796725702
+t 1796729518
 N	2222	Akn_
 N	2222	sin1228
 N	2222	SAKANAKUN_紫穩
@@ -26,7 +26,7 @@ L	222	SAKANAKUN_紫穩
 L	191	糖秋11
 L	178	飞行雪绒、
 L	168	Wíllíam
-L	145	Nagomi-なごみ-
+L	146	Nagomi-なごみ-
 L	141	いちごミルク_
 L	140	tazunora
 L	138	くまさん01
@@ -85,7 +85,7 @@ d	9743283200	糖秋11
 d	5615827968	sin1228
 d	4991645696	くまさん01
 d	4905488384	niezheti
-d	3747444736	SAKANAKUN_紫穩
+d	4323736576	SAKANAKUN_紫穩
 d	2029999872	飞行雪绒、
 d	1934914560	Wíllíam
 d	1858541568	FaoraRest
