@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796737958
+t 1796741192
 N	2222	Akn_
 N	2222	sin1228
 N	2222	SAKANAKUN_紫穩
@@ -28,8 +28,8 @@ L	191	糖秋11
 L	178	飞行雪绒、
 L	170	Wíllíam
 L	147	Nagomi-なごみ-
+L	141	くまさん01
 L	140	tazunora
-L	140	くまさん01
 D	999999	Akn_
 D	999999	糖秋11
 D	999999	sin1228
