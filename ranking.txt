@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796774273
+t 1796776815
 N	2222	Akn_
 N	2222	sin1228
 N	2222	SAKANAKUN_紫穩
@@ -138,5 +138,5 @@ PH	201	niezheti	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
 PH	185	SAKANAKUN_紫穩	0
+PH	176	sin1228	0
 PH	154	map2e_snow	0
-PH	146	yumapi	0
