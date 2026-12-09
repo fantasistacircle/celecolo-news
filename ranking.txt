@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796839652
+t 1796844830
 N	2487	Chococo87
 N	2487	いちごミルク_
 N	2487	Akn_
@@ -25,7 +25,7 @@ L	277	sin1228
 L	267	いちごミルク_
 L	243	SAKANAKUN_紫穩
 L	198	くまさん01
-L	194	Wíllíam
+L	195	Wíllíam
 L	191	糖秋11
 L	179	Chococo87
 L	178	飞行雪绒、
