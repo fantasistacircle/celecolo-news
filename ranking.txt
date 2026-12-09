@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796793481
+t 1796799061
 N	2222	Akn_
 N	2222	sin1228
 N	2222	SAKANAKUN_紫穩
