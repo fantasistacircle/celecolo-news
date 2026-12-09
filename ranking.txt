@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796815078
+t 1796818955
 N	2487	Chococo87
 N	2487	いちごミルク_
 N	2487	Akn_
@@ -20,16 +20,16 @@ H	201	niezheti
 H	200	nyannyako
 H	200	ʚあやなɞ
 H	185	SAKANAKUN_紫穩
-L	291	Akn_
+L	293	Akn_
 L	262	sin1228
 L	257	いちごミルク_
-L	222	SAKANAKUN_紫穩
-L	195	くまさん01
+L	225	SAKANAKUN_紫穩
+L	198	くまさん01
 L	191	糖秋11
 L	179	Chococo87
 L	179	Wíllíam
 L	178	飞行雪绒、
-L	151	tazunora
+L	154	tazunora
 D	999999	Akn_
 D	999999	いちごミルク_
 D	999999	sin1228
@@ -79,7 +79,7 @@ g	683670533903	くまさん01
 g	637341399802	niezheti
 g	231399005309	SAKANAKUN_紫穩
 g	223145039673	tazunora
-g	62406750158	FaoraRest
+g	69307391315	るふるふ
 d	22497447936	Akn_
 d	21592033280	いちごミルク_
 d	19654686720	sin1228
@@ -125,11 +125,11 @@ PN	2261	circle___	0
 PN	2222	SAKANAKUN_紫穩	0
 PN	1215	Haru0320	0	糖秋11	0
 PN	1200	飞行雪绒、	0
+PN	1037	tazunora	0
+PN	1020	Stella_ステラ	0
 PN	898	ろころあ	0
-PN	897	Dorong_M	0
+PN	897	Dorong_M	0	るふるふ	0
 PN	777	名もなき魔法使い	1
-PN	777	Stella_ステラ	0	小林Meow	0
-PN	769	FaoraRest	0
 PH	999	Akn_	0
 PH	781	名もなき魔法使い	1
 PH	289	tazunora	0	Wíllíam	0
