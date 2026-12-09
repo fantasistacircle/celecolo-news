@@ -13,7 +13,9 @@ bad = []
 for lang in ('ja', 'ko', 'en', 'zh'):
     if lang not in blocks: bad.append(f'[{lang}] が無い'); continue
     ls = blocks[lang]
-    first = next((x for x in ls if x), '')
+    # 12-10 circle「これはずっと出しとこうか」: AI で書いている断りを各言語の一番上に常に置く
+    if not (ls and ls[0].startswith('※')): bad.append(f'[{lang}] 一番上の「※」AI の断りの行が無い（ずっと出す決まり・12-10）')
+    first = next((x for x in ls if x and not x.startswith('※')), '')
     if first.startswith('■') or first.startswith('# '): bad.append(f'[{lang}] 最初の行が日付でない: {first}')
     idx = [i for i, x in enumerate(ls) if x.startswith('■')]
     for i in idx:
