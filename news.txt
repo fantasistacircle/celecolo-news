@@ -1,6 +1,29 @@
 [en]
 Update: Dec 9, 2026
+・[Beta] While you are fused in Fusion, the damage you take is halved
+・[Beta] Pen Mode: turn it ON in Settings, and lines you draw with your wand stay in the air instead of becoming spells (everyone can see them)
+・Achievements went up from 35 to 103
+・Stacking many Tornadoes now makes them grow in looks step by step, and they change form at 10 (power goes up until 10)
+・Auto Heal from several players now adds up again (your own + everyone giving it to you)
+・Casting Auto Heal on yourself again no longer turns it OFF (turn it OFF with the button that ends spells in the menu)
+・Remade the HP bar above bosses
+・The fish in the Sky Whale battle now show HP bars
+・The Hard card for Endless Wave now says "Wave rewards +50%"
+・Aura and training altar: prices past Lv71 now rise more gently. If you leveled up at the old prices, you get the difference back in gold once
+・ほうち♡: the button to receive gold from the players inside is now a button on the wall, and you can press it while holding your wand. A board now explains what this place is
+・Builds: press a build's name to rename it. The build cards moved up to eye level, and the PvP window moved to the lower row
+・Enemy attacks now reach you even when you fly around fast
+・Sea the Sky now costs 80% of your current MP instead of 50% (its power rises with the MP you pay)
+・Each spell you set to not cast now lowers your damage by −2% instead of −3%
+・A "Getting ready for Christmas" sign now stands at the Colosseum entrance
 # Misc fixes
+・With the menu open, you can now move a little farther away from it
+・The note that each spell turned OFF lowers your damage now shows right next to the bar
+・Very large numbers such as gold, EXP and damage no longer stop partway
+・Fixed the World Ranking damage column stopping at 1099B
+・Fixed a dark circle around you showing in mirrors during Sea the Sky
+・Long names on the Auto Heal and Meromero cards now wrap instead of being cut off
+・Fixed the "Beta" tag overlapping text on the build cards
 ・VR: you can now cast spells with your other hand while your Area Shield is still growing (only "Use" on the hand that cast it stops the growth)
 
 Update: Dec 8, 2026
@@ -108,7 +131,30 @@ Update: Dec 1, 2026
 
 [ko]
 업데이트: 2026년 12월 9일
+・[테스트 중] 퓨전으로 합체해 있는 동안 받는 피해가 절반이 됩니다
+・[테스트 중] 펜 모드: 설정에서 ON으로 하면 지팡이로 그린 선이 마법이 되지 않고 공중에 남습니다(모두에게 보입니다)
+・업적이 35개에서 103개로 늘었습니다
+・토네이도를 여러 개 겹치면 모습이 단계적으로 자라고, 10개에서 모습이 바뀝니다(위력이 오르는 것은 10개까지)
+・여러 사람이 걸어 준 오토힐이 다시 더해지도록 했습니다(내 몫 + 걸어 주는 모두의 몫)
+・자신에게 오토힐을 다시 시전해도 OFF가 되지 않도록 했습니다(OFF는 메뉴의 마법을 푸는 버튼에서)
+・보스 위의 체력 바를 새로 만들었습니다
+・하늘고래 전투의 물고기에 체력 바가 나옵니다
+・내구 Wave의 Hard 카드에 「Wave 보상 50%UP」을 적었습니다
+・오라·단련 제단: Lv71부터 가격이 오르는 폭을 완만하게 했습니다. 예전 가격으로 올렸던 분께는 차액 골드를 1번만 돌려드립니다
+・ほうち♡: 안에 있는 사람에게서 골드를 받는 버튼을 벽의 버튼으로 바꾸고, 지팡이를 든 채로도 누를 수 있게 했습니다. 이곳이 어떤 곳인지 설명하는 판도 놓았습니다
+・빌드: 이름을 누르면 이름을 바꿀 수 있습니다. 빌드 카드를 눈높이로 올리고, PvP 창을 아래 줄로 옮겼습니다
+・하늘을 빠르게 날아다녀도 적의 공격이 닿게 되었습니다
+・Sea the sky의 소비 MP를 현재 MP의 50%에서 80%로 바꿨습니다(낸 MP만큼 위력도 오릅니다)
+・발동하지 않을 마법 1개마다 주는 피해 감소를 −3%에서 −2%로 바꿨습니다
+・콜로세움 입구에 「크리스마스 준비 중」 간판을 세웠습니다
 # 기타 수정
+・메뉴를 연 채로 움직일 때 메뉴와 거리를 조금 벌릴 수 있게 했습니다
+・「발동하지 않을 마법」을 OFF로 한 수만큼 주는 피해가 줄어든다는 설명을 띠 바로 옆에 표시하도록 했습니다
+・아주 큰 골드·경험치·피해 등의 수가 도중에 멈추지 않도록 했습니다
+・세계 랭킹의 피해 열이 10995억에서 멈추던 문제를 고쳤습니다
+・Sea the sky 중에 거울에 어두운 원이 비치던 문제를 고쳤습니다
+・긴 이름이 오토힐·메로메로 카드에서 잘리던 것을, 줄을 바꿔 전부 보이도록 했습니다
+・빌드 카드의 「테스트 중」 표시가 글자에 겹치던 문제를 고쳤습니다
 ・VR에서 에리어 실드를 넓히는 동안에도 다른 손으로 마법을 쏠 수 있게 되었습니다 (넓히기를 멈추는 것은 시전한 손의 「사용」입니다)
 
 업데이트: 2026년 12월 8일
@@ -246,7 +292,30 @@ Update: Dec 1, 2026
 
 [ja]
 更新: 2026年12月9日
+・【試験中】フュージョンで合体している間、受けるダメージが半分になります
+・【試験中】ペンモード: 設定で ON にすると、杖で描いた線が魔法にならず、宙に残ります（みんなに見えます）
+・実績が 35 個から 103 個に増えました
+・竜巻をたくさん重ねると、見た目が段々と育ち、10 本で姿が変わるようになりました（威力が上がるのは 10 本まで）
+・オートヒールを、みんなでかけ合うと足し算で増える形に戻しました（自分の分＋かけてくれている全員の分）
+・オートヒールを自分にもう一度唱えても OFF にならないようにしました（OFF はメニューの魔法を解くボタンから）
+・ボスの上の体力の棒を作り直しました
+・空鯨の戦いの魚に体力の棒が出るようになりました
+・耐久Wave の Hard の札に「Wave報酬 50%UP」と書くようにしました
+・オーラと鍛錬の祭壇: Lv71 から先の値段の上がり方をゆるやかにしました。前の値段で上げていた人には、差のゴールドを 1 回だけお返しします
+・ほうち♡: 中の人からゴールドをもらうボタンを壁のボタンにし、杖を持ったままでも押せるようにしました。ここが何の場所かの説明の板も置きました
+・ビルド: 名前を押すと名前を変えられるようにしました。ビルドの札を目の高さへ上げ、PvP の窓を下の段へ移しました
+・空を速く飛び回っていても、敵の攻撃が届くようになりました
+・Sea the sky の消費MPを、今のMPの 50% から 80% に変えました（払ったMPの分だけ威力も上がります）
+・発動させない魔法 1 つにつき与えるダメージの減りを −3% から −2% にしました
+・闘技場の入口に「クリスマスの準備中」の看板を置きました
 # 雑多修正
+・メニューを開いたまま動いた時、メニューとの距離を少し離せるようにしました
+・「発動させない魔法」の、OFF にした数だけ与えるダメージが減る説明を、帯のすぐ横に出すようにしました
+・とても大きなお金・経験値・ダメージなどの数が、途中で止まらないようにしました
+・世界ランキングのダメージの列が 10995億 で止まっていたのを直しました
+・鏡に、Sea the sky の時の暗い円が映っていたのを直しました
+・長い名前がオートヒールやメロメロの札で切れていたのを、折り返して全部出すようにしました
+・ビルドの札の「試験中」の印が字に重なっていたのを直しました
 ・VR で、エリアシールドを広げている間も、もう片方の手で魔法を撃てるようになりました（広がりを止めるのは、唱えた手の「使う」です）
 
 更新: 2026年12月8日
@@ -398,7 +467,30 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
 更新：2026年12月9日
+・【測試中】融合合體期間，受到的傷害減半
+・【測試中】筆模式：在設定中開啟後，用法杖畫的線不會變成魔法，而是留在空中（所有人都看得到）
+・成就從 35 個增加到 103 個
+・疊加多個龍捲風時，外觀會逐步成長，到 10 個時會改變形態（威力最多提升到 10 個）
+・多人互相施放的自動治療恢復為相加（自己的份＋為你施放的所有人的份）
+・對自己再次施放自動治療時不會再變成 OFF（要關閉請用選單中解除魔法的按鈕）
+・重新製作了頭目上方的體力條
+・空鯨戰鬥中的魚會顯示體力條
+・耐久 Wave 的 Hard 卡片上寫上了「Wave報酬 50%UP」
+・靈氣與鍛鍊祭壇：Lv71 以後的價格上升變得平緩。以舊價格升級過的人，會退還一次差額金幣
+・ほうち♡：從裡面的人那裡領取金幣的按鈕改成牆上的按鈕，拿著法杖也能按。也放置了說明這裡是什麼地方的看板
+・組合：按名稱就能改名。組合卡片移到視線高度，PvP 視窗移到下排
+・在空中高速飛行時，敵人的攻擊也能打到你了
+・Sea the sky 的消耗 MP 從目前 MP 的 50% 改為 80%（支付的 MP 越多，威力也越高）
+・每個不發動的魔法造成的傷害降低從 −3% 改為 −2%
+・競技場入口放了「聖誕節準備中」的看板
 # 其他修正
+・開著選單移動時，可以和選單稍微拉開距離
+・「不發動的魔法」每關掉一個就降低傷害的說明，改為顯示在帶子旁邊
+・非常大的金幣、經驗值、傷害等數字不會再中途停止
+・修正世界排行榜的傷害欄停在 10995億 的問題
+・修正 Sea the sky 時鏡子裡映出暗色圓圈的問題
+・自動治療和迷戀卡片上的長名稱會換行完整顯示，不再被截斷
+・修正組合卡片的「測試中」標記與文字重疊的問題
 ・VR 中，在擴大區域護盾的期間，也能用另一隻手施放魔法了（停止擴大的是施法那隻手的「使用」）
 
 更新：2026年12月8日
