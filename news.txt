@@ -1,4 +1,11 @@
 [en]
+Update: Dec 10, 2026
+・[Beta] You can now ride Santa's flying sleigh (6 seats). Touch the little sleigh above the glowing ring in the plaza (your wand's Use works too). Jump to get off, and you'll float in the sky nearby
+・[Beta] Glowing presents sometimes appear in Endless Wave. Beat one together before it flees and everyone there gets a reward (white: EXP, gold: GOLD, rainbow: lots of both)
+・Stacked Tornadoes now grow in looks and sound with every extra tornado (they evolve at 10)
+# Misc fixes
+・Fixed cracks showing on the Area Shield while it was still healthy, and remade how it cracks
+
 Update: Dec 9, 2026
 ・[Beta] While you are fused in Fusion, the damage you take is halved
 ・[Beta] Pen Mode: turn it ON in Settings, and lines you draw with your wand stay in the air instead of becoming spells (everyone can see them)
@@ -18,6 +25,8 @@ Update: Dec 9, 2026
 ・When several players cast Explosion at the same time, everyone's now shows all the way to the end
 ・When many players cast Sea the Sky one after another, earlier players' whales and seas no longer vanish partway (up to 32 at once)
 ・Aura and training altar: prices past Lv71 now rise the same way as before again
+・In VR too, you can now move the news board and the Endless Wave result card up and down by pressing on them with your wand and dragging, or scroll them with the right stick
+・The Sky Whale's HP bar now also shows its current and max HP
 # Misc fixes
 ・With the menu open, you can now move a little farther away from it
 ・The note that each spell turned OFF lowers your damage now shows right next to the bar
@@ -28,6 +37,8 @@ Update: Dec 9, 2026
 ・Fixed the "Beta" tag overlapping text on the build cards
 ・VR: you can now cast spells with your other hand while your Area Shield is still growing (only "Use" on the hand that cast it stops the growth)
 ・Fixed an issue where, if someone started casting while your own Explosion orb was falling, your explosion sometimes never went off and dealt no damage
+・Fixed the achievements "Have 2 builds" and "Name a build" not being earned (if you already meet them, you get them when you join)
+・Fixed long gold amounts at the bottom left sticking out of their background frame
 
 Update: Dec 8, 2026
 ・As a prelude to Christmas, the world is now covered in snow and Christmas lights. The world music and the battle music are now Christmas songs too
@@ -133,6 +144,13 @@ Update: Dec 1, 2026
 ・Balance adjustments
 
 [ko]
+업데이트: 2026년 12월 10일
+・【시험 중】하늘을 나는 산타 썰매에 탈 수 있게 되었습니다(6석). 광장의 빛나는 고리 위 작은 썰매를 만지면 탈 수 있습니다(지팡이의 「사용」도 가능). 점프하면 내려서 근처 하늘에 둥실 떠오릅니다
+・【시험 중】내구 Wave에 가끔 빛나는 선물이 나타납니다. 도망가기 전에 함께 쓰러뜨리면 그 자리 모두에게 보상(흰색은 경험치, 금색은 GOLD, 무지개는 둘 다 듬뿍)
+・토네이도를 함께 겹쳤을 때의 모습과 소리가 한 개 늘 때마다 자라도록 했습니다(10개에서 진화)
+# 기타 수정
+・에리어 실드가 아직 멀쩡할 때도 금이 보이던 문제를 고치고, 갈라지는 모습을 새로 만들었습니다
+
 업데이트: 2026년 12월 9일
 ・[테스트 중] 퓨전으로 합체해 있는 동안 받는 피해가 절반이 됩니다
 ・[테스트 중] 펜 모드: 설정에서 ON으로 하면 지팡이로 그린 선이 마법이 되지 않고 공중에 남습니다(모두에게 보입니다)
@@ -152,6 +170,8 @@ Update: Dec 1, 2026
 ・여러 명이 동시에 익스플로전을 써도 모두의 마법이 끝까지 보이도록 했습니다
 ・여럿이 이어서 Sea the Sky를 써도 앞사람의 고래와 바다가 도중에 사라지지 않도록 했습니다(동시에 32명분까지)
 ・오라·단련 제단: Lv71부터의 가격을 원래 오르는 폭으로 되돌렸습니다
+・VR에서도 공지 판과 내구 Wave 결과 카드를 지팡이로 누른 채 위아래로 움직이거나, 오른쪽 스틱으로 넘길 수 있게 되었습니다
+・하늘고래의 체력 바에도 현재 체력과 최대 체력의 수가 나오도록 했습니다
 # 기타 수정
 ・메뉴를 연 채로 움직일 때 메뉴와 거리를 조금 벌릴 수 있게 했습니다
 ・「발동하지 않을 마법」을 OFF로 한 수만큼 주는 피해가 줄어든다는 설명을 띠 바로 옆에 표시하도록 했습니다
@@ -162,6 +182,8 @@ Update: Dec 1, 2026
 ・빌드 카드의 「테스트 중」 표시가 글자에 겹치던 문제를 고쳤습니다
 ・VR에서 에리어 실드를 넓히는 동안에도 다른 손으로 마법을 쏠 수 있게 되었습니다 (넓히기를 멈추는 것은 시전한 손의 「사용」입니다)
 ・내 익스플로전 구슬이 떨어지는 동안 다른 사람이 영창을 시작하면, 내 폭발이 일어나지 않아 대미지가 들어가지 않던 문제를 고쳤습니다
+・업적 「빌드를 2개 가지기」「빌드에 이름 붙이기」를 얻을 수 없던 문제를 고쳤습니다(이미 조건을 채운 분은 들어올 때 받을 수 있습니다)
+・왼쪽 아래 골드 숫자가 길어지면 뒤의 틀 밖으로 삐져나오던 문제를 고쳤습니다
 
 업데이트: 2026년 12월 8일
 ・크리스마스의 서막으로, 월드가 눈과 일루미네이션의 세계가 되었습니다. 월드 음악과 전투 음악도 크리스마스 음악으로 바뀝니다
@@ -297,6 +319,13 @@ Update: Dec 1, 2026
 ・밸런스 조정
 
 [ja]
+更新: 2026年12月10日
+・【試験中】空を飛ぶサンタのそりに乗れるようになりました（6 席）。広場の光る輪の上の小さなそりに触れると乗れます（杖の「使う」でも）。ジャンプで降りると、近くの空にふわっと浮きます
+・【試験中】耐久Wave で、ときどき光るプレゼントが現れます。逃げる前にみんなで倒すと、その場の全員にご褒美（白は経験値、金は GOLD、虹はどちらもたっぷり）
+・竜巻をみんなで重ねた時の見た目と音が、1 本増えるごとに育つようになりました（10 本で進化）
+# 雑多修正
+・エリアシールドのひびが、まだ元気な時にも出ていたのを直し、割れ方を作り直しました
+
 更新: 2026年12月9日
 ・【試験中】フュージョンで合体している間、受けるダメージが半分になります
 ・【試験中】ペンモード: 設定で ON にすると、杖で描いた線が魔法にならず、宙に残ります（みんなに見えます）
@@ -316,6 +345,8 @@ Update: Dec 1, 2026
 ・何人かで同時に「我が名は――！」を撃っても、全員の分が最後まで見えるようにしました
 ・大勢で続けて「Sea the sky」を撃っても、前の人の鯨や海が途中で消えないようにしました（同時に 32 人分まで）
 ・オーラと鍛錬の祭壇: Lv71 から先の値段を、元の上がり方に戻しました
+・VR でも、お知らせの板と耐久Wave の結果の札を、杖で押したまま上下に動かすか、右スティックで流せるようになりました
+・空鯨の体力の棒にも、今の体力と最大の体力の数が出るようにしました
 # 雑多修正
 ・メニューを開いたまま動いた時、メニューとの距離を少し離せるようにしました
 ・「発動させない魔法」の、OFF にした数だけ与えるダメージが減る説明を、帯のすぐ横に出すようにしました
@@ -326,6 +357,8 @@ Update: Dec 1, 2026
 ・ビルドの札の「試験中」の印が字に重なっていたのを直しました
 ・VR で、エリアシールドを広げている間も、もう片方の手で魔法を撃てるようになりました（広がりを止めるのは、唱えた手の「使う」です）
 ・自分の「我が名は――！」の玉が落ちている間にほかの人が唱え始めると、自分の爆発が起きずダメージが入らないことがあったのを直しました
+・実績「ビルドを 2 つ持つ」「ビルドに名前を付ける」が取れなかったのを直しました（もう満たしている人は、入った時に受け取れます）
+・左下のお金の数が長くなると、後ろの枠からはみ出していたのを直しました
 
 更新: 2026年12月8日
 ・クリスマスの序章として、ワールドが雪とイルミネーションの世界になりました。ワールドの曲と戦いの曲もクリスマスの曲に変わります
@@ -475,6 +508,13 @@ Update: Dec 1, 2026
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
+更新：2026年12月10日
+・【測試中】現在可以乘坐在空中飛行的聖誕老人雪橇了（6 個座位）。觸碰廣場發光圓環上方的小雪橇即可乘坐（法杖的「使用」也可以）。跳躍即可下來，會在附近的空中輕飄飄地浮起
+・【測試中】耐久 Wave 中有時會出現發光的禮物。在它逃走前大家一起打倒，在場的所有人都有獎勵（白色是經驗值、金色是 GOLD、彩虹是兩者都豐富）
+・大家疊加龍捲風時的外觀和聲音，現在每多一道就會成長（10 道時進化）
+# 其他修正
+・修正了區域護盾在還很健康時也會出現裂痕的問題，並重新製作了碎裂的樣子
+
 更新：2026年12月9日
 ・【測試中】融合合體期間，受到的傷害減半
 ・【測試中】筆模式：在設定中開啟後，用法杖畫的線不會變成魔法，而是留在空中（所有人都看得到）
@@ -494,6 +534,8 @@ Update: Dec 1, 2026
 ・多人同時施放爆裂魔法（Explosion）時，每個人的魔法都會完整顯示到最後
 ・多人接連施放 Sea the Sky 時，前面玩家的鯨魚與海不會再中途消失（最多同時 32 人份）
 ・靈氣與鍛鍊祭壇：Lv71 以後的價格恢復為原本的上升方式
+・在 VR 中也能用法杖按住公告板和耐久 Wave 的結果卡上下拖動，或用右搖桿捲動
+・空鯨的體力條也會顯示目前體力和最大體力的數字
 # 其他修正
 ・開著選單移動時，可以和選單稍微拉開距離
 ・「不發動的魔法」每關掉一個就降低傷害的說明，改為顯示在帶子旁邊
@@ -504,6 +546,8 @@ Update: Dec 1, 2026
 ・修正組合卡片的「測試中」標記與文字重疊的問題
 ・VR 中，在擴大區域護盾的期間，也能用另一隻手施放魔法了（停止擴大的是施法那隻手的「使用」）
 ・修正了自己的爆裂魔法光球落下期間，若有其他人開始詠唱，自己的爆炸有時不會發生、也不會造成傷害的問題
+・修正了無法取得成就「擁有 2 個組合」「為組合取名」的問題（已經符合條件的人，進入時就能領取）
+・修正了左下方金幣數字變長時會超出背景框的問題
 
 更新：2026年12月8日
 ・作為聖誕節的序章，世界變成了白雪與燈飾的世界。世界的音樂和戰鬥的音樂也換成了聖誕歌曲
