@@ -1,4 +1,8 @@
 [en]
+Update: Dec 9, 2026
+# Misc fixes
+・VR: you can now cast spells with your other hand while your Area Shield is still growing (only "Use" on the hand that cast it stops the growth)
+
 Update: Dec 8, 2026
 ・As a prelude to Christmas, the world is now covered in snow and Christmas lights. The world music and the battle music are now Christmas songs too
 ・[Beta] Builds: you can now save several sets of aura and training points and switch between them. When you switch, the gold you paid for your current set comes back, and the chosen build is bought again at the same price (bottom right of the menu, and next to the Spirit Altar)
@@ -103,6 +107,10 @@ Update: Dec 1, 2026
 ・Balance adjustments
 
 [ko]
+업데이트: 2026년 12월 9일
+# 기타 수정
+・VR에서 에리어 실드를 넓히는 동안에도 다른 손으로 마법을 쏠 수 있게 되었습니다 (넓히기를 멈추는 것은 시전한 손의 「사용」입니다)
+
 업데이트: 2026년 12월 8일
 ・크리스마스의 서막으로, 월드가 눈과 일루미네이션의 세계가 되었습니다. 월드 음악과 전투 음악도 크리스마스 음악으로 바뀝니다
 ・[테스트 중] 빌드: 오라와 단련의 분배를 여러 개 저장해 두고 바꿀 수 있게 되었습니다. 바꾸면 지금 분배에 쓴 골드가 돌아오고, 고른 빌드를 같은 가격으로 다시 삽니다 (메뉴 오른쪽 아래, 정령의 제단 옆)
@@ -237,6 +245,10 @@ Update: Dec 1, 2026
 ・밸런스 조정
 
 [ja]
+更新: 2026年12月9日
+# 雑多修正
+・VR で、エリアシールドを広げている間も、もう片方の手で魔法を撃てるようになりました（広がりを止めるのは、唱えた手の「使う」です）
+
 更新: 2026年12月8日
 ・クリスマスの序章として、ワールドが雪とイルミネーションの世界になりました。ワールドの曲と戦いの曲もクリスマスの曲に変わります
 ・【試験中】ビルド: オーラと鍛錬の振り分けを何通りも保存して、切り替えられるようになりました。切り替えると、今の振り分けに払ったゴールドが戻り、選んだビルドを同じ値段で買い直します（メニューの右下と、精霊の祭壇の横）
@@ -385,6 +397,10 @@ Update: Dec 1, 2026
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
+更新：2026年12月9日
+# 其他修正
+・VR 中，在擴大區域護盾的期間，也能用另一隻手施放魔法了（停止擴大的是施法那隻手的「使用」）
+
 更新：2026年12月8日
 ・作為聖誕節的序章，世界變成了白雪與燈飾的世界。世界的音樂和戰鬥的音樂也換成了聖誕歌曲
 ・【測試中】配點：現在可以把光環與鍛鍊的分配存成好幾組，並隨時切換。切換時，目前分配所花的金幣會退回，再用同樣的價格買回選擇的配點（選單右下方，以及精靈祭壇旁邊）
