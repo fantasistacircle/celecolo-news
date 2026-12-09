@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796818955
+t 1796826068
 N	2487	Chococo87
 N	2487	いちごミルク_
 N	2487	Akn_
@@ -14,20 +14,20 @@ H	999	Akn_
 H	781	名もなき魔法使い	1
 H	289	tazunora
 H	289	Wíllíam
+H	289	マンモスさん 6371
 H	208	Nagomi-なごみ-
 H	208	S3roRin
 H	201	niezheti
 H	200	nyannyako
 H	200	ʚあやなɞ
-H	185	SAKANAKUN_紫穩
 L	293	Akn_
 L	262	sin1228
-L	257	いちごミルク_
+L	259	いちごミルク_
 L	225	SAKANAKUN_紫穩
 L	198	くまさん01
 L	191	糖秋11
+L	180	Wíllíam
 L	179	Chococo87
-L	179	Wíllíam
 L	178	飞行雪绒、
 L	154	tazunora
 D	999999	Akn_
@@ -49,7 +49,7 @@ S	999999	Nagomi-なごみ-
 S	999999	くまさん01
 S	999999	名もなき魔法使い	1
 S	999999	tazunora
-S	999999	FaoraRest
+S	999999	マンモスさん 6371
 R	999999	SAKANAKUN_紫穩
 R	999999	Akn_
 R	999999	名もなき魔法使い	1
@@ -99,7 +99,7 @@ s	6565211	Nagomi-なごみ-
 s	5979605	くまさん01
 s	5641237	名もなき魔法使い	1
 s	1766921	tazunora
-s	1603433	FaoraRest
+s	1664308	マンモスさん 6371
 r	11977208	SAKANAKUN_紫穩
 r	3316997	Akn_
 r	2964897	名もなき魔法使い	1
@@ -125,14 +125,14 @@ PN	2261	circle___	0
 PN	2222	SAKANAKUN_紫穩	0
 PN	1215	Haru0320	0	糖秋11	0
 PN	1200	飞行雪绒、	0
+PN	1119	るふるふ	0
 PN	1037	tazunora	0
 PN	1020	Stella_ステラ	0
 PN	898	ろころあ	0
-PN	897	Dorong_M	0	るふるふ	0
-PN	777	名もなき魔法使い	1
+PN	897	Dorong_M	0
 PH	999	Akn_	0
 PH	781	名もなき魔法使い	1
-PH	289	tazunora	0	Wíllíam	0
+PH	289	tazunora	0	Wíllíam	0	マンモスさん 6371	0
 PH	208	Nagomi-なごみ-	0	S3roRin	0
 PH	201	niezheti	0
 PH	200	nyannyako	0
