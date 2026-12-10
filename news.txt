@@ -5,7 +5,7 @@ Update: Dec 10, 2026
 ・[Beta] Glowing presents sometimes appear in Endless Wave. Beat one together before it flees and everyone there gets a reward (white: EXP, gold: GOLD, rainbow: lots of both)
 ・Stacked Tornadoes now grow in looks and sound with every extra tornado (they evolve at 10)
 # Misc fixes
-・Fixed enemies and glowing presents not showing for anyone other than the host in Endless Wave
+・Fixed enemies and glowing presents not showing for anyone other than the host in Endless Wave (in instances opened before the fix, join a new instance)
 ・Fixed cracks showing on the Area Shield while it was still healthy, and remade how it cracks
 
 Update: Dec 9, 2026
@@ -152,7 +152,7 @@ Update: Dec 1, 2026
 ・【시험 중】내구 Wave에 가끔 빛나는 선물이 나타납니다. 도망가기 전에 함께 쓰러뜨리면 그 자리 모두에게 보상(흰색은 경험치, 금색은 GOLD, 무지개는 둘 다 듬뿍)
 ・토네이도를 함께 겹쳤을 때의 모습과 소리가 한 개 늘 때마다 자라도록 했습니다(10개에서 진화)
 # 기타 수정
-・내구 Wave에서 호스트 이외의 사람에게 적과 빛나는 선물이 보이지 않던 문제를 고쳤습니다
+・내구 Wave에서 호스트 이외의 사람에게 적과 빛나는 선물이 보이지 않던 문제를 고쳤습니다(전부터 있던 인스턴스에서는 새 인스턴스에 다시 들어가면 고쳐집니다)
 ・에리어 실드가 아직 멀쩡할 때도 금이 보이던 문제를 고치고, 갈라지는 모습을 새로 만들었습니다
 
 업데이트: 2026년 12월 9일
@@ -329,7 +329,7 @@ Update: Dec 1, 2026
 ・【試験中】耐久Wave で、ときどき光るプレゼントが現れます。逃げる前にみんなで倒すと、その場の全員にご褒美（白は経験値、金は GOLD、虹はどちらもたっぷり）
 ・竜巻をみんなで重ねた時の見た目と音が、1 本増えるごとに育つようになりました（10 本で進化）
 # 雑多修正
-・耐久Wave で、ホスト以外の人に敵と光るプレゼントが見えなかったのを直しました
+・耐久Wave で、ホスト以外の人に敵と光るプレゼントが見えなかったのを直しました（前からあるインスタンスでは、新しいインスタンスに入り直すと直ります）
 ・エリアシールドのひびが、まだ元気な時にも出ていたのを直し、割れ方を作り直しました
 
 更新: 2026年12月9日
@@ -520,7 +520,7 @@ Update: Dec 1, 2026
 ・【測試中】耐久 Wave 中有時會出現發光的禮物。在它逃走前大家一起打倒，在場的所有人都有獎勵（白色是經驗值、金色是 GOLD、彩虹是兩者都豐富）
 ・大家疊加龍捲風時的外觀和聲音，現在每多一道就會成長（10 道時進化）
 # 其他修正
-・修正了耐久 Wave 中主持人以外的人看不到敵人和發光禮物的問題
+・修正了耐久 Wave 中主持人以外的人看不到敵人和發光禮物的問題（修正前開啟的房間，請重新進入新的房間）
 ・修正了區域護盾在還很健康時也會出現裂痕的問題，並重新製作了碎裂的樣子
 
 更新：2026年12月9日
