@@ -1,10 +1,17 @@
 # 世界ランキング: Cloudflare Pages の受け取り口（celecolo-rank.pages.dev）の一覧を ranking.txt に写す。
 # ワールド（VRChat）は github.io しか読めないので、ここを通して読ませる。中身が変わった時だけコミットする。
+# 【混ぜる印・mirror-kick】11-25 夜: cron */10 は GitHub 側でほぼ動かないので、受け取り口が本番の板に書くたびに workflow_dispatch で起こす（inputs.t = 板の時刻）。
+#   KV は場所ごとに 1 分ほど古いことがあるので、t 以上の板が読めるまで 15 秒おきに 8 回まで読み直す。cron は保険に残す。
 name: ranking
 on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+    inputs:
+      t:
+        description: "board time (unix sec) to wait for"
+        required: false
+        default: "0"
 permissions:
   contents: write
   pages: write
@@ -19,10 +26,18 @@ jobs:
       - uses: actions/checkout@v4
       - name: fetch
         id: fetch
+        env:
+          WANT_T: ${{ github.event.inputs.t }}
         run: |
           set -e
-          curl -fsS --max-time 30 --retry 2 -o /tmp/ranking.txt "https://celecolo-rank.pages.dev/api/ranking.txt"
-          head -n 1 /tmp/ranking.txt | grep -qx "celecolo-rank 1"
+          want="${WANT_T:-0}"; case "$want" in ''|*[!0-9]*) want=0;; esac
+          for i in 1 2 3 4 5 6 7 8; do
+            curl -fsS --max-time 30 --retry 2 -o /tmp/ranking.txt "https://celecolo-rank.pages.dev/api/ranking.txt?w=$want-$i"
+            head -n 1 /tmp/ranking.txt | grep -qx "celecolo-rank 1"
+            got=$(awk '$1=="t"{print $2; exit}' /tmp/ranking.txt); case "$got" in ''|*[!0-9]*) got=0;; esac
+            [ "$got" -ge "$want" ] && break
+            sleep 15
+          done
           if cmp -s /tmp/ranking.txt ranking.txt; then echo "changed=0" >> "$GITHUB_OUTPUT"; else cp /tmp/ranking.txt ranking.txt; echo "changed=1" >> "$GITHUB_OUTPUT"; fi
       - name: push
         if: steps.fetch.outputs.changed == '1'
