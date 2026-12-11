@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797025767
+t 1797026432
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -7,9 +7,9 @@ N	2487	sin1228
 N	2487	くまさん01
 N	2261	circle___
 N	2222	SAKANAKUN_紫穩
-N	2018	ウール105
-N	1845	MiAo 米奥
-N	1729	niezheti
+N	2032	名もなき魔法使い	1
+N	2032	Wíllíam
+N	2032	マンモスさん 6371
 H	1000	Akn_
 H	1000	sin1228
 H	1000	Stella_ステラ
@@ -24,12 +24,12 @@ L	322	Akn_
 L	300	sin1228
 L	294	いちごミルク_
 L	259	SAKANAKUN_紫穩
-L	230	Wíllíam
+L	252	Wíllíam
+L	218	niezheti
 L	216	Stella_ステラ
 L	214	くまさん01
 L	207	tazunora
-L	196	niezheti
-L	193	糖秋11
+L	204	マンモスさん 6371
 D	999999	Akn_
 D	999999	いちごミルク_
 D	999999	sin1228
@@ -41,49 +41,49 @@ D	999999	糖秋11
 D	999999	tazunora
 D	999999	Wíllíam
 S	999999	sin1228
+S	999999	Wíllíam
 S	999999	Akn_
 S	999999	いちごミルク_
 S	999999	Chococo87
 S	999999	SAKANAKUN_紫穩
 S	999999	Nagomi-なごみ-
-S	999999	Wíllíam
+S	999999	niezheti
 S	999999	くまさん01
 S	999999	名もなき魔法使い	1
-S	999999	Stella_ステラ
 R	999999	SAKANAKUN_紫穩
 R	999999	Akn_
 R	999999	いちごミルク_
 R	999999	名もなき魔法使い	1
 R	999999	ウール105
 R	999999	くまさん01
+R	999999	Wíllíam
+R	999999	niezheti
 R	539051	Chococo87
 R	519356	circle___
-R	493735	サーニャ3
-R	462382	niezheti
 A	225153	sin1228
 A	211326	S3roRin
 A	188248	ʚあやなɞ
+A	159547	Wíllíam
 A	146939	FaoraRest
 A	103825	名もなき魔法使い	1
 A	87962	いちごミルク_
 A	74563	SAKANAKUN_紫穩
-A	73805	Wíllíam
 A	70559	Akn_
 A	58295	tazunora
+g	10320209834000	niezheti
 g	7111417946008	sin1228
 g	6719843116040	Stella_ステラ
 g	4742443721286	SAKANAKUN_紫穩
 g	4392236685690	Akn_
 g	2856507851016	くまさん01
 g	2828100935069	いちごミルク_
-g	2597993264566	niezheti
 g	2534130373397	兜里没钱
 g	2220507484068	tazunora
 g	1146890936519	サーニャ3
 d	23576381440	Akn_
 d	21592033280	いちごミルク_
 d	19654686720	sin1228
-d	15937295360	niezheti
+d	19520768000	niezheti
 d	13268914176	Stella_ステラ
 d	12684198912	SAKANAKUN_紫穩
 d	12684197888	兜里没钱
@@ -91,33 +91,33 @@ d	9743283200	糖秋11
 d	9573839872	tazunora
 d	9124463616	Wíllíam
 s	37029917	sin1228
+s	25802378	Wíllíam
 s	18087000	Akn_
 s	15357893	いちごミルク_
 s	9203523	Chococo87
 s	6768717	SAKANAKUN_紫穩
 s	6565211	Nagomi-なごみ-
-s	6523212	Wíllíam
+s	6120341	niezheti
 s	5979605	くまさん01
 s	5641237	名もなき魔法使い	1
-s	3012612	Stella_ステラ
 r	11977208	SAKANAKUN_紫穩
 r	3316997	Akn_
 r	3012652	いちごミルク_
 r	2964897	名もなき魔法使い	1
 r	2455692	ウール105
 r	2429955	くまさん01
+r	2200066	Wíllíam
+r	1301426	niezheti
 r	539051	Chococo87
 r	519356	circle___
-r	493735	サーニャ3
-r	462382	niezheti
 a	225153	sin1228
 a	211326	S3roRin
 a	188248	ʚあやなɞ
+a	159547	Wíllíam
 a	146939	FaoraRest
 a	103825	名もなき魔法使い	1
 a	87962	いちごミルク_
 a	74563	SAKANAKUN_紫穩
-a	73805	Wíllíam
 a	70559	Akn_
 a	58295	tazunora
 PN	2527	Akn_	0
@@ -125,11 +125,11 @@ PN	2527	いちごミルク_	0
 PN	2487	Chococo87	0	sin1228	0	くまさん01	0
 PN	2261	circle___	0
 PN	2222	SAKANAKUN_紫穩	0
+PN	2032	名もなき魔法使い	1	Wíllíam	0	マンモスさん 6371	0	niezheti	0
 PN	2018	ウール105	0
 PN	1845	MiAo 米奥	0
-PN	1729	niezheti	0
-PN	1701	マンモスさん 6371	0
-PN	1604	Wíllíam	0	名もなき魔法使い	1
+PN	1549	えすゆーてぃー	0
+PN	1546	るふるふ	0
 PH	1000	Akn_	0	sin1228	0	Stella_ステラ	0	いちごミルク_	0
 PH	989	SAKANAKUN_紫穩	0	夢梨紫穩	0
 PH	781	名もなき魔法使い	1
