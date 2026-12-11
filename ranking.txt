@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796994953
+t 1796995906
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -7,10 +7,10 @@ N	2487	sin1228
 N	2487	くまさん01
 N	2261	circle___
 N	2222	SAKANAKUN_紫穩
-N	1534	Wíllíam
-N	1534	Miira_みいら
-N	1534	マンモスさん 6371
-H	999	Akn_
+N	1536	Wíllíam
+N	1536	えすゆーてぃー
+N	1536	niezheti
+H	1000	Akn_
 H	989	sin1228
 H	989	Stella_ステラ
 H	989	いちごミルク_
@@ -24,12 +24,12 @@ L	322	Akn_
 L	299	sin1228
 L	293	いちごミルク_
 L	259	SAKANAKUN_紫穩
-L	225	Wíllíam
+L	226	Wíllíam
 L	214	Stella_ステラ
 L	213	くまさん01
 L	207	tazunora
 L	193	糖秋11
-L	179	Chococo87
+L	180	niezheti
 D	999999	Akn_
 D	999999	いちごミルク_
 D	999999	sin1228
@@ -125,12 +125,12 @@ PN	2527	いちごミルク_	0
 PN	2487	Chococo87	0	sin1228	0	くまさん01	0
 PN	2261	circle___	0
 PN	2222	SAKANAKUN_紫穩	0
-PN	1534	Wíllíam	0	Miira_みいら	0	マンモスさん 6371	0	tazunora	0	niezheti	0	Stella_ステラ	0	兜里没钱	0	夢梨紫穩	0
+PN	1536	Wíllíam	0	えすゆーてぃー	0	niezheti	0
+PN	1534	Miira_みいら	0	マンモスさん 6371	0	tazunora	0	Stella_ステラ	0	兜里没钱	0	夢梨紫穩	0
 PN	1500	サーニャ3	0
 PN	1448	FaoraRest	0
 PN	1398	ウール105	0
-PN	1302	るふるふ	0
-PH	999	Akn_	0
+PH	1000	Akn_	0
 PH	989	sin1228	0	Stella_ステラ	0	いちごミルク_	0	SAKANAKUN_紫穩	0	夢梨紫穩	0
 PH	781	名もなき魔法使い	1
 PH	391	くまさん01	0
