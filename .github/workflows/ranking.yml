@@ -2,6 +2,8 @@
 # ワールド（VRChat）は github.io しか読めないので、ここを通して読ませる。中身が変わった時だけコミットする。
 # 【混ぜる印・mirror-kick】11-25 夜: cron */10 は GitHub 側でほぼ動かないので、受け取り口が本番の板に書くたびに workflow_dispatch で起こす（inputs.t = 板の時刻）。
 #   KV は場所ごとに 1 分ほど古いことがあるので、t 以上の板が読めるまで 15 秒おきに 8 回まで読み直す。cron は保険に残す。
+# 【loop・12-11】測ると定期（cron）は 1〜2 時間おきにしか動いていなかった（板の注釈は「最大約20分」）。
+#   1 回の実行の中で 5 分おきに 50 分間写し続け、終わりに自分で次の実行を起こす。同時に走るのは concurrency で 1 本だけ。cron は鎖が切れた時の保険。
 name: ranking
 on:
   schedule:
@@ -15,39 +17,60 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: write
 concurrency:
   group: ranking
   cancel-in-progress: false
 jobs:
   copy:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
-      - name: fetch
-        id: fetch
+      - name: mirror loop
         env:
           WANT_T: ${{ github.event.inputs.t }}
-        run: |
-          set -e
-          want="${WANT_T:-0}"; case "$want" in ''|*[!0-9]*) want=0;; esac
-          for i in 1 2 3 4 5 6 7 8; do
-            curl -fsS --max-time 30 --retry 2 -o /tmp/ranking.txt "https://celecolo-rank.pages.dev/api/ranking.txt?w=$want-$i"
-            head -n 1 /tmp/ranking.txt | grep -qx "celecolo-rank 1"
-            got=$(awk '$1=="t"{print $2; exit}' /tmp/ranking.txt); case "$got" in ''|*[!0-9]*) got=0;; esac
-            [ "$got" -ge "$want" ] && break
-            sleep 15
-          done
-          if cmp -s /tmp/ranking.txt ranking.txt; then echo "changed=0" >> "$GITHUB_OUTPUT"; else cp /tmp/ranking.txt ranking.txt; echo "changed=1" >> "$GITHUB_OUTPUT"; fi
-      - name: push
-        if: steps.fetch.outputs.changed == '1'
-        env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ranking.txt
-          git commit -m "世界ランキングを更新"
-          ok=0; for i in 1 2 3; do if git pull --rebase -q && git push -q; then ok=1; break; fi; sleep 5; done
-          [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
-          gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null || echo "pages build request skipped"
+          want="${WANT_T:-0}"; case "$want" in ''|*[!0-9]*) want=0;; esac
+          end=$(( $(date +%s) + 50*60 ))
+          round=0
+          while :; do
+            round=$((round+1))
+            good=0
+            for i in 1 2 3 4 5 6 7 8; do
+              if curl -fsS --max-time 30 --retry 2 -o /tmp/ranking.txt "https://celecolo-rank.pages.dev/api/ranking.txt?w=$want-$round-$i"                  && head -n 1 /tmp/ranking.txt | grep -qx "celecolo-rank 1"; then
+                got=$(awk '$1=="t"{print $2; exit}' /tmp/ranking.txt); case "$got" in ''|*[!0-9]*) got=0;; esac
+                if [ "$got" -ge "$want" ]; then good=1; break; fi
+              fi
+              sleep 15
+            done
+            want=0
+            if [ "$good" = 1 ] && git pull --rebase -q; then
+              if ! cmp -s /tmp/ranking.txt ranking.txt; then
+                cp /tmp/ranking.txt ranking.txt
+                git add ranking.txt
+                git commit -q -m "世界ランキングを更新"
+                ok=0; for i in 1 2 3; do if git pull --rebase -q && git push -q; then ok=1; break; fi; sleep 5; done
+                if [ "$ok" = 1 ]; then
+                  gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null || echo "pages build request skipped"
+                  echo "round $round: pushed"
+                else
+                  echo "round $round: push failed"; git reset -q --hard "@{u}" || true
+                fi
+              else
+                echo "round $round: same"
+              fi
+            else
+              echo "round $round: fetch or pull failed"
+            fi
+            [ "$(date +%s)" -ge "$end" ] && break
+            sleep 300
+          done
+      - name: chain
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ranking.yml -R "${{ github.repository }}" -f t=0 || echo "chain skipped"
