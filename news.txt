@@ -1,5 +1,13 @@
 [en]
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know
+Update: Dec 11, 2026
+・You can now type the starting Wave for Endless Wave (press the number above the slider to open a number pad)
+・When several players stack Orchestra, Do-Re-Mi Rondo and Music Note, the power now doubles with each extra player, just like Tornado (up to 10 players). Their looks and sound also grow with the number of players
+・When you open a Glowing Present, the EXP and GOLD everyone there receives now appear in front of you, and its glowing ribbons unravel and rise into the sky. When one falls, you are now told by text in front of you and by a sound you can hear even with the menu open
+# Misc fixes
+・Santa's sleigh: you can now board during battles and while fused (the fusion ends first). When every seat is taken, you'll see "All seats are taken right now"
+・VR: fixed the orb and threads of spells cast with your left hand sometimes moving to your right hand, and the menu now opens more easily when you tilt the stick
+・The Orchestra card now shows "Power up per musician" and "Power stacks up to"
 Update: Dec 10, 2026
 ・[Known issue] An enemy's HP may go back up after you damage it. This happens more in instances opened before the update, so please make a new instance and rejoin (we're still looking into it)
 ・[Beta] You can now ride Santa's flying sleigh (6 seats). Touch the little sleigh above the glowing ring in the plaza (your wand's Use works too). Jump to get off, and you'll float in the sky nearby
@@ -146,6 +154,14 @@ Update: Dec 1, 2026
 
 [ko]
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요
+업데이트: 2026년 12월 11일
+・내구 Wave의 「시작 Wave」를 숫자로 입력해서 고를 수 있게 되었어요(미터 위의 숫자를 누르면 숫자판이 나와요)
+・오케스트라・도레미파 론도・음표를 여러 명이 겹쳤을 때의 위력이, 토네이도처럼 한 명 늘 때마다 2배가 됩니다(10명까지). 인원수에 따라 모습과 소리도 자랍니다
+・빛나는 선물을 열면, 그 자리 모두가 받는 경험치와 GOLD가 눈앞에 표시되고, 빛나는 리본이 풀려 하늘로 올라갑니다. 선물이 떨어질 때도 눈앞의 글자와 메뉴를 열어 두어도 들리는 소리로 알려 줍니다
+# 기타 수정
+・산타 썰매: 전투 중이나 합체 중에도 탈 수 있게 되었습니다(합체는 풀린 뒤 탑승). 자리가 다 찼을 때는 「지금은 만석입니다」라고 표시됩니다
+・VR: 왼손으로 외운 마법의 구슬이나 실이 오른손으로 옮겨 가 버리는 경우가 있던 문제를 고치고, 스틱을 기울였을 때 메뉴가 더 쉽게 열리도록 했습니다
+・오케스트라 카드에 「합주자마다 위력 증가」와 「위력 상승 최대 인원」 행을 추가했습니다
 업데이트: 2026년 12월 10일
 ・【버그】적의 HP가 줄인 뒤에 되돌아가는 경우가 있습니다. 업데이트 전부터 이어진 인스턴스에서 일어나기 쉬우니, 새 인스턴스를 만들어 다시 들어가 주세요(계속 조사 중입니다)
 ・【시험 중】하늘을 나는 산타 썰매에 탈 수 있게 되었습니다(6석). 광장의 빛나는 고리 위 작은 썰매를 만지면 탈 수 있습니다(지팡이의 「사용」도 가능). 점프하면 내려서 근처 하늘에 둥실 떠오릅니다
@@ -322,6 +338,14 @@ Update: Dec 1, 2026
 
 [ja]
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい
+更新: 2026年12月11日
+・耐久Wave の「始める Wave」を、数字で入れて選べるようになりました（メーターの上の数字を押すと、数字の板が出ます）
+・オーケストラ・ドレミファロンド・ノートを何人かで重ねた時の威力が、竜巻と同じく 1 人増えるごとに 2 倍になりました（10 人まで）。人数で見た目と音も育ちます
+・光るプレゼントを開けると、その場のみんながもらえる経験値と GOLD が目の前に出て、光るリボンがほどけて空へ昇るようになりました。落ちてきた時も、目の前の字と、メニューを開いていても聞こえる音で知らせます
+# 雑多修正
+・サンタのそり：戦いの最中や合体中でも乗れるようにしました（合体中は解いてから乗ります）。満席の時は「いま満席です」と出ます
+・VR：左手で唱えた魔法の玉や糸が右手に移ってしまうことがあったのを直し、スティックを倒した時にメニューが開きやすくなりました
+・オーケストラの札に「合奏者ごとの威力アップ」と「威力が上がる最大の人数」の行を足しました
 更新: 2026年12月10日
 ・【不具合】敵の HP が、減らしたあとに戻ってしまうことがあります。更新の前から続いている部屋で起きやすいので、新しい部屋を作って入り直してください（調べを続けています）
 ・【試験中】空を飛ぶサンタのそりに乗れるようになりました（6 席）。広場の光る輪の上の小さなそりに触れると乗れます（杖の「使う」でも）。ジャンプで降りると、近くの空にふわっと浮きます
@@ -512,6 +536,14 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡
+更新：2026年12月11日
+・耐久 Wave 的「開始 Wave」現在可以直接輸入數字來選擇了（按下拉桿上方的數字，就會出現數字鍵盤）
+・多人疊加管弦樂團、Do-Re-Mi 迴旋曲、音符時，威力和龍捲風一樣每多一人就變成 2 倍（最多 10 人）。外觀和聲音也會隨人數成長
+・打開發光的禮物後，在場大家獲得的經驗值與 GOLD 會顯示在眼前，發光的緞帶會解開並升上天空。禮物掉下來時，也會用眼前的文字和即使打開選單也聽得到的聲音通知你
+# 其他修正
+・聖誕老人的雪橇：戰鬥中或合體時也能乘坐了（會先解除合體再乘坐）。座位已滿時會顯示「目前座位已滿」
+・VR：修正了用左手詠唱的魔法的光球和絲線有時會跑到右手的問題，並讓傾倒搖桿時更容易打開選單
+・管弦樂團的卡片加上了「每位合奏者威力提升」和「威力提升的最多人數」兩行
 更新：2026年12月10日
 ・【錯誤】敵人的 HP 有時在減少後又恢復。在更新前就開著的房間較容易發生，請建立新的房間重新進入（我們仍在調查）
 ・【測試中】現在可以乘坐在空中飛行的聖誕老人雪橇了（6 個座位）。觸碰廣場發光圓環上方的小雪橇即可乘坐（法杖的「使用」也可以）。跳躍即可下來，會在附近的空中輕飄飄地浮起
