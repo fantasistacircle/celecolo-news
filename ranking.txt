@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796948527
+t 1796959453
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -138,5 +138,5 @@ PH	208	Nagomi-なごみ-	0	S3roRin	0
 PH	201	niezheti	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
+PH	200	サーニャ3	0	いちごミルク_	0
 PH	185	SAKANAKUN_紫穩	0
-PH	176	sin1228	0
