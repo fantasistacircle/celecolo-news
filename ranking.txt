@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797026432
+t 1797027120
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -70,7 +70,7 @@ A	87962	いちごミルク_
 A	74563	SAKANAKUN_紫穩
 A	70559	Akn_
 A	58295	tazunora
-g	10320209834000	niezheti
+g	10328009526800	niezheti
 g	7111417946008	sin1228
 g	6719843116040	Stella_ステラ
 g	4742443721286	SAKANAKUN_紫穩
