@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796992291
+t 1796993021
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -20,7 +20,7 @@ H	335	ウール105
 H	335	サーニャ3
 H	307	FaoraRest
 H	289	tazunora
-L	321	Akn_
+L	322	Akn_
 L	297	sin1228
 L	291	いちごミルク_
 L	256	SAKANAKUN_紫穩
