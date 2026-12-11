@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1796980413
+t 1796982544
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -18,8 +18,8 @@ H	335	SAKANAKUN_紫穩
 H	335	sin1228
 H	335	いちごミルク_
 H	335	Stella_ステラ
+H	307	FaoraRest
 H	289	tazunora
-H	289	Wíllíam
 L	317	Akn_
 L	293	sin1228
 L	286	いちごミルク_
@@ -133,10 +133,10 @@ PN	1302	るふるふ	0
 PH	999	Akn_	0
 PH	781	名もなき魔法使い	1
 PH	335	ウール105	0	サーニャ3	0	SAKANAKUN_紫穩	0	sin1228	0	いちごミルク_	0	Stella_ステラ	0
+PH	307	FaoraRest	0
 PH	289	tazunora	0	Wíllíam	0	マンモスさん 6371	0
 PH	284	兜里没钱	0
 PH	208	Nagomi-なごみ-	0	S3roRin	0
 PH	201	niezheti	0
 PH	200	nyannyako	0
 PH	200	ʚあやなɞ	0
-PH	200	くまさん01	0
