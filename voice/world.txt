@@ -1,13 +1,13 @@
 celestine-voice 1
-v 3
-at 1797075230
+v 4
+at 1797077027
 motes petal
-motes_color 1
+motes_color 2
 motes_amount 2
-bloom 1
+bloom 2
 lanterns 1
-words_ja 迷う空に、灯りがひとつ
-words_ko 헤매는 하늘에 등불 하나
-words_en A lantern drifts up to light the way.
-words_zh 迷途的天空，升起一盏灯
+words_ja 笑い声に、若葉がそよぐ
+words_ko 웃음소리에 새잎이 살랑여요
+words_en Laughter stirs the young leaves.
+words_zh 笑声里，新叶轻轻摇曳
 end
