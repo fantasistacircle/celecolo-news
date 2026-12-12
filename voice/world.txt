@@ -1,13 +1,13 @@
 celestine-voice 1
-v 6
-at 1797077928
+v 7
+at 1797079729
 motes petal
 motes_color 2
 motes_amount 3
 bloom 2
-lanterns 2
-words_ja 願いをのせて、灯りがのぼる
-words_ko 소원을 담아 등불이 올라요
-words_en Wishes rise as lanterns into the sky.
-words_zh 满载心愿，灯火升空
+lanterns 3
+words_ja 友と遊ぶ日を、灯りが待つ
+words_ko 친구와 놀 날을 등불이 기다려요
+words_en Lanterns wait for a day with friends.
+words_zh 灯火静候与友同游之日
 end
