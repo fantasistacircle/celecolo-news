@@ -1,13 +1,13 @@
 celestine-voice 1
-v 12
-at 1797091130
+v 13
+at 1797091430
 motes petal
 motes_color 1
 motes_amount 3
 bloom 3
 lanterns 3
-words_ja 想いが、花びらに乗って届きますように
-words_ko 마음이 꽃잎에 실려 닿기를
-words_en May your heart ride the petals home.
-words_zh 愿心意随花瓣传达
+words_ja この広場に、愛がふりつもる
+words_ko 이 광장에 사랑이 내려 쌓여요
+words_en Love settles softly over the plaza.
+words_zh 爱轻轻落满广场
 end
