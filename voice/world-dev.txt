@@ -1,13 +1,13 @@
 celestine-voice 1
-v 4
-at 1797038581
+v 5
+at 1797041517
 motes snow
 motes_color 7
 motes_amount 2
 bloom 0
-lanterns 1
-words_ja 銀のひとひらが、夜空から舞いおりる
-words_ko 은빛 눈송이가 하늘에서 내려와요
-words_en Silver flakes drift down from the sky
-words_zh 銀色的雪花自天空飄落
+lanterns 3
+words_ja 雪の夜を、あたたかな灯で照らす
+words_ko 눈 내리는 밤, 다정한 등불이 켜져요
+words_en Gentle lanterns glow in the snowy night
+words_zh 雪夜裡，溫柔的燈火亮起
 end
