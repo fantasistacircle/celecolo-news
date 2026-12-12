@@ -1,9 +1,13 @@
 celestine-voice 1
-v 1
-at 1797036858
-motes light
-motes_color 0
+v 2
+at 1797074930
+motes petal
+motes_color 1
 motes_amount 1
-bloom 0
+bloom 1
 lanterns 0
+words_ja 花がひとつ、ほころんだ
+words_ko 꽃 한 송이가 피어났어요
+words_en A small bloom opens in the plaza.
+words_zh 一朵小花悄然绽放
 end
