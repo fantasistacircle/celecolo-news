@@ -1,13 +1,13 @@
 celestine-voice 1
-v 4
-at 1797077027
+v 5
+at 1797077327
 motes petal
 motes_color 2
-motes_amount 2
+motes_amount 3
 bloom 2
 lanterns 1
-words_ja 笑い声に、若葉がそよぐ
-words_ko 웃음소리에 새잎이 살랑여요
-words_en Laughter stirs the young leaves.
-words_zh 笑声里，新叶轻轻摇曳
+words_ja 歓声に、花びらが舞いあがる
+words_ko 환호에 꽃잎이 흩날려요
+words_en A cheer sends the petals dancing.
+words_zh 欢呼声中，花瓣飞舞
 end
