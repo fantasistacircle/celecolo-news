@@ -1,13 +1,13 @@
 celestine-voice 1
-v 8
-at 1797080329
+v 9
+at 1797081828
 motes light
 motes_color 7
 motes_amount 3
-bloom 2
+bloom 3
 lanterns 3
-words_ja 新しい光は、空のどこかに
-words_ko 새로운 빛은 하늘 어딘가에
-words_en New light waits somewhere in the sky.
-words_zh 新的光，藏在天空某处
+words_ja ようこそ、光の広場へ
+words_ko 빛의 광장에 어서 오세요
+words_en Welcome to the plaza of light.
+words_zh 欢迎来到光之广场
 end
