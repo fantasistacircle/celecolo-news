@@ -1,13 +1,13 @@
 celestine-voice 1
-v 5
-at 1797077327
+v 6
+at 1797077928
 motes petal
 motes_color 2
 motes_amount 3
 bloom 2
-lanterns 1
-words_ja 歓声に、花びらが舞いあがる
-words_ko 환호에 꽃잎이 흩날려요
-words_en A cheer sends the petals dancing.
-words_zh 欢呼声中，花瓣飞舞
+lanterns 2
+words_ja 願いをのせて、灯りがのぼる
+words_ko 소원을 담아 등불이 올라요
+words_en Wishes rise as lanterns into the sky.
+words_zh 满载心愿，灯火升空
 end
