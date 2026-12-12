@@ -1,13 +1,9 @@
 celestine-voice 1
-v 2
-at 1797037410
-motes petal
-motes_color 1
-motes_amount 2
-bloom 2
-lanterns 2
-words_ja 花びらの宵に、灯りがともる
-words_ko 꽃잎 내리는 저녁, 등불이 켜져요
-words_en Petals drift as the lanterns wake
-words_zh 花瓣飄落，燈火漸明
+v 3
+at 1797037465
+motes light
+motes_color 0
+motes_amount 1
+bloom 0
+lanterns 0
 end
