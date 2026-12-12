@@ -1,13 +1,13 @@
 celestine-voice 1
-v 19
-at 1797106432
+v 20
+at 1797106734
 motes light
-motes_color 7
+motes_color 5
 motes_amount 3
 bloom 3
 lanterns 3
-words_ja その歓声に、星がまたたく
-words_ko 그 환호에 별이 반짝여요
-words_en The stars twinkle at your cheer.
-words_zh 那声喝彩，让星光闪烁
+words_ja その強さに、空が澄みわたる
+words_ko 그 강함에 하늘이 맑아져요
+words_en Your strength clears the sky.
+words_zh 那份强大，让天空澄澈
 end
