@@ -1,13 +1,13 @@
 celestine-voice 1
-v 17
-at 1797098631
-motes light
-motes_color 6
+v 18
+at 1797102831
+motes petal
+motes_color 1
 motes_amount 3
 bloom 3
 lanterns 3
-words_ja その強さを、空も見ている
-words_ko 그 강함을 하늘도 보고 있어요
-words_en The sky sees your strength.
-words_zh 天空也看见你的力量
+words_ja その想い、花びらにのせて
+words_ko 그 마음, 꽃잎에 실어서
+words_en Your love drifts on the petals.
+words_zh 那份心意，随花瓣飘落
 end
