@@ -1,13 +1,13 @@
 celestine-voice 1
-v 7
-at 1797045118
+v 8
+at 1797057419
 motes light
 motes_color 4
-motes_amount 2
+motes_amount 3
 bloom 2
 lanterns 3
-words_ja 淡い橙のきらめきが、花の輪を包む
-words_ko 옅은 주황빛이 꽃의 고리를 감싸요
-words_en Soft amber glimmers wrap the ring of flowers
-words_zh 淡橙的微光輕輕環繞花環
+words_ja 橙のともしびが、空いっぱいに舞う
+words_ko 주황빛 불씨가 하늘 가득 춤춰요
+words_en Amber embers dance across the whole sky
+words_zh 橙色的燈火在天空中輕舞
 end
