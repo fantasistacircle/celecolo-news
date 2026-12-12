@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797114767
+t 1797116508
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -38,8 +38,8 @@ D	999999	Stella_ステラ
 D	999999	SAKANAKUN_紫穩
 D	999999	兜里没钱
 D	999999	Absolute_Zero丨凌
+D	999999	ウール105
 D	999999	糖秋11
-D	999999	tazunora
 S	999999	sin1228
 S	999999	Wíllíam
 S	999999	Akn_
@@ -88,8 +88,8 @@ d	13268914176	Stella_ステラ
 d	12684198912	SAKANAKUN_紫穩
 d	12684197888	兜里没钱
 d	12557474816	Absolute_Zero丨凌
+d	12344166400	ウール105
 d	9743283200	糖秋11
-d	9573839872	tazunora
 s	37029917	sin1228
 s	25802378	Wíllíam
 s	18087000	Akn_
