@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797045504
+t 1797046245
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -128,7 +128,7 @@ PN	2222	SAKANAKUN_紫穩	0
 PN	2032	名もなき魔法使い	1	Wíllíam	0	マンモスさん 6371	0	niezheti	0	名もなき魔法使い	1
 PN	2018	ウール105	0
 PN	1845	MiAo 米奥	0
-PN	1669	夢梨紫穩	0
+PN	1779	夢梨紫穩	0
 PN	1549	えすゆーてぃー	0
 PH	1000	Akn_	0	sin1228	0	Stella_ステラ	0	いちごミルク_	0	夢梨紫穩	0
 PH	989	SAKANAKUN_紫穩	0
