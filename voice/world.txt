@@ -1,13 +1,13 @@
 celestine-voice 1
-v 16
-at 1797097434
+v 17
+at 1797098631
 motes light
-motes_color 4
+motes_color 6
 motes_amount 3
 bloom 3
 lanterns 3
-words_ja ようこそ。胸に、ちからが灯る
-words_ko 어서 와요. 가슴에 힘이 깃들어요
-words_en Welcome. Feel the strength glow within.
-words_zh 欢迎。心中燃起力量
+words_ja その強さを、空も見ている
+words_ko 그 강함을 하늘도 보고 있어요
+words_en The sky sees your strength.
+words_zh 天空也看见你的力量
 end
