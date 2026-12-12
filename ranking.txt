@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797080594
+t 1797081780
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -136,7 +136,7 @@ PH	391	くまさん01	0
 PH	335	ウール105	0	名もなき魔法使い	1	Absolute_Zero丨凌	0
 PH	307	FaoraRest	0
 PH	289	tazunora	0	Wíllíam	0	マンモスさん 6371	0
+PH	289	るふるふ	0
 PH	284	兜里没钱	0
-PH	257	るふるふ	0
 PH	215	よるみあ	0
 PH	208	Nagomi-なごみ-	0	S3roRin	0
