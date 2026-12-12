@@ -1,13 +1,13 @@
 celestine-voice 1
-v 5
-at 1797041517
-motes snow
-motes_color 7
+v 6
+at 1797042467
+motes petal
+motes_color 1
 motes_amount 2
-bloom 0
+bloom 2
 lanterns 3
-words_ja 雪の夜を、あたたかな灯で照らす
-words_ko 눈 내리는 밤, 다정한 등불이 켜져요
-words_en Gentle lanterns glow in the snowy night
-words_zh 雪夜裡，溫柔的燈火亮起
+words_ja 薄紅のひとひらと、縁にほころぶ花
+words_ko 연분홍 꽃잎과 가장자리에 피어나는 꽃
+words_en Pale pink petals and blossoms at the edge
+words_zh 淡紅花瓣飄落，廣場邊緣綻放花朵
 end
