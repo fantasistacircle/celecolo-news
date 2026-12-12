@@ -1,6 +1,9 @@
 [en]
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know
 Update: Dec 12, 2026
+・[Beta] The "Armillary of Voices" now stands at the north of the plaza. Write your words in its book and press "Send", and they reach the guardian of the world. The voices that arrive slowly change the motes drifting in the sky, the flowers and the lights (it takes about 2 minutes to deliver, and a few minutes for the world to change)
+・Land of Spirits: remade its effects. While you cast it, a jade light glows at the tip of your wand and a thread of light rises from your wand to above your own storm. Where several players' storms overlap, the ground turns brighter (power is unchanged)
+・Force Up: the player you cast it on now glows vermilion. The time left and their name now show at the lower left of the caster's screen
 ・More Christmas decorations. Beside the arena you'll find a big snow-covered fir tree, a pile of presents and a snowman family. The gate now has a big wreath and garlands, and candles and snowflake sigils float in the sky
 ・[Beta] New spells are hidden somewhere in the world
 ・[Beta] Still Rift: "Use" it again inside an existing zone and the zone stays as one and grows bigger, lasting 4.5 seconds longer each time. The time left shows as a band of light on the zone's edge and at the lower left of your screen (it turns yellow at 2 seconds left)
@@ -10,6 +13,10 @@ Update: Dec 12, 2026
 ・Damage from Tornadoes and music spells stacked by several players is now recorded as an equal share for everyone who stacked them
 ・Area Shield: attack boost for players inside +20% → +7%
 ・Players who stay down are now also sent to "ほうち♡" after 10 minutes
+・A "Details" stand now sits beside the Glowing Present board (each box's chance to appear, time before it flees, and reward size)
+・Numbers on the World Ranking board now show decimals (37M → 37.02M)
+・Fusion: fixed the ring and heart around a fused pair appearing away from the pair on other players' screens
+・Fixed Land of Spirits and Spear of Heaven showing as "Other" in the in-battle "Damage by spell" table
 Update: Dec 11, 2026
 ・You can now type the starting Wave for Endless Wave (press the number above the slider to open a number pad)
 ・When several players stack Orchestra, Do-Re-Mi Rondo and Music Note, the power now doubles with each extra player, just like Tornado (up to 10 players). Their looks and sound also grow with the number of players
@@ -167,6 +174,9 @@ Update: Dec 1, 2026
 [ko]
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요
 업데이트: 2026년 12월 12일
+・[테스트 중] 광장 북쪽에 「목소리의 천구의」가 생겼습니다. 책에 말을 쓰고 「전하기」를 누르면 세계의 수호자에게 전해집니다. 전해진 모두의 목소리로, 하늘에 떠다니는 빛 알갱이와 꽃, 등불이 조금씩 바뀌어 갑니다 (전해지기까지 2분쯤, 세상이 바뀌기까지 몇 분 걸립니다)
+・정령의 대지: 연출을 새로 만들었습니다. 영창하는 동안 지팡이 끝에 비취색 빛이 켜지고, 지팡이에서 자신의 폭풍 위로 빛의 실이 뻗습니다. 여러 사람의 폭풍이 겹친 곳은 밝게 물듭니다 (위력은 그대로입니다)
+・포스 업: 걸어 준 상대의 몸이 주홍색으로 빛나게 되었습니다. 건 사람의 화면 왼쪽 아래에는 남은 시간과 상대의 이름이 표시됩니다
 ・크리스마스 장식을 늘렸습니다. 투기장 옆에 눈 덮인 큰 전나무와 선물 더미, 눈사람 가족이 생겼습니다. 문에는 큰 리스와 갈런드가 걸리고, 하늘에는 촛불과 눈 결정 문양이 떠오릅니다
 ・[테스트 중] 새로운 마법이 월드 어딘가에 숨겨져 있습니다
 ・[테스트 중] 각공: 이미 있는 공간 안에 겹쳐서 「사용」하면, 공간이 하나인 채로 크게 자라고 지속 시간이 4.5초씩 늘어납니다. 남은 시간은 공간 가장자리의 빛의 띠와 화면 왼쪽 아래에 표시됩니다(남은 시간이 2초가 되면 노란색으로 바뀝니다)
@@ -176,6 +186,10 @@ Update: Dec 1, 2026
 ・여러 명이 겹친 토네이도와 음악 마법의 대미지를, 겹친 모두에게 똑같이 나누어 기록하도록 했습니다
 ・에리어 실드: 안에 있는 사람의 공격력 상승 +20% → +7%
 ・쓰러진 채로 있는 사람도 10분이 지나면 「ほうち♡」로 보내지도록 했습니다
+・빛나는 선물 안내판 옆에 「자세히」 독서대를 두었습니다 (상자별 등장 확률・도망가기까지의 시간・보상의 양)
+・세계 랭킹 판의 숫자에 소수를 붙였습니다 (10조 → 10.32조)
+・퓨전: 합체한 두 사람을 감싸는 고리와 하트가, 주변 사람에게는 두 사람의 위치에서 어긋나 보이던 것을 고쳤습니다
+・전투 중의 「기술별 대미지」 표에서 정령의 대지와 하늘의 창이 「기타」로 나오던 것을 고쳤습니다
 업데이트: 2026년 12월 11일
 ・내구 Wave의 「시작 Wave」를 숫자로 입력해서 고를 수 있게 되었어요(미터 위의 숫자를 누르면 숫자판이 나와요)
 ・오케스트라・도레미파 론도・음표를 여러 명이 겹쳤을 때의 위력이, 토네이도처럼 한 명 늘 때마다 2배가 됩니다(10명까지). 인원수에 따라 모습과 소리도 자랍니다
@@ -363,6 +377,9 @@ Update: Dec 1, 2026
 [ja]
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい
 更新: 2026年12月12日
+・【試験中】広場の北に「声の天球儀」ができました。本に言葉を書いて「とどける」を押すと、世界の守護者に届きます。届いたみんなの声で、世界の空に舞う粒や、花や灯りが少しずつ変わっていきます（届くまで 2 分ほど、世界が変わるまで数分かかります）
+・精霊の大地：演出を作り直しました。唱えている間は杖の先に翡翠の光が灯り、杖から自分の嵐の上へ光の糸が伸びます。何人かの嵐が重なった所は、明るく色づきます（威力は変わりません）
+・フォースアップ：かけた相手の体が朱色に光るようになりました。かけた人の画面の左下には、残り時間と相手の名前が出ます
 ・クリスマスの飾りを増やしました。闘技場の横に、雪をかぶった大きなもみの木とプレゼントの山、雪だるまの家族。門には大きなリースとガーランド、空にはキャンドルと雪の結晶の紋様が浮かびます
 ・【試験中】新しい魔法が、ワールドのどこかに隠されています
 ・【試験中】刻空：今ある空間の中へ重ねて「使う」と、空間が 1 つのまま大きく育ち、続く時間が 4.5 秒ずつ伸びます。残りの時間は、空間の縁の光の帯と、画面の左下に出ます（残り 2 秒で黄色に変わります）
@@ -372,6 +389,10 @@ Update: Dec 1, 2026
 ・何人かで重ねた竜巻や音魔法のダメージを、重ねた全員で等しく分けて記録するようにしました
 ・エリアシールド：中にいる人の攻撃力の上がり +20% → +7%
 ・倒れたままの人も、10 分たつと「ほうち♡」へ送られるようにしました
+・光るプレゼントの板の横に「くわしく」の書見台を置きました（箱ごとの出る確率・逃げるまでの時間・ご褒美の量）
+・世界ランキングの板の数字に小数を付けました（10兆 → 10.32兆）
+・フュージョン：合体した 2 人を包む輪とハートが、まわりの人から見て 2 人の位置からずれていたのを直しました
+・戦いの最中の「技ごとのダメージ」の表で、精霊の大地と天の矛が「その他」と出ていたのを直しました
 更新: 2026年12月11日
 ・耐久Wave の「始める Wave」を、数字で入れて選べるようになりました（メーターの上の数字を押すと、数字の板が出ます）
 ・オーケストラ・ドレミファロンド・ノートを何人かで重ねた時の威力が、竜巻と同じく 1 人増えるごとに 2 倍になりました（10 人まで）。人数で見た目と音も育ちます
@@ -573,6 +594,9 @@ Update: Dec 1, 2026
 [zh]
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡
 更新：2026年12月12日
+・【測試中】廣場北側多了「聲之天球儀」。在書上寫下話語，再按「送出」，就會傳到世界的守護者那裡。傳來的大家的聲音，會讓天空中飄舞的光粒、花和燈火一點一點地改變（送達大約需要 2 分鐘，世界改變需要幾分鐘）
+・精靈之大地：重新製作了演出。詠唱期間，魔杖前端會亮起翡翠色的光，並有一條光絲從魔杖伸向自己的風暴上方。多人的風暴重疊的地方會變得明亮（威力不變）
+・力量提升：被施放的對象身體會發出朱紅色的光。施放者的畫面左下會顯示剩餘時間和對象的名字
 ・增加了聖誕裝飾。競技場旁邊有覆著雪的大冷杉、禮物堆和雪人一家。大門掛上了大花環和彩帶，天空中浮現蠟燭和雪花的紋樣
 ・【測試中】新的魔法藏在世界的某個地方
 ・【測試中】刻空：在已有的空間內重疊「使用」時，空間會保持為一個並變大，持續時間每次延長 4.5 秒。剩餘時間會顯示在空間邊緣的光帶和畫面左下角（剩 2 秒時變成黃色）
@@ -582,6 +606,10 @@ Update: Dec 1, 2026
 ・多人疊加的龍捲風和音樂魔法的傷害，現在會平均分給所有疊加的人來記錄
 ・區域護盾：內部玩家的攻擊力提升 +20% → +7%
 ・一直倒地的玩家，現在也會在 10 分鐘後被送到「ほうち♡」
+・在發光的禮物看板旁邊放了「詳細」閱讀台（各種禮盒的出現機率・逃走前的時間・獎勵的量）
+・世界排行榜看板上的數字加上了小數（10兆 → 10.32兆）
+・融合：修正了包住合體兩人的光環和愛心，在周圍的人看來偏離兩人位置的問題
+・修正了戰鬥中的「各技能傷害」表裡，精靈之大地和天之矛顯示為「其他」的問題
 更新：2026年12月11日
 ・耐久 Wave 的「開始 Wave」現在可以直接輸入數字來選擇了（按下拉桿上方的數字，就會出現數字鍵盤）
 ・多人疊加管弦樂團、Do-Re-Mi 迴旋曲、音符時，威力和龍捲風一樣每多一人就變成 2 倍（最多 10 人）。外觀和聲音也會隨人數成長
