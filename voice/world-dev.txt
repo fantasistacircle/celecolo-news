@@ -1,13 +1,13 @@
 celestine-voice 1
-v 6
-at 1797042467
-motes petal
-motes_color 1
+v 7
+at 1797045118
+motes light
+motes_color 4
 motes_amount 2
 bloom 2
 lanterns 3
-words_ja 薄紅のひとひらと、縁にほころぶ花
-words_ko 연분홍 꽃잎과 가장자리에 피어나는 꽃
-words_en Pale pink petals and blossoms at the edge
-words_zh 淡紅花瓣飄落，廣場邊緣綻放花朵
+words_ja 淡い橙のきらめきが、花の輪を包む
+words_ko 옅은 주황빛이 꽃의 고리를 감싸요
+words_en Soft amber glimmers wrap the ring of flowers
+words_zh 淡橙的微光輕輕環繞花環
 end
