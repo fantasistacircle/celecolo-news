@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797089107
+t 1797089529
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -23,7 +23,7 @@ H	391	くまさん01
 L	323	Akn_
 L	303	sin1228
 L	297	いちごミルク_
-L	264	SAKANAKUN_紫穩
+L	268	SAKANAKUN_紫穩
 L	254	Wíllíam
 L	218	niezheti
 L	217	Stella_ステラ
