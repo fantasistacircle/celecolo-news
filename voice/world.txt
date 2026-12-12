@@ -1,13 +1,13 @@
 celestine-voice 1
-v 15
-at 1797096533
+v 16
+at 1797097434
 motes light
-motes_color 7
+motes_color 4
 motes_amount 3
 bloom 3
 lanterns 3
-words_ja 杖で、空に描いてごらん
-words_ko 지팡이로 하늘에 그려 보세요
-words_en Draw upon the sky with your wand.
-words_zh 用法杖在空中描绘吧
+words_ja ようこそ。胸に、ちからが灯る
+words_ko 어서 와요. 가슴에 힘이 깃들어요
+words_en Welcome. Feel the strength glow within.
+words_zh 欢迎。心中燃起力量
 end
