@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797099647
+t 1797100305
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -8,8 +8,8 @@ N	2487	くまさん01
 N	2261	circle___
 N	2222	SAKANAKUN_紫穩
 N	2213	Absolute_Zero丨凌
-N	2032	名もなき魔法使い	1
-N	2032	Wíllíam
+N	2213	Wíllíam
+N	2213	niezheti
 H	1000	Akn_
 H	1000	sin1228
 H	1000	Stella_ステラ
@@ -24,8 +24,8 @@ L	323	Akn_
 L	308	sin1228
 L	300	いちごミルク_
 L	268	SAKANAKUN_紫穩
-L	254	Wíllíam
-L	218	niezheti
+L	263	Wíllíam
+L	228	niezheti
 L	218	Stella_ステラ
 L	215	くまさん01
 L	207	tazunora
@@ -43,11 +43,11 @@ D	999999	tazunora
 S	999999	sin1228
 S	999999	Wíllíam
 S	999999	Akn_
+S	999999	niezheti
 S	999999	いちごミルク_
 S	999999	Chococo87
 S	999999	SAKANAKUN_紫穩
 S	999999	Nagomi-なごみ-
-S	999999	niezheti
 S	999999	くまさん01
 S	999999	Absolute_Zero丨凌
 R	999999	SAKANAKUN_紫穩
@@ -67,9 +67,9 @@ A	159547	Wíllíam
 A	146939	FaoraRest
 A	103825	名もなき魔法使い	1
 A	87962	いちごミルク_
+A	84349	niezheti
 A	74563	SAKANAKUN_紫穩
 A	70559	Akn_
-A	58295	tazunora
 g	10328009526800	niezheti
 g	7111417946008	sin1228
 g	6719843116040	Stella_ステラ
@@ -93,11 +93,11 @@ d	9573839872	tazunora
 s	37029917	sin1228
 s	25802378	Wíllíam
 s	18087000	Akn_
+s	16031451	niezheti
 s	15357893	いちごミルク_
 s	9203523	Chococo87
 s	6768717	SAKANAKUN_紫穩
 s	6565211	Nagomi-なごみ-
-s	6120341	niezheti
 s	5979605	くまさん01
 s	5899667	Absolute_Zero丨凌
 r	11977208	SAKANAKUN_紫穩
@@ -117,16 +117,16 @@ a	159547	Wíllíam
 a	146939	FaoraRest
 a	103825	名もなき魔法使い	1
 a	87962	いちごミルク_
+a	84349	niezheti
 a	74563	SAKANAKUN_紫穩
 a	70559	Akn_
-a	58295	tazunora
 PN	2527	Akn_	0
 PN	2527	いちごミルク_	0
 PN	2487	Chococo87	0	sin1228	0	くまさん01	0
 PN	2261	circle___	0
 PN	2222	SAKANAKUN_紫穩	0
-PN	2213	Absolute_Zero丨凌	0
-PN	2032	名もなき魔法使い	1	Wíllíam	0	マンモスさん 6371	0	niezheti	0
+PN	2213	Absolute_Zero丨凌	0	Wíllíam	0	niezheti	0
+PN	2032	名もなき魔法使い	1	マンモスさん 6371	0
 PN	2018	ウール105	0
 PN	1992	夢梨紫穩	0	月見里 紫織	0
 PN	1845	MiAo 米奥	0
