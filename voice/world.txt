@@ -1,13 +1,13 @@
 celestine-voice 1
-v 11
-at 1797089934
+v 12
+at 1797091130
 motes petal
-motes_color 4
+motes_color 1
 motes_amount 3
 bloom 3
 lanterns 3
-words_ja 咲いて、弾けて、空いっぱい
-words_ko 피어나고 터지며, 하늘 가득
-words_en Blooming, bursting, filling the sky.
-words_zh 绽放、迸发，满天飞舞
+words_ja 想いが、花びらに乗って届きますように
+words_ko 마음이 꽃잎에 실려 닿기를
+words_en May your heart ride the petals home.
+words_zh 愿心意随花瓣传达
 end
