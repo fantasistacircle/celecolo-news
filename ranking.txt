@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797090251
+t 1797090436
 N	2527	Akn_
 N	2527	いちごミルク_
 N	2487	Chococo87
@@ -21,7 +21,7 @@ H	989	_neA_
 H	781	名もなき魔法使い	1
 H	391	くまさん01
 L	323	Akn_
-L	303	sin1228
+L	306	sin1228
 L	298	いちごミルク_
 L	268	SAKANAKUN_紫穩
 L	254	Wíllíam
