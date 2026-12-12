@@ -1,13 +1,13 @@
 celestine-voice 1
-v 2
-at 1797074930
+v 3
+at 1797075230
 motes petal
 motes_color 1
-motes_amount 1
+motes_amount 2
 bloom 1
-lanterns 0
-words_ja 花がひとつ、ほころんだ
-words_ko 꽃 한 송이가 피어났어요
-words_en A small bloom opens in the plaza.
-words_zh 一朵小花悄然绽放
+lanterns 1
+words_ja 迷う空に、灯りがひとつ
+words_ko 헤매는 하늘에 등불 하나
+words_en A lantern drifts up to light the way.
+words_zh 迷途的天空，升起一盏灯
 end
