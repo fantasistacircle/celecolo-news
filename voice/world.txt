@@ -1,0 +1,9 @@
+celestine-voice 1
+v 1
+at 1797036858
+motes light
+motes_color 0
+motes_amount 1
+bloom 0
+lanterns 0
+end
