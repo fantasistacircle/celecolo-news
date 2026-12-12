@@ -1,9 +1,13 @@
 celestine-voice 1
-v 3
-at 1797037465
-motes light
-motes_color 0
-motes_amount 1
+v 4
+at 1797038581
+motes snow
+motes_color 7
+motes_amount 2
 bloom 0
-lanterns 0
+lanterns 1
+words_ja 銀のひとひらが、夜空から舞いおりる
+words_ko 은빛 눈송이가 하늘에서 내려와요
+words_en Silver flakes drift down from the sky
+words_zh 銀色的雪花自天空飄落
 end
