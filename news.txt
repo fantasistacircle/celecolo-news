@@ -165,6 +165,7 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
+・Contact (Discord): discord.gg/Fvs8ZY56GQ
 ・Bug fixes
 ・Fix: enemy HP stopped growing from around Wave 208
 ・Fix: sync tends to drift when clearing low Waves very quickly
@@ -368,6 +369,7 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
+・연락처 (Discord): discord.gg/Fvs8ZY56GQ
 ・버그 수정
 ・Wave 약 208 이후 적의 체력이 늘지 않던 버그 수정
 ・낮은 Wave를 빠르게 돌 때 동기화가 어긋나기 쉬운 문제 수정
@@ -584,6 +586,7 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
+・連絡先（Discord）: discord.gg/Fvs8ZY56GQ
 ・不具合修正
 ・Wave約208以降、敵の体力が増えなくなっていた不具合の修正
 ・低Waveを高速で回したときに、同期ずれが発生しやすい不具合の修正
@@ -801,6 +804,7 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
+・聯絡方式（Discord）: discord.gg/Fvs8ZY56GQ
 ・錯誤修正
 ・修正：約 Wave 208 之後敵人體力不再增加的問題
 ・修正快速刷低 Wave 時容易發生同步錯位的問題
