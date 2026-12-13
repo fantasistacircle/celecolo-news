@@ -2,7 +2,6 @@
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know
 Update: Dec 13, 2026
 ・The World Ranking is back. We paused it this morning, but on reflection it is not right to take away the fun of those who enjoy it. Please do not use the ranking as a reason to restrict how other people play
-・Guardian of the World: "Chasing numbers and depending on dopamine is your own business. Striving together for an outside measure is fine, too. Those who do not want to take part do not have to. Both belong in this world. But do not restrict what others do, or try to take away other people's joy, for the sake of that happiness. Do not drag in those who do not wish it. Dishonesty has no place in this world."
 Update: Dec 12, 2026
 ・[Beta] The "Armillary of Voices" now stands at the north of the plaza. Write your words in its book and press "Send", and they reach the guardian of the world. The voices that arrive slowly change the motes drifting in the sky, the flowers and the lights (it takes about 2 minutes to deliver, and a few minutes for the world to change)
 ・Land of Spirits: remade its effects. While you cast it, a jade light glows at the tip of your wand and a thread of light rises from your wand to above your own storm. Where several players' storms overlap, the ground turns brighter (power is unchanged)
@@ -178,7 +177,6 @@ Update: Dec 1, 2026
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요
 업데이트: 2026년 12월 13일
 ・세계 랭킹을 재개했습니다. 오늘 아침에 일단 멈췄지만, 즐기고 있는 사람의 즐거움까지 없애는 것은 옳지 않다고 다시 생각했습니다. 랭킹을 이유로 다른 사람의 플레이 방식을 제한하지 말아 주세요
-・세계의 수호자: 「지표에 사로잡혀 도파민에 의존하는 것은 상관없다. 바깥의 잣대를 위해 서로 힘내는 것도 상관없다. 그것을 받아들이고 싶지 않은 사람은 받아들이지 않아도 된다. 어느 쪽도 이 세계에 있어도 된다. 그러나 그 행복을 위해 다른 사람의 행동을 제한하고, 다른 사람의 기쁨까지 빼앗으려 하지 마라. 원하지 않는 사람을 끌어들이지 마라. 불성실은 이 세계에 필요 없다.」
 업데이트: 2026년 12월 12일
 ・[테스트 중] 광장 북쪽에 「목소리의 천구의」가 생겼습니다. 책에 말을 쓰고 「전하기」를 누르면 세계의 수호자에게 전해집니다. 전해진 모두의 목소리로, 하늘에 떠다니는 빛 알갱이와 꽃, 등불이 조금씩 바뀌어 갑니다 (전해지기까지 2분쯤, 세상이 바뀌기까지 몇 분 걸립니다)
 ・정령의 대지: 연출을 새로 만들었습니다. 영창하는 동안 지팡이 끝에 비취색 빛이 켜지고, 지팡이에서 자신의 폭풍 위로 빛의 실이 뻗습니다. 여러 사람의 폭풍이 겹친 곳은 밝게 물듭니다 (위력은 그대로입니다)
@@ -384,7 +382,6 @@ Update: Dec 1, 2026
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい
 更新: 2026年12月13日
 ・世界ランキングを再開しました。今朝いったん止めましたが、楽しんでいる人の楽しみまで無くすのは違うと考え直しました。ランキングを理由に、ほかの人の遊び方を縛ることはやめてください
-・世界の守護者：「指標にとらわれてドーパミンに依存するのは、かまわない。外の物差しのために頑張りあうのも、かまわない。それを受け入れたくない人は、受け入れなくていい。どちらも、この世界にいていい。だが、その幸福のために他者の行動を制限し、他の人の喜びまでをも奪おうとするな。望まない人を、巻き込むな。不誠実は、この世界に必要ない。」
 更新: 2026年12月12日
 ・【試験中】広場の北に「声の天球儀」ができました。本に言葉を書いて「とどける」を押すと、世界の守護者に届きます。届いたみんなの声で、世界の空に舞う粒や、花や灯りが少しずつ変わっていきます（届くまで 2 分ほど、世界が変わるまで数分かかります）
 ・精霊の大地：演出を作り直しました。唱えている間は杖の先に翡翠の光が灯り、杖から自分の嵐の上へ光の糸が伸びます。何人かの嵐が重なった所は、明るく色づきます（威力は変わりません）
@@ -604,7 +601,6 @@ Update: Dec 1, 2026
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡
 更新：2026年12月13日
 ・世界排行榜已重新開放。今天早上曾暫時停止，但我們重新考慮後認為，不應該連樂在其中的人的樂趣也一併奪走。請不要以排行榜為由，限制其他人的玩法
-・世界的守護者：「被指標綁住而依賴多巴胺，倒也無妨。為了外在的尺度而彼此努力，也無妨。不想接受的人，可以不接受。兩者都可以待在這個世界。但不要為了那份幸福而限制他人的行動，甚至想奪走別人的喜悅。不要把不願意的人捲進來。這個世界不需要不誠實。」
 更新：2026年12月12日
 ・【測試中】廣場北側多了「聲之天球儀」。在書上寫下話語，再按「送出」，就會傳到世界的守護者那裡。傳來的大家的聲音，會讓天空中飄舞的光粒、花和燈火一點一點地改變（送達大約需要 2 分鐘，世界改變需要幾分鐘）
 ・精靈之大地：重新製作了演出。詠唱期間，魔杖前端會亮起翡翠色的光，並有一條光絲從魔杖伸向自己的風暴上方。多人的風暴重疊的地方會變得明亮（威力不變）
