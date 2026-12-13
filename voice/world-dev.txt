@@ -1,13 +1,13 @@
 celestine-voice 1
-v 10
-at 1797127028
+v 11
+at 1797130682
 motes light
 motes_color 7
 motes_amount 3
 bloom 2
 lanterns 3
-words_ja 銀のまたたきが、そっと増えてゆく
-words_ko 은빛 반짝임이 살며시 늘어나요
-words_en Silver twinkles gently multiply
-words_zh 銀色微光悄悄增多
+words_ja ひとつ、またひとつ、空がきらめく
+words_ko 하나 또 하나, 하늘이 반짝여요
+words_en One by one, the sky begins to glitter
+words_zh 一顆又一顆，天空閃閃發亮
 end
