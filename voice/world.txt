@@ -1,13 +1,13 @@
 celestine-voice 1
-v 31
-at 1797156554
+v 32
+at 1797167351
 motes light
-motes_color 7
+motes_color 1
 motes_amount 2
 bloom 3
 lanterns 3
-words_ja 銀の光の粒が、花の上に灯る
-words_ko 은빛 알갱이가 꽃 위에 반짝여요
-words_en Silver motes of light glow above the flowers
-words_zh 银色光粒在花上闪烁
+words_ja 淡紅の光の粒が、花の上に舞う
+words_ko 연분홍 빛 알갱이가 꽃 위에 춤춰요
+words_en Pale pink motes dance above the flowers
+words_zh 淡粉光粒在花上飞舞
 end
