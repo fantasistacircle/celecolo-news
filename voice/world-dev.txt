@@ -1,13 +1,13 @@
 celestine-voice 1
-v 9
-at 1797124927
+v 10
+at 1797127028
 motes light
 motes_color 7
 motes_amount 3
 bloom 2
 lanterns 3
-words_ja 銀のまたたきが、夜空を満たす
-words_ko 은빛 반짝임이 밤하늘을 채워요
-words_en Silver twinkles fill the night sky
-words_zh 銀色的微光灑滿夜空
+words_ja 銀のまたたきが、そっと増えてゆく
+words_ko 은빛 반짝임이 살며시 늘어나요
+words_en Silver twinkles gently multiply
+words_zh 銀色微光悄悄增多
 end
