@@ -1,13 +1,13 @@
 celestine-voice 1
-v 34
-at 1797184147
+v 35
+at 1797201249
 motes light
-motes_color 7
-motes_amount 1
+motes_color 6
+motes_amount 2
 bloom 1
 lanterns 3
-words_ja 灯りのそばで、銀の粒がしずかに舞う
-words_ko 등불 곁에 은빛 알갱이가 조용히 춤춰요
-words_en Silver motes drift softly by the lanterns
-words_zh 银色光粒在灯旁静静飘舞
+words_ja 朝の淡い光の粒が、灯りのそばを舞う
+words_ko 아침빛 알갱이가 등불 곁을 맴돌아요
+words_en Pale morning motes drift by the lanterns
+words_zh 晨光微粒在灯旁轻轻飘舞
 end
