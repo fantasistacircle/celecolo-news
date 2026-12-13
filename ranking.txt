@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797171325
+t 1797171907
 N	2605	Akn_
 N	2563	niezheti
 N	2563	Wíllíam
@@ -23,9 +23,9 @@ H	391	くまさん01
 L	323	Akn_
 L	309	sin1228
 L	301	いちごミルク_
-L	283	Wíllíam
+L	287	Wíllíam
 L	268	SAKANAKUN_紫穩
-L	250	niezheti
+L	254	niezheti
 L	227	Stella_ステラ
 L	216	くまさん01
 L	207	tazunora
