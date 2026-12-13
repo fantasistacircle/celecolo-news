@@ -1,13 +1,13 @@
 celestine-voice 1
-v 26
-at 1797138843
-motes petal
-motes_color 5
-motes_amount 2
+v 27
+at 1797139743
+motes light
+motes_color 7
+motes_amount 3
 bloom 3
 lanterns 3
-words_ja 追い風が、旅路をやさしく運ぶ
-words_ko 순풍이 여정을 다정히 실어 가요
-words_en A fair wind carries your journey gently.
-words_zh 顺风轻轻送你启程
+words_ja 小さな驚きに、星の粒がきらめく
+words_ko 작은 놀람에 별빛이 반짝여요
+words_en A little gasp of wonder, and stardust gleams
+words_zh 一声惊叹，星尘闪烁
 end
