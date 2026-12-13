@@ -1,13 +1,13 @@
 celestine-voice 1
-v 13
-at 1797143531
+v 14
+at 1797144134
 motes light
-motes_color 5
+motes_color 7
 motes_amount 3
 bloom 2
 lanterns 3
-words_ja 水色の光が、空にゆらめく
-words_ko 물빛 반짝임이 하늘에 일렁여요
-words_en Pale water-blue lights ripple in the sky
-words_zh 水色微光在空中搖曳
+words_ja 小さな銀の光が、空にまたたく
+words_ko 작은 은빛이 하늘에 반짝여요
+words_en Small silver lights twinkle in the sky
+words_zh 小小銀光在空中閃爍
 end
