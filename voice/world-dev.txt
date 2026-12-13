@@ -1,13 +1,13 @@
 celestine-voice 1
-v 14
-at 1797144134
+v 15
+at 1797147143
 motes light
 motes_color 7
 motes_amount 3
 bloom 2
 lanterns 3
-words_ja 小さな銀の光が、空にまたたく
-words_ko 작은 은빛이 하늘에 반짝여요
-words_en Small silver lights twinkle in the sky
-words_zh 小小銀光在空中閃爍
+words_ja 夜空に、銀の星がそっと灯る
+words_ko 밤하늘에 은빛 별이 살며시 켜져요
+words_en Silver stars softly light up the sky
+words_zh 銀色星光悄悄點亮天空
 end
