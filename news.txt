@@ -1,6 +1,7 @@
 [en]
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know. The Armillary of Voices is us playfully experimenting to see whether an AI-autonomous feedback system can work well.
 Update: Dec 13, 2026
+・There is a bug in the in-battle area check: sometimes EXP (the Wave reward) is not given. It will be fixed in the next update
 ・Right now the Armillary only looks good; its features are an empty shell. We are building the real features. Please wait.
 ・The World Ranking is back. We paused it this morning, but on reflection it is not right to take away the fun of those who enjoy it. Please do not use the ranking as a reason to restrict how other people play
 Update: Dec 12, 2026
@@ -176,6 +177,7 @@ Update: Dec 1, 2026
 [ko]
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요. 목소리의 천구의는, AI 자율 피드백 시스템이 잘 동작하는지 실험 삼아 놀아 보고 있는 것입니다.
 업데이트: 2026년 12월 13일
+・전투 중 판정에 버그가 있어, 경험치(Wave 보상)가 들어오지 않을 때가 있습니다. 다음 업데이트에서 고칩니다
 ・지금의 천구의는 그래픽만 좋고, 기능은 빈 껍데기입니다. 기능을 구현하는 중입니다. 기다려 주세요.
 ・세계 랭킹을 재개했습니다. 오늘 아침에 일단 멈췄지만, 즐기고 있는 사람의 즐거움까지 없애는 것은 옳지 않다고 다시 생각했습니다. 랭킹을 이유로 다른 사람의 플레이 방식을 제한하지 말아 주세요
 업데이트: 2026년 12월 12일
@@ -381,6 +383,7 @@ Update: Dec 1, 2026
 [ja]
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。声の天球儀は、Ai自律的なフィードバックシステムがうまく動作するのか、実験的に遊んでみています。
 更新: 2026年12月13日
+・戦闘中の判定に不具合があり、経験値（Wave の報酬）が入らない時があります。次の更新で直します
 ・いまの天球儀はグラフィックがいいだけで、機能はハリボテです。機能実装中です。お待ちください。
 ・世界ランキングを再開しました。今朝いったん止めましたが、楽しんでいる人の楽しみまで無くすのは違うと考え直しました。ランキングを理由に、ほかの人の遊び方を縛ることはやめてください
 更新: 2026年12月12日
@@ -600,6 +603,7 @@ Update: Dec 1, 2026
 [zh]
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。聲之天球儀，是我們在實驗性地玩玩看 AI 自主的意見回饋系統能不能順利運作。
 更新：2026年12月13日
+・戰鬥中的判定有錯誤，有時不會獲得經驗值（Wave 的獎勵）。將在下次更新修正
 ・現在的天球儀只有畫面好看，功能只是空殼。功能正在製作中，請稍候。
 ・世界排行榜已重新開放。今天早上曾暫時停止，但我們重新考慮後認為，不應該連樂在其中的人的樂趣也一併奪走。請不要以排行榜為由，限制其他人的玩法
 更新：2026年12月12日
