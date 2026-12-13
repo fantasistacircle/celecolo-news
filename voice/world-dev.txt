@@ -1,13 +1,13 @@
 celestine-voice 1
-v 11
-at 1797130682
+v 12
+at 1797142339
 motes light
 motes_color 7
 motes_amount 3
 bloom 2
 lanterns 3
-words_ja ひとつ、またひとつ、空がきらめく
-words_ko 하나 또 하나, 하늘이 반짝여요
-words_en One by one, the sky begins to glitter
-words_zh 一顆又一顆，天空閃閃發亮
+words_ja 銀の光たちが、そっと寄りそう
+words_ko 은빛들이 살며시 곁에 머물러요
+words_en Silver lights gather softly close
+words_zh 銀色微光輕輕相依
 end
