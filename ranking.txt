@@ -1,10 +1,10 @@
 celecolo-rank 1
-t 1797176222
+t 1797178239
+N	3656	いちごミルク_
 N	3612	Stella_ステラ
 N	2605	Akn_
 N	2564	niezheti
 N	2564	Wíllíam
-N	2527	いちごミルク_
 N	2500	sin1228
 N	2487	Chococo87
 N	2487	くまさん01
@@ -20,10 +20,10 @@ H	1000	SAKANAKUN_紫穩
 H	989	_neA_
 H	781	名もなき魔法使い	1
 H	391	くまさん01
+L	355	いちごミルク_
 L	323	Akn_
 L	309	sin1228
 L	304	Stella_ステラ
-L	301	いちごミルク_
 L	287	Wíllíam
 L	268	SAKANAKUN_紫穩
 L	254	niezheti
@@ -42,9 +42,9 @@ D	999999	糖秋11
 D	999999	tazunora
 S	999999	sin1228
 S	999999	Wíllíam
+S	999999	いちごミルク_
 S	999999	niezheti
 S	999999	Akn_
-S	999999	いちごミルク_
 S	999999	Chococo87
 S	999999	SAKANAKUN_紫穩
 S	999999	Nagomi-なごみ-
@@ -70,6 +70,7 @@ A	119081	Stella_ステラ
 A	103825	名もなき魔法使い	1
 A	87962	いちごミルク_
 A	74563	SAKANAKUN_紫穩
+g	23437832919502	いちごミルク_
 g	22115517907927	Stella_ステラ
 g	10328009526800	niezheti
 g	7111417946008	sin1228
@@ -77,7 +78,6 @@ g	4742443721286	SAKANAKUN_紫穩
 g	4392236685690	Akn_
 g	4311103888224	Wíllíam
 g	2856507851016	くまさん01
-g	2828100935069	いちごミルク_
 g	2534130373397	兜里没钱
 g	2220507484068	tazunora
 d	23576381440	Akn_
@@ -92,9 +92,9 @@ d	9743283200	糖秋11
 d	9573839872	tazunora
 s	37029917	sin1228
 s	36603103	Wíllíam
+s	32071437	いちごミルク_
 s	22748948	niezheti
 s	18087000	Akn_
-s	15357893	いちごミルク_
 s	9203523	Chococo87
 s	6768717	SAKANAKUN_紫穩
 s	6565211	Nagomi-なごみ-
@@ -120,10 +120,10 @@ a	119081	Stella_ステラ
 a	103825	名もなき魔法使い	1
 a	87962	いちごミルク_
 a	74563	SAKANAKUN_紫穩
+PN	3656	いちごミルク_	0
 PN	3612	Stella_ステラ	0
 PN	2605	Akn_	0
 PN	2564	niezheti	0	Wíllíam	0
-PN	2527	いちごミルク_	0
 PN	2500	sin1228	0
 PN	2487	Chococo87	0	くまさん01	0
 PN	2261	circle___	0
