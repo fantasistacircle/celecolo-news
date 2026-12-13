@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797134329
+t 1797134766
 N	2563	niezheti
 N	2563	Wíllíam
 N	2527	Akn_
@@ -105,10 +105,10 @@ r	4381518	Absolute_Zero丨凌
 r	3316997	Akn_
 r	3012652	いちごミルク_
 r	2964897	名もなき魔法使い	1
-r	2635678	Wíllíam
+r	2636976	Wíllíam
 r	2455692	ウール105
 r	2429955	くまさん01
-r	1614416	niezheti
+r	1614834	niezheti
 r	539051	Chococo87
 a	237576	niezheti
 a	225153	sin1228
