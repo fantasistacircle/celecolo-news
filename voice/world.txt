@@ -1,13 +1,13 @@
 celestine-voice 1
-v 25
-at 1797138540
-motes light
-motes_color 3
-motes_amount 3
+v 26
+at 1797138843
+motes petal
+motes_color 5
+motes_amount 2
 bloom 3
 lanterns 3
-words_ja 魔法の光が、空にあふれる
-words_ko 마법의 빛이 하늘에 가득해요
-words_en Magic light fills the sky.
-words_zh 魔法之光洒满天空
+words_ja 追い風が、旅路をやさしく運ぶ
+words_ko 순풍이 여정을 다정히 실어 가요
+words_en A fair wind carries your journey gently.
+words_zh 顺风轻轻送你启程
 end
