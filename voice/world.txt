@@ -1,13 +1,13 @@
 celestine-voice 1
-v 30
-at 1797155050
-motes petal
-motes_color 1
+v 31
+at 1797156554
+motes light
+motes_color 7
 motes_amount 2
 bloom 3
 lanterns 3
-words_ja 淡い桜の花びらが、ふわりと舞う
-words_ko 연분홍 꽃잎이 살랑살랑 춤춰요
-words_en Soft pink petals drift gently on the air
-words_zh 淡粉花瓣轻轻飘舞
+words_ja 銀の光の粒が、花の上に灯る
+words_ko 은빛 알갱이가 꽃 위에 반짝여요
+words_en Silver motes of light glow above the flowers
+words_zh 银色光粒在花上闪烁
 end
