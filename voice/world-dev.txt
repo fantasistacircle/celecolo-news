@@ -1,13 +1,13 @@
 celestine-voice 1
-v 8
-at 1797057419
+v 9
+at 1797124927
 motes light
-motes_color 4
+motes_color 7
 motes_amount 3
 bloom 2
 lanterns 3
-words_ja 橙のともしびが、空いっぱいに舞う
-words_ko 주황빛 불씨가 하늘 가득 춤춰요
-words_en Amber embers dance across the whole sky
-words_zh 橙色的燈火在天空中輕舞
+words_ja 銀のまたたきが、夜空を満たす
+words_ko 은빛 반짝임이 밤하늘을 채워요
+words_en Silver twinkles fill the night sky
+words_zh 銀色的微光灑滿夜空
 end
