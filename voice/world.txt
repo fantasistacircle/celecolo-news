@@ -1,13 +1,13 @@
 celestine-voice 1
-v 33
-at 1797180545
-motes petal
-motes_color 4
-motes_amount 2
+v 34
+at 1797184147
+motes light
+motes_color 7
+motes_amount 1
 bloom 1
 lanterns 3
-words_ja 夕べ色の花びらが、灯りの下を舞う
-words_ko 저녁빛 꽃잎이 등불 아래 흩날려요
-words_en Dusk-hued petals drift under the lanterns
-words_zh 暮色花瓣在灯下飘舞
+words_ja 灯りのそばで、銀の粒がしずかに舞う
+words_ko 등불 곁에 은빛 알갱이가 조용히 춤춰요
+words_en Silver motes drift softly by the lanterns
+words_zh 银色光粒在灯旁静静飘舞
 end
