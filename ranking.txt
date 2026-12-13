@@ -1,11 +1,11 @@
 celecolo-rank 1
-t 1797198732
+t 1797199502
 N	3656	いちごミルク_
 N	3656	Akn_
 N	3612	Stella_ステラ
 N	3445	Wíllíam
+N	3389	niezheti
 N	3356	sin1228
-N	2974	niezheti
 N	2487	Chococo87
 N	2487	くまさん01
 N	2261	circle___
@@ -25,7 +25,7 @@ L	356	いちごミルク_
 L	336	sin1228
 L	328	Wíllíam
 L	304	Stella_ステラ
-L	280	niezheti
+L	303	niezheti
 L	268	SAKANAKUN_紫穩
 L	216	くまさん01
 L	207	tazunora
@@ -73,7 +73,7 @@ A	74563	SAKANAKUN_紫穩
 g	23437832919502	いちごミルク_
 g	22115517907927	Stella_ステラ
 g	10328009526800	niezheti
-g	9987640162034	Wíllíam
+g	9987641650734	Wíllíam
 g	7111417946008	sin1228
 g	4742443721286	SAKANAKUN_紫穩
 g	4392236685690	Akn_
@@ -123,8 +123,8 @@ a	74563	SAKANAKUN_紫穩
 PN	3656	いちごミルク_	0	Akn_	0
 PN	3612	Stella_ステラ	0
 PN	3445	Wíllíam	0
+PN	3389	niezheti	0
 PN	3356	sin1228	0
-PN	2974	niezheti	0
 PN	2487	Chococo87	0	くまさん01	0
 PN	2261	circle___	0
 PN	2222	SAKANAKUN_紫穩	0
