@@ -1,13 +1,13 @@
 celestine-voice 1
-v 32
-at 1797167351
-motes light
-motes_color 1
+v 33
+at 1797180545
+motes petal
+motes_color 4
 motes_amount 2
-bloom 3
+bloom 1
 lanterns 3
-words_ja 淡紅の光の粒が、花の上に舞う
-words_ko 연분홍 빛 알갱이가 꽃 위에 춤춰요
-words_en Pale pink motes dance above the flowers
-words_zh 淡粉光粒在花上飞舞
+words_ja 夕べ色の花びらが、灯りの下を舞う
+words_ko 저녁빛 꽃잎이 등불 아래 흩날려요
+words_en Dusk-hued petals drift under the lanterns
+words_zh 暮色花瓣在灯下飘舞
 end
