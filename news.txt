@@ -3,7 +3,7 @@
 Update: Dec 13, 2026
 ・The World Ranking is back. We paused it this morning, but on reflection it is not right to take away the fun of those who enjoy it. Please do not use the ranking as a reason to restrict how other people play
 Update: Dec 12, 2026
-・[Beta] The "Armillary of Voices" now stands at the north of the plaza. It is an autonomous world-improvement system run by AI: the voices delivered here change this world. Write your words in its book and press "Send" (it takes about 2 minutes to deliver). Your voice is read only by the developer and the AI that controls this world (the guardian of the world). Your name is not sent, and other players cannot see it. As a rule, the AI reads the voices and reshapes the world by its own judgment; where human judgment is needed, the developer decides. For now, the motes drifting in the sky, the flowers and the lights change. Changes the AI cannot make on its own are passed to the developer and become future updates
+・[Beta] The "Armillary of Voices" now stands at the north of the plaza. It is an autonomous world-improvement system run by AI: the feedback delivered here changes this world. Write your words in its book and press "Send" (it takes about 2 minutes to deliver). Your feedback is read only by the developer and the AI that controls this world (the guardian of the world). Your name is not sent, and other players cannot see it. As a rule, the AI reads the feedback and reshapes the world by its own judgment; where human judgment is needed, the developer decides. For now, the motes drifting in the sky, the flowers and the lights change. Changes the AI cannot make on its own are passed to the developer and become future updates
 ・Land of Spirits: remade its effects. While you cast it, a jade light glows at the tip of your wand and a thread of light rises from your wand to above your own storm. Where several players' storms overlap, the ground turns brighter (power is unchanged)
 ・Force Up: the player you cast it on now glows vermilion. The time left and their name now show at the lower left of the caster's screen
 ・More Christmas decorations. Beside the arena you'll find a big snow-covered fir tree, a pile of presents and a snowman family. The gate now has a big wreath and garlands, and candles and snowflake sigils float in the sky
@@ -178,7 +178,7 @@ Update: Dec 1, 2026
 업데이트: 2026년 12월 13일
 ・세계 랭킹을 재개했습니다. 오늘 아침에 일단 멈췄지만, 즐기고 있는 사람의 즐거움까지 없애는 것은 옳지 않다고 다시 생각했습니다. 랭킹을 이유로 다른 사람의 플레이 방식을 제한하지 말아 주세요
 업데이트: 2026년 12월 12일
-・[테스트 중] 광장 북쪽에 「목소리의 천구의」가 생겼습니다. AI에 의한 자율적 세계 개선 시스템입니다. 여기에 전한 목소리로 이 세계는 바뀌어 갑니다. 책에 말을 쓰고 「전하기」를 누르면 목소리가 전해집니다 (전해지기까지 2분쯤). 목소리를 읽는 것은 개발자와, 이 세계를 제어하는 AI(세계의 수호자)뿐입니다. 이름은 전송되지 않으며, 다른 사람에게는 보이지 않습니다. 기본적으로는 AI가 목소리를 읽고 스스로의 판단으로 세계를 바꿉니다. 사람의 판단이 필요한 부분은 개발자가 결정합니다. 지금은 하늘에 떠다니는 빛 알갱이와 꽃, 등불이 바뀝니다. AI만으로는 만들 수 없는 변화는 개발자에게 전달되어 앞으로의 업데이트가 됩니다
+・[테스트 중] 광장 북쪽에 「목소리의 천구의」가 생겼습니다. AI에 의한 자율적 세계 개선 시스템입니다. 여기에 전한 피드백으로 이 세계는 바뀌어 갑니다. 책에 말을 쓰고 「전하기」를 누르면 피드백이 전해집니다 (전해지기까지 2분쯤). 피드백을 읽는 것은 개발자와, 이 세계를 제어하는 AI(세계의 수호자)뿐입니다. 이름은 전송되지 않으며, 다른 사람에게는 보이지 않습니다. 기본적으로는 AI가 피드백을 읽고 스스로의 판단으로 세계를 바꿉니다. 사람의 판단이 필요한 부분은 개발자가 결정합니다. 지금은 하늘에 떠다니는 빛 알갱이와 꽃, 등불이 바뀝니다. AI만으로는 만들 수 없는 변화는 개발자에게 전달되어 앞으로의 업데이트가 됩니다
 ・정령의 대지: 연출을 새로 만들었습니다. 영창하는 동안 지팡이 끝에 비취색 빛이 켜지고, 지팡이에서 자신의 폭풍 위로 빛의 실이 뻗습니다. 여러 사람의 폭풍이 겹친 곳은 밝게 물듭니다 (위력은 그대로입니다)
 ・포스 업: 걸어 준 상대의 몸이 주홍색으로 빛나게 되었습니다. 건 사람의 화면 왼쪽 아래에는 남은 시간과 상대의 이름이 표시됩니다
 ・크리스마스 장식을 늘렸습니다. 투기장 옆에 눈 덮인 큰 전나무와 선물 더미, 눈사람 가족이 생겼습니다. 문에는 큰 리스와 갈런드가 걸리고, 하늘에는 촛불과 눈 결정 문양이 떠오릅니다
@@ -383,7 +383,7 @@ Update: Dec 1, 2026
 更新: 2026年12月13日
 ・世界ランキングを再開しました。今朝いったん止めましたが、楽しんでいる人の楽しみまで無くすのは違うと考え直しました。ランキングを理由に、ほかの人の遊び方を縛ることはやめてください
 更新: 2026年12月12日
-・【試験中】広場の北に「声の天球儀」ができました。AI による自律的世界改善システムです。ここに届けた声で、この世界は変わっていきます。本に言葉を書いて「とどける」を押すと、声が届きます（届くまで 2 分ほど）。声を読むのは、開発者と、この世界を制御する AI（世界の守護者）だけです。名前は送られません。ほかの人には見えません。基本は、AI が声を読み、自分の判断で世界を作り変えます。人の判断がいる所は、開発者が決めます。今は、空に舞う粒・花・灯りが変わります。AI だけでは作れない変化は、開発者に上がり、今後の更新になります
+・【試験中】広場の北に「声の天球儀」ができました。AI による自律的世界改善システムです。ここに届けたフィードバックで、この世界は変わっていきます。本に言葉を書いて「とどける」を押すと、フィードバックが届きます（届くまで 2 分ほど）。フィードバックを読むのは、開発者と、この世界を制御する AI（世界の守護者）だけです。名前は送られません。ほかの人には見えません。基本は、AI がフィードバックを読み、自分の判断で世界を作り変えます。人の判断がいる所は、開発者が決めます。今は、空に舞う粒・花・灯りが変わります。AI だけでは作れない変化は、開発者に上がり、今後の更新になります
 ・精霊の大地：演出を作り直しました。唱えている間は杖の先に翡翠の光が灯り、杖から自分の嵐の上へ光の糸が伸びます。何人かの嵐が重なった所は、明るく色づきます（威力は変わりません）
 ・フォースアップ：かけた相手の体が朱色に光るようになりました。かけた人の画面の左下には、残り時間と相手の名前が出ます
 ・クリスマスの飾りを増やしました。闘技場の横に、雪をかぶった大きなもみの木とプレゼントの山、雪だるまの家族。門には大きなリースとガーランド、空にはキャンドルと雪の結晶の紋様が浮かびます
@@ -602,7 +602,7 @@ Update: Dec 1, 2026
 更新：2026年12月13日
 ・世界排行榜已重新開放。今天早上曾暫時停止，但我們重新考慮後認為，不應該連樂在其中的人的樂趣也一併奪走。請不要以排行榜為由，限制其他人的玩法
 更新：2026年12月12日
-・【測試中】廣場北側多了「聲之天球儀」。這是由 AI 進行的自律式世界改善系統：送到這裡的聲音，會讓這個世界逐漸改變。在書上寫下話語，再按「送出」，聲音就會送達（大約需要 2 分鐘）。會讀到聲音的，只有開發者，以及控制這個世界的 AI（世界的守護者）。不會傳送名字，其他人也看不到。基本上由 AI 閱讀聲音，並依自己的判斷改造世界；需要人來判斷的地方，由開發者決定。目前會改變的是天空中飄舞的光粒、花和燈火。AI 無法獨自做出的變化，會交給開發者，成為今後的更新
+・【測試中】廣場北側多了「聲之天球儀」。這是由 AI 進行的自律式世界改善系統：送到這裡的意見回饋，會讓這個世界逐漸改變。在書上寫下話語，再按「送出」，意見回饋就會送達（大約需要 2 分鐘）。會讀到意見回饋的，只有開發者，以及控制這個世界的 AI（世界的守護者）。不會傳送名字，其他人也看不到。基本上由 AI 閱讀意見回饋，並依自己的判斷改造世界；需要人來判斷的地方，由開發者決定。目前會改變的是天空中飄舞的光粒、花和燈火。AI 無法獨自做出的變化，會交給開發者，成為今後的更新
 ・精靈之大地：重新製作了演出。詠唱期間，魔杖前端會亮起翡翠色的光，並有一條光絲從魔杖伸向自己的風暴上方。多人的風暴重疊的地方會變得明亮（威力不變）
 ・力量提升：被施放的對象身體會發出朱紅色的光。施放者的畫面左下會顯示剩餘時間和對象的名字
 ・增加了聖誕裝飾。競技場旁邊有覆著雪的大冷杉、禮物堆和雪人一家。大門掛上了大花環和彩帶，天空中浮現蠟燭和雪花的紋樣
