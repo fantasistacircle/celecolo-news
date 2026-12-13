@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797184531
+t 1797185085
 N	3656	いちごミルク_
 N	3656	Akn_
 N	3612	Stella_ステラ
@@ -22,7 +22,7 @@ H	781	名もなき魔法使い	1
 H	391	くまさん01
 L	359	Akn_
 L	356	いちごミルク_
-L	334	sin1228
+L	336	sin1228
 L	304	Stella_ステラ
 L	298	Wíllíam
 L	274	niezheti
