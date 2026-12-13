@@ -140,4 +140,3 @@ PH	335	ウール105	0	名もなき魔法使い	1
 PH	307	FaoraRest	0
 PH	289	tazunora	0	マンモスさん 6371	0
 PH	289	るふるふ	0
-pause 1
