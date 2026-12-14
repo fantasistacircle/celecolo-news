@@ -1,10 +1,10 @@
 celecolo-rank 1
-t 1797236408
+t 1797236720
 N	4444	Akn_
 N	4001	yumapi
 N	4001	sin1228
+N	4000	いちごミルク_
 N	3976	Stella_ステラ
-N	3691	いちごミルク_
 N	3691	くまさん01
 N	3614	Wíllíam
 N	3614	niezheti
@@ -21,7 +21,7 @@ H	989	_neA_
 H	781	名もなき魔法使い	1
 H	391	くまさん01
 L	400	Akn_
-L	359	いちごミルク_
+L	374	いちごミルク_
 L	355	sin1228
 L	337	Wíllíam
 L	313	niezheti
@@ -51,8 +51,8 @@ S	999999	SAKANAKUN_紫穩
 S	999999	Nagomi-なごみ-
 S	999999	くまさん01
 R	999999	SAKANAKUN_紫穩
-R	999999	Akn_
 R	999999	いちごミルク_
+R	999999	Akn_
 R	999999	niezheti
 R	999999	名もなき魔法使い	1
 R	999999	Wíllíam
@@ -101,8 +101,8 @@ s	6768717	SAKANAKUN_紫穩
 s	6565211	Nagomi-なごみ-
 s	5979605	くまさん01
 r	11977208	SAKANAKUN_紫穩
+r	11157022	いちごミルク_
 r	3316997	Akn_
-r	3012652	いちごミルク_
 r	3007941	niezheti
 r	2964897	名もなき魔法使い	1
 r	2917182	Wíllíam
@@ -122,14 +122,14 @@ a	97707	yumapi
 a	87962	いちごミルク_
 PN	4444	Akn_	0
 PN	4001	yumapi	0	sin1228	0
+PN	4000	いちごミルク_	0
 PN	3976	Stella_ステラ	0
-PN	3691	いちごミルク_	0	くまさん01	0
+PN	3691	くまさん01	0
 PN	3614	Wíllíam	0	niezheti	0
 PN	2487	Chococo87	0
 PN	2261	circle___	0
 PN	2222	SAKANAKUN_紫穩	0
 PN	2186	ウール105	0
-PN	2040	_啞屍_	0
 PH	1000	Akn_	0	sin1228	0	Stella_ステラ	0	いちごミルク_	0	夢梨紫穩	0	月見里 紫織	0	SAKANAKUN_紫穩	0
 PH	989	_neA_	0
 PH	781	名もなき魔法使い	1
