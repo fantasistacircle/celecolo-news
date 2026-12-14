@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797214676
+t 1797215899
 N	4444	Akn_
 N	3691	yumapi
 N	3691	sin1228
@@ -20,7 +20,7 @@ H	1000	SAKANAKUN_紫穩
 H	989	_neA_
 H	781	名もなき魔法使い	1
 H	391	くまさん01
-L	398	Akn_
+L	400	Akn_
 L	359	いちごミルク_
 L	338	sin1228
 L	328	Wíllíam
