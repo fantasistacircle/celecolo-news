@@ -1,7 +1,26 @@
 [en]
-※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know. The Armillary of Voices is us playfully experimenting to see whether an AI-autonomous feedback system can work well.
+※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know. The feedback book is us playfully experimenting to see whether an AI-autonomous feedback system can work well.
+Update: Dec 14, 2026
+・Land of Spirits: the added thorns and wind blades made its area hard to see, so it now looks the way it first did (the wand light, the thread of light and the color where storms overlap stay. Power is unchanged)
+・A Discord guide now stands to the right of the news board in the plaza. It has a QR code and a field you can copy. Please use it for contact, bug reports and chatting
+・Force Up: when you receive it from several players, the attack boosts now add up (before, only the strongest one counted)
+・Force Up: the lower left of your screen now shows the seconds left for each player you cast it on and each player who cast it on you
+・Force Up: when you receive it, a vermilion ring and sparks appear in front of you, and a sound plays right by your ears
+・Force Up: training it now also makes each cast add more time (36 seconds at Lv40, 60 seconds at Lv100)
+・Lumina Burst: power per second is now 1.25x (240→300 when you start firing; the same ratio applies as you keep firing)
+・[Beta] Settings now have "New feel" (OFF at first). Turn it ON to add vibration (VR), sound and wand light to drawing, casting, hitting and flying. You can choose how strong the vibration is. Spell power does not change
+・The feedback book at the north of the plaza: it now faces so you can read it from where you come in, and it now explains what it is for and who reads it. When you press "Send", "Feedback sent" appears right away and a light rises to the moon
+・Land of Spirits and Force Up were added to the "Old Notes" in the shop
+・Anti-cheat: banned players cannot fly, move slower and cannot use spells. Other players' spells now hit them
+# Misc fixes
+・Fixed one cause of an issue where, after joining an Endless Wave partway, you sometimes got no EXP even inside the barrier, or the outside music played
+・Fusion: fixed a bug where, while fused, both players' damage records became the same number. Damage you deal with your own spells now goes to your own record (damage from the fusion beam is split in half between the two of you)
+・Force Up: fixed the card at the lower left of the receiving player's screen staying enlarged and overlapping the card next to it
+・Force Up: on the training wall, pointing at "+All" now shows the attack boost as "before ▶ after"
+・ほうち♡: fixed the text on the buttons being hidden by the gold frame. The area you can press now matches the visible face of the button
+・The icons on the cards at the lower left of the screen now have the same position and size
+・Enemy techniques sometimes not showing on screens other than the host's: this is not fixed yet. We added logs to look into it
 Update: Dec 13, 2026
-・There is a bug in the in-battle area check: sometimes EXP (the Wave reward) is not given. It will be fixed in the next update
 ・Right now the Armillary only looks good; its features are an empty shell. We are building the real features. Please wait.
 ・The World Ranking is back. We paused it this morning, but on reflection it is not right to take away the fun of those who enjoy it. Please do not use the ranking as a reason to restrict how other people play
 Update: Dec 12, 2026
@@ -175,9 +194,28 @@ Update: Dec 1, 2026
 ・Balance adjustments
 
 [ko]
-※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요. 목소리의 천구의는, AI 자율 피드백 시스템이 잘 동작하는지 실험 삼아 놀아 보고 있는 것입니다.
+※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요. 피드백을 보내는 책은, AI 자율 피드백 시스템이 잘 동작하는지 실험 삼아 놀아 보고 있는 것입니다.
+업데이트: 2026년 12월 14일
+・정령의 대지: 가시와 바람의 칼날이 늘어나 범위가 보기 어려웠기 때문에, 처음의 모습으로 되돌렸습니다 (지팡이의 빛・빛의 실・겹친 곳이 물드는 것은 그대로입니다. 위력은 바뀌지 않습니다)
+・광장의 공지 판 오른쪽에 Discord 안내를 두었습니다. QR 코드와 복사할 수 있는 칸이 있습니다. 연락・버그 신고・잡담은 이쪽으로 와 주세요
+・포스 업: 여러 명에게서 받으면 공격력 상승이 더해지게 되었습니다 (전에는 가장 강한 1명의 몫뿐이었습니다)
+・포스 업: 화면 왼쪽 아래에, 걸어 준 상대별・나에게 걸어 준 사람별로 남은 초가 표시됩니다
+・포스 업: 받았을 때 자신의 눈앞에 주홍색 고리와 불티가 나오고, 귓가에서 소리가 납니다
+・포스 업: 단련하면 1번에 늘어나는 시간도 길어집니다 (Lv40에서 36초・Lv100에서 60초)
+・루미나 버스트: 초당 위력을 1.25배로 했습니다 (쏘기 시작할 때 240→300・계속 쏜 뒤에도 같은 비율)
+・[테스트 중] 설정에 「새로운 손맛」을 추가했습니다 (처음에는 OFF). ON으로 하면 그리기・쏘기・맞히기・날기에 진동(VR)・소리・지팡이의 빛이 더해집니다. 진동의 세기는 고를 수 있습니다. 마법의 세기는 바뀌지 않습니다
+・광장 북쪽의 피드백을 보내는 책: 들어온 곳에서 읽을 수 있는 방향으로 바꾸고, 무엇을 위한 것인지・누가 읽는지 설명을 추가했습니다. 「전하기」를 누르면 바로 「피드백을 보냈습니다」가 표시되고, 빛이 달로 올라갑니다
+・상점의 「위치의 기록」에 정령의 대지와 포스 업을 추가했습니다
+・치트 대책: BAN된 사람은 하늘을 날 수 없고, 움직임이 느려지며, 마법을 쓸 수 없습니다. 다른 사람의 마법이 맞게 됩니다
+# 기타 수정
+・도중에 내구 Wave에 들어갔을 때, 결계 안에 있는데도 경험치가 들어오지 않거나 바깥의 곡이 흐르는 경우가 있던 문제에서, 원인 하나를 고쳤습니다
+・퓨전: 합체한 동안 두 사람의 가한 피해 기록이 같은 수가 되던 문제를 고쳤습니다. 자신의 마법으로 준 피해는 자신의 기록에 붙습니다 (합체 광선의 피해는 두 사람에게 반씩 붙습니다)
+・포스 업: 받은 사람의 왼쪽 아래 카드가 커진 채 돌아오지 않고 옆 카드에 겹치던 문제를 고쳤습니다
+・포스 업: 단련의 벽에서 「+전부」를 가리켰을 때, 공격력 상승 수치가 「전 ▶ 후」로 표시되도록 했습니다
+・ほうち♡: 버튼 위의 글자가 금색 테두리에 가려지던 것을 고쳤습니다. 누를 수 있는 곳을 보이는 버튼 면에 맞췄습니다
+・화면 왼쪽 아래 카드의 아이콘 위치와 크기를 맞췄습니다
+・호스트 이외의 화면에서 적의 기술이 나오지 않는 경우가 있는 건은 아직 고쳐지지 않았습니다. 조사를 위한 기록을 추가했습니다
 업데이트: 2026년 12월 13일
-・전투 중 판정에 버그가 있어, 경험치(Wave 보상)가 들어오지 않을 때가 있습니다. 다음 업데이트에서 고칩니다
 ・지금의 천구의는 그래픽만 좋고, 기능은 빈 껍데기입니다. 기능을 구현하는 중입니다. 기다려 주세요.
 ・세계 랭킹을 재개했습니다. 오늘 아침에 일단 멈췄지만, 즐기고 있는 사람의 즐거움까지 없애는 것은 옳지 않다고 다시 생각했습니다. 랭킹을 이유로 다른 사람의 플레이 방식을 제한하지 말아 주세요
 업데이트: 2026년 12월 12일
@@ -381,9 +419,28 @@ Update: Dec 1, 2026
 ・밸런스 조정
 
 [ja]
-※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。声の天球儀は、Ai自律的なフィードバックシステムがうまく動作するのか、実験的に遊んでみています。
+※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。フィードバックを送る本は、Ai自律的なフィードバックシステムがうまく動作するのか、実験的に遊んでみています。
+更新: 2026年12月14日
+・精霊の大地：茨と風の刃が増えて範囲が見えにくかったので、最初の見た目に戻しました（杖の光・光の糸・重なった所の色づきはそのままです。威力は変わりません）
+・広場のお知らせの板の右に、Discord の案内を置きました。QR コードと、コピーできる欄があります。連絡・不具合の報告・雑談はこちらへどうぞ
+・フォースアップ：何人かから受けると、攻撃力の上がりが足し算になりました（前は、いちばん強い 1 人分だけでした）
+・フォースアップ：画面の左下に、かけた相手ごと・かけてくれた人ごとの残り秒が出ます
+・フォースアップ：受けた時、自分の目の前に朱の輪と火の粉が出て、耳もとで音が鳴ります
+・フォースアップ：鍛錬すると、1 発で伸びる時間も長くなります（Lv40 で 36 秒・Lv100 で 60 秒）
+・ルミナバースト：毎秒の威力を 1.25 倍にしました（撃ち始め 240→300・撃ち続けた後も同じ割合）
+・【試験中】設定に「新しい手触り」を足しました（はじめは OFF）。ON にすると、描く・撃つ・当たる・飛ぶに、震え（VR）・音・杖の光が足されます。震えの強さは選べます。魔法の強さは変わりません
+・広場の北の、フィードバックを送る本：入ってきた所から読める向きにして、何のための物か・誰が読むかの説明を足しました。「とどける」を押すとすぐ「フィードバックを送信しました」と出て、光が月へ昇ります
+・店の「ありかの書き付け」に、精霊の大地とフォースアップを足しました
+・チート対策：BAN された人は、空を飛べず、動きが遅くなり、魔法を使えません。ほかの人の魔法が当たるようになります
+# 雑多修正
+・途中から耐久Wave に入った時、結界の中にいるのに経験値が入らない・外の曲が流れる事がある不具合で、原因の 1 つを直しました
+・フュージョン：合体している間、与ダメージの記録が 2 人で同じ数になっていた不具合を直しました。自分の魔法で与えた分は、自分の記録に付きます（合体の光線の分は、2 人に半分ずつ付きます）
+・フォースアップ：受けた人の左下の札が、大きくなったまま戻らず隣の札に重なる不具合を直しました
+・フォースアップ：鍛錬の壁で「+全部」を指した時、攻撃力アップの数が「前 ▶ 後」で出るようにしました
+・ほうち♡：ボタンの上の字が金の縁に隠れていたのを直しました。押せる所を、見えているボタンの面に合わせました
+・画面の左下の札の、印の位置と大きさをそろえました
+・ホスト以外の画面で敵の技が出ない事がある件は、まだ直っていません。調べるための記録を足しました
 更新: 2026年12月13日
-・戦闘中の判定に不具合があり、経験値（Wave の報酬）が入らない時があります。次の更新で直します
 ・いまの天球儀はグラフィックがいいだけで、機能はハリボテです。機能実装中です。お待ちください。
 ・世界ランキングを再開しました。今朝いったん止めましたが、楽しんでいる人の楽しみまで無くすのは違うと考え直しました。ランキングを理由に、ほかの人の遊び方を縛ることはやめてください
 更新: 2026年12月12日
@@ -601,9 +658,28 @@ Update: Dec 1, 2026
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
-※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。聲之天球儀，是我們在實驗性地玩玩看 AI 自主的意見回饋系統能不能順利運作。
+※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。意見回饋之書，是我們在實驗性地玩玩看 AI 自主的意見回饋系統能不能順利運作。
+更新：2026年12月14日
+・精靈之大地：荊棘和風刃增加後範圍不易看清，所以恢復為最初的外觀（法杖的光、光絲、重疊處的著色維持不變。威力不變）
+・在廣場公告看板的右邊放了 Discord 的介紹。有 QR 碼和可以複製的欄位。聯絡、回報錯誤、閒聊都歡迎到這裡
+・力量提升：從好幾個人那裡受到時，攻擊力的提升現在會相加（以前只算最強的 1 人）
+・力量提升：畫面左下會依你施放的對象、為你施放的人，分別顯示剩餘秒數
+・力量提升：受到時，自己眼前會出現朱紅色的光環和火星，耳邊會響起聲音
+・力量提升：鍛鍊後，每 1 發延長的時間也會變長（Lv40 為 36 秒、Lv100 為 60 秒）
+・光輝爆發：每秒威力提高為 1.25 倍（開始施放時 240→300，持續施放後也是同樣的比例）
+・【測試中】設定中新增了「新的手感」（預設為 OFF）。開啟後，描繪、施放、命中、飛行時會加上震動（VR）、聲音和法杖的光。震動的強度可以選擇。魔法的強度不變
+・廣場北側的意見回饋之書：改成從進來的地方就能閱讀的方向，並加上了用途與由誰閱讀的說明。按下「送出」後會立刻顯示「已送出意見回饋」，光芒會升向月亮
+・商店的「所在的筆記」加入了精靈之大地和力量提升
+・防作弊：被 BAN 的人無法在空中飛行、移動會變慢、無法使用魔法。其他人的魔法會打中他們
+# 其他修正
+・中途加入耐久 Wave 時，明明在結界內卻有時拿不到經驗值、或播放外面的音樂的問題，修正了其中一個原因
+・融合：修正了合體期間兩人的造成傷害紀錄變成相同數字的問題。用自己的魔法造成的傷害，會計入自己的紀錄（合體光線的傷害由兩人各分一半）
+・力量提升：修正了受到者畫面左下的卡片放大後不會恢復、與旁邊卡片重疊的問題
+・力量提升：在鍛鍊之牆指向「+全部」時，攻擊力提升的數值會以「前 ▶ 後」顯示
+・ほうち♡：修正了按鈕上的文字被金色邊框遮住的問題。可以按的範圍已對齊看得到的按鈕表面
+・統一了畫面左下卡片上圖示的位置和大小
+・在主持人以外的畫面上有時不會出現敵人招式的問題，目前還沒修好。已加入用來調查的紀錄
 更新：2026年12月13日
-・戰鬥中的判定有錯誤，有時不會獲得經驗值（Wave 的獎勵）。將在下次更新修正
 ・現在的天球儀只有畫面好看，功能只是空殼。功能正在製作中，請稍候。
 ・世界排行榜已重新開放。今天早上曾暫時停止，但我們重新考慮後認為，不應該連樂在其中的人的樂趣也一併奪走。請不要以排行榜為由，限制其他人的玩法
 更新：2026年12月12日
