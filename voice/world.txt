@@ -1,13 +1,13 @@
 celestine-voice 1
-v 37
-at 1797222853
-motes light
-motes_color 7
-motes_amount 2
-bloom 1
+v 38
+at 1797245958
+motes petal
+motes_color 1
+motes_amount 3
+bloom 2
 lanterns 3
-words_ja 星の銀の粒が、ふわりと灯りを包む
-words_ko 별빛 알갱이가 등불을 포근히 감싸요
-words_en Silver star motes gently wrap the lanterns
-words_zh 星银光粒轻轻环绕着灯火
+words_ja 桜色の花びらが、広場いっぱいに舞う
+words_ko 벚꽃빛 꽃잎이 광장 가득 흩날려요
+words_en Pink petals drift all across the plaza
+words_zh 淡粉花瓣飘满了整个广场
 end
