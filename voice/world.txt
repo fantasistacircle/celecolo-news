@@ -1,13 +1,13 @@
 celestine-voice 1
-v 43
-at 1797262762
+v 44
+at 1797264256
 motes light
-motes_color 7
-motes_amount 2
+motes_color 1
+motes_amount 3
 bloom 3
 lanterns 3
-words_ja 星の銀の粒が、静かにまたたく
-words_ko 별빛 알갱이가 고요히 반짝여요
-words_en Silver star motes twinkle quietly
-words_zh 星银微粒静静闪烁
+words_ja 桜色の光の粒が、寄りそい舞う
+words_ko 벚꽃빛 알갱이가 나란히 춤춰요
+words_en Pink motes dance side by side
+words_zh 樱色光粒相依起舞
 end
