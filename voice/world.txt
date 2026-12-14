@@ -1,13 +1,13 @@
 celestine-voice 1
-v 38
-at 1797245958
-motes petal
-motes_color 1
-motes_amount 3
+v 39
+at 1797250771
+motes light
+motes_color 4
+motes_amount 2
 bloom 2
 lanterns 3
-words_ja 桜色の花びらが、広場いっぱいに舞う
-words_ko 벚꽃빛 꽃잎이 광장 가득 흩날려요
-words_en Pink petals drift all across the plaza
-words_zh 淡粉花瓣飘满了整个广场
+words_ja 夕べの淡い光が、そっと寄りそう
+words_ko 저녁빛 알갱이가 살며시 곁에 머물러요
+words_en Warm evening motes gather softly near you
+words_zh 暮色微光轻轻相伴
 end
