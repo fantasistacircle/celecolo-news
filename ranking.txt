@@ -1,11 +1,11 @@
 celecolo-rank 1
-t 1797301542
+t 1797302552
+N	5839	yumapi
 N	5783	ウール105
 N	5555	Akn_
 N	4255	sin1228
 N	4255	いちごミルク_
 N	4130	Stella_ステラ
-N	4123	yumapi
 N	4116	niezheti
 N	4060	Wíllíam
 N	4001	くまさん01
@@ -28,8 +28,8 @@ L	337	niezheti
 L	318	Stella_ステラ
 L	268	SAKANAKUN_紫穩
 L	268	くまさん01
+L	240	yumapi
 L	228	ウール105
-L	207	tazunora
 D	999999	Akn_
 D	999999	sin1228
 D	999999	Wíllíam
@@ -120,11 +120,11 @@ a	120429	くまさん01
 a	119081	Stella_ステラ
 a	103825	名もなき魔法使い	1
 a	97707	yumapi
+PN	5839	yumapi	0
 PN	5783	ウール105	0
 PN	5555	Akn_	0
 PN	4255	sin1228	0	いちごミルク_	0
 PN	4130	Stella_ステラ	0
-PN	4123	yumapi	0
 PN	4116	niezheti	0
 PN	4060	Wíllíam	0
 PN	4001	くまさん01	0
