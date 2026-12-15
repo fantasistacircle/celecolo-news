@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797292157
+t 1797294083
 N	4444	Akn_
 N	4255	sin1228
 N	4255	いちごミルク_
@@ -22,7 +22,7 @@ H	781	名もなき魔法使い	1
 H	427	兜里没钱
 L	400	Akn_
 L	386	いちごミルク_
-L	369	sin1228
+L	380	sin1228
 L	361	Wíllíam
 L	337	niezheti
 L	318	Stella_ステラ
