@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797361188
+t 1797361414
 N	7777	Akn_
 N	7777	sin1228
 N	7777	SAKANAKUN_紫穩
@@ -21,7 +21,7 @@ H	989	_neA_
 H	781	名もなき魔法使い	1
 H	427	兜里没钱
 L	552	Akn_
-L	496	sin1228
+L	497	sin1228
 L	460	いちごミルク_
 L	430	SAKANAKUN_紫穩
 L	397	niezheti
