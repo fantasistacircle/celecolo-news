@@ -1,12 +1,12 @@
 celecolo-rank 1
-t 1797340287
+t 1797340587
 N	7271	Rsk_bk
 N	7218	Stella_ステラ
 N	7194	いちごミルク_
 N	6666	sin1228
 N	6666	くまさん01
 N	6666	名もなき魔法使い	1
-N	5839	yumapi
+N	6585	yumapi
 N	5555	Akn_
 N	5178	niezheti
 N	4060	Wíllíam
@@ -27,9 +27,9 @@ L	397	niezheti
 L	365	くまさん01
 L	361	Wíllíam
 L	342	Stella_ステラ
+L	327	yumapi
 L	320	名もなき魔法使い	1
 L	268	SAKANAKUN_紫穩
-L	240	yumapi
 D	999999	sin1228
 D	999999	Akn_
 D	999999	niezheti
@@ -124,7 +124,7 @@ PN	7271	Rsk_bk	0
 PN	7218	Stella_ステラ	0
 PN	7194	いちごミルク_	0
 PN	6666	sin1228	0	くまさん01	0	名もなき魔法使い	1
-PN	5839	yumapi	0
+PN	6585	yumapi	0
 PN	5555	Akn_	0
 PN	5178	niezheti	0
 PN	4060	Wíllíam	0
