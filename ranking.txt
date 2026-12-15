@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797361680
+t 1797362206
 N	7777	Akn_
 N	7777	sin1228
 N	7777	SAKANAKUN_紫穩
@@ -24,7 +24,7 @@ L	552	Akn_
 L	497	sin1228
 L	460	いちごミルク_
 L	430	SAKANAKUN_紫穩
-L	397	niezheti
+L	398	niezheti
 L	365	くまさん01
 L	361	Wíllíam
 L	342	Stella_ステラ
