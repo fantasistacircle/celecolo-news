@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797371626
+t 1797372231
 N	7777	Akn_
 N	7777	sin1228
 N	7777	SAKANAKUN_紫穩
