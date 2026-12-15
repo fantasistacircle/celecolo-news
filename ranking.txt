@@ -1,5 +1,5 @@
 celecolo-rank 1
-t 1797325152
+t 1797331433
 N	6666	sin1228
 N	6666	くまさん01
 N	6666	名もなき魔法使い	1
@@ -9,7 +9,7 @@ N	5555	Akn_
 N	4887	niezheti
 N	4130	Stella_ステラ
 N	4060	Wíllíam
-N	2487	Chococo87
+N	3183	あいぴーち
 H	1000	Akn_
 H	1000	sin1228
 H	1000	Stella_ステラ
@@ -127,9 +127,9 @@ PN	5555	Akn_	0
 PN	4887	niezheti	0
 PN	4130	Stella_ステラ	0
 PN	4060	Wíllíam	0
+PN	3183	あいぴーち	0
 PN	2487	Chococo87	0
 PN	2261	circle___	0
-PN	2222	SAKANAKUN_紫穩	0
 PH	1000	Akn_	0	sin1228	0	Stella_ステラ	0	いちごミルク_	0	夢梨紫穩	0	月見里 紫織	0	SAKANAKUN_紫穩	0
 PH	989	_neA_	0
 PH	781	名もなき魔法使い	1
