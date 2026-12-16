@@ -1,5 +1,19 @@
 [en]
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know. The feedback book is us playfully experimenting to see whether an AI-autonomous feedback system can work well.
+Update: Dec 16, 2026
+・[Beta] New mode: "Battle of Yours". Enter from its card in the plaza, and the fight against an army goes on in a separate battlefield. Even if everyone falls, it leads into the next battle
+・You choose the strength of Battle of Yours with "Battle Level". Win all the way through and the next Level opens. Losing does not lower it
+・[Beta] 2 new spells have been added
+・[Beta] The book at the north of the plaza is now "World Chat (with an autonomous AI world-rebuilding system)". The words you write line up where everyone can see them, and the AI answers
+・World Ranking: added tables grouped by the Lv each player had when they started this season. Players who reach a higher Lv range along the way also appear in that range's table. The table for everyone stays as it was
+・Spell list: added extra cards that show, in numbers, how stacking, playing together and fusing work
+・Settings: added "Hide arena battles" (OFF at first, your own screen only)
+# Misc fixes
+・Force Up: when several players stack it, each extra player now adds a little less (+25% becomes +37% with 2 players, +46% with 3, +61% with 5, +78% with 8. With 1 player it is the same as before)
+・Force Up and Smitten: fixed the same player's effect stacking twice when they rejoined and cast it again
+・Land of Spirits: when several players overlapped it, the floor glowed white and enemies were hard to see, so the overlapping parts are now drawn as one land. Power is unchanged
+・The book at the north of the plaza: it used to say "sent" before your words had arrived. It now says so when they have really arrived, and shows the progress while sending
+・Fusion: fixed late hits from Tornado and Orchestra after a Wave ended being counted as half in the "Damage by spell" table while fused
 Update: Dec 14, 2026
 ・Land of Spirits: the added thorns and wind blades made its area hard to see, so it now looks the way it first did (the wand light, the thread of light and the color where storms overlap stay. Power is unchanged)
 ・A Discord guide now stands to the right of the news board in the plaza. It has a QR code and a field you can copy. Please use it for contact, bug reports and chatting
@@ -196,6 +210,20 @@ Update: Dec 1, 2026
 
 [ko]
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요. 피드백을 보내는 책은, AI 자율 피드백 시스템이 잘 동작하는지 실험 삼아 놀아 보고 있는 것입니다.
+업데이트: 2026년 12월 16일
+・[테스트 중] 새로운 모드 「Battle of Yours」를 추가했습니다. 광장의 카드로 들어가면, 다른 전장에서 군세와의 싸움이 이어집니다. 전원이 쓰러져도 다음 싸움으로 이어집니다
+・Battle of Yours의 세기는 「Battle Level」로 고릅니다. 끝까지 이기면 다음 Level이 열립니다. 져도 내려가지 않습니다
+・[테스트 중] 새로운 마법이 2개 늘었습니다
+・[테스트 중] 광장 북쪽의 책이 「월드 채팅 (AI 자율형 세계 재구축 시스템 탑재)」이 되었습니다. 쓴 말은 모두에게 보이는 형태로 늘어서고, AI가 답합니다
+・세계 랭킹에, 이번 시즌을 시작했을 때의 Lv별 표를 추가했습니다. 도중에 위의 Lv에 도달한 사람은 위의 표에도 함께 실립니다. 전원의 표도 그대로 남습니다
+・마법 목록에, 겹치기・합주・합체의 규칙을 숫자로 적은 보충 카드를 추가했습니다
+・설정에 「투기장 전투 숨기기」를 추가했습니다 (처음에는 OFF・자신의 화면만)
+# 기타 수정
+・포스 업: 여러 명이 겹쳤을 때, 인원이 늘수록 1명분의 추가가 작아지는 형태로 했습니다 (+25%가 2명이면 +37%・3명 +46%・5명 +61%・8명 +78%. 1명일 때는 그대로입니다)
+・포스 업과 메로메로: 걸어 준 사람이 다시 들어와 또 걸면 같은 사람의 몫이 이중으로 겹치던 것을 고쳤습니다
+・정령의 대지: 여러 명이 겹쳤을 때 바닥이 하얗게 빛나 적이 잘 보이지 않았기 때문에, 겹친 곳을 하나의 대지로 그리도록 했습니다. 위력은 바뀌지 않습니다
+・광장 북쪽의 책: 도착하기 전에 「보냈습니다」라고 나오던 것을, 정말로 도착했을 때 나오도록 했습니다. 보내는 동안은 진행 상황이 보입니다
+・퓨전: 합체 중, Wave가 끝난 뒤 늦게 들어오는 회오리・합주의 몫이 「기술별 대미지」 표에서 절반이 되던 것을 고쳤습니다
 업데이트: 2026년 12월 14일
 ・정령의 대지: 가시와 바람의 칼날이 늘어나 범위가 보기 어려웠기 때문에, 처음의 모습으로 되돌렸습니다 (지팡이의 빛・빛의 실・겹친 곳이 물드는 것은 그대로입니다. 위력은 바뀌지 않습니다)
 ・광장의 공지 판 오른쪽에 Discord 안내를 두었습니다. QR 코드와 복사할 수 있는 칸이 있습니다. 연락・버그 신고・잡담은 이쪽으로 와 주세요
@@ -422,6 +450,20 @@ Update: Dec 1, 2026
 
 [ja]
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。フィードバックを送る本は、Ai自律的なフィードバックシステムがうまく動作するのか、実験的に遊んでみています。
+更新: 2026年12月16日
+・【試験中】新しいモード「Battle of Yours」を足しました。広場の札から入ると、別の戦場で軍勢との戦いが続きます。全員が倒れても、次の戦いへ続きます
+・Battle of Yours の強さは「Battle Level」で選びます。最後まで勝ちきると、次の Level が開きます。負けても下がりません
+・【試験中】新しい魔法が 2 つ増えました
+・【試験中】広場の北の本が「ワールドチャット（AI自律型世界再構築システム付き）」になりました。書いた言葉は全員に見える形で並び、AI が答えます
+・世界ランキングに、今のシーズンを始めた時の Lv ごとの表を足しました。途中で上の Lv に届いた人は、上の表にも並びます。全員の表もそのまま残ります
+・魔法の一覧に、重ね方や合奏・合体の決まりを数で書いた補足のカードを足しました
+・設定の「動作の軽さ」に「闘技場の戦いを隠す」を足しました（はじめは OFF・自分の画面だけ）
+# 雑多修正
+・フォースアップ：何人かで重ねた時、人数が増えるほど 1 人ぶんの上乗せが小さくなる形にしました（+25% を 2 人で +37%・3 人で +46%・5 人で +61%・8 人で +78%。1 人の時は今まで通り）
+・フォースアップとメロメロ：かけた人が入り直してかけ直すと、同じ人の分が二重に重なっていたのを直しました
+・精霊の大地：何人かで重ねた時に床が白く光って敵が見えにくかったので、重なった所を 1 つの大地として描くようにしました。威力は変わりません
+・広場の北の本：届く前に「送信しました」と出ていたのを、本当に届いた時に出るようにしました。送っている間は進み具合が見えます
+・フュージョン：合体中、Wave の終わりの後に遅れて入る竜巻・合奏の分が「魔法ごとのダメージ」の表で半分になっていたのを直しました
 更新: 2026年12月14日
 ・精霊の大地：茨と風の刃が増えて範囲が見えにくかったので、最初の見た目に戻しました（杖の光・光の糸・重なった所の色づきはそのままです。威力は変わりません）
 ・広場のお知らせの板の右に、Discord の案内を置きました。QR コードと、コピーできる欄があります。連絡・不具合の報告・雑談はこちらへどうぞ
@@ -662,6 +704,20 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。意見回饋之書，是我們在實驗性地玩玩看 AI 自主的意見回饋系統能不能順利運作。
+更新：2026年12月16日
+・【測試中】新增了新模式「Battle of Yours」。從廣場的卡片進入後，會在另一個戰場持續與大軍戰鬥。即使全員倒下，也會接著進入下一場戰鬥
+・Battle of Yours 的強度用「Battle Level」選擇。一路贏到最後，就會開啟下一個 Level。輸了也不會下降
+・【測試中】新增了 2 種新魔法
+・【測試中】廣場北側的書變成了「世界聊天（附 AI 自主世界重建系統）」。寫下的話語會以所有人都看得到的形式排列，AI 會回答
+・世界排行榜新增了依本季開始時的 Lv 區分的表。途中達到更高 Lv 的人，也會同時出現在上面的表。全員的表也照樣保留
+・魔法一覽新增了補充卡片，用數字寫出重疊、合奏、合體的規則
+・設定新增了「隱藏競技場戰鬥」（預設為 OFF，只影響自己的畫面）
+# 其他修正
+・力量提升：多人重疊時，改為人數越多、每人增加的部分越小（+25% 在 2 人時為 +37%、3 人 +46%、5 人 +61%、8 人 +78%。1 人時與以前相同）
+・力量提升與迷戀：修正了施放者重新進入後再次施放時，同一人的效果會重複疊加的問題
+・精靈之大地：多人重疊時地面會發出白光、不易看清敵人，所以改為把重疊處畫成一片大地。威力不變
+・廣場北側的書：以前在送達之前就顯示「已送出」，現在改為真正送達時才顯示。傳送期間看得到進度
+・融合：修正了合體期間，Wave 結束後較晚命中的龍捲風、合奏的傷害，在「各技能傷害」表中變成一半的問題
 更新：2026年12月14日
 ・精靈之大地：荊棘和風刃增加後範圍不易看清，所以恢復為最初的外觀（法杖的光、光絲、重疊處的著色維持不變。威力不變）
 ・在廣場公告看板的右邊放了 Discord 的介紹。有 QR 碼和可以複製的欄位。聯絡、回報錯誤、閒聊都歡迎到這裡
