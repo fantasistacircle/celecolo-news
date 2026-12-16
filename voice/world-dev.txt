@@ -1,13 +1,13 @@
 celestine-voice 1
-v 15
-at 1797147143
+v 16
+at 1797412994
 motes light
 motes_color 7
 motes_amount 3
 bloom 2
 lanterns 3
-words_ja 夜空に、銀の星がそっと灯る
-words_ko 밤하늘에 은빛 별이 살며시 켜져요
-words_en Silver stars softly light up the sky
-words_zh 銀色星光悄悄點亮天空
+words_ja 
+words_ko 
+words_en 
+words_zh 
 end
