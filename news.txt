@@ -200,6 +200,7 @@ Update: Dec 1, 2026
 ・"Wand Appearance": set how your wand is twisted in your hand (PC: hold the wand + mouse wheel), and choose wands bought in the shop too
 
 ■Upcoming
+・Looking into and fixing stutter during battles
 ・Dec 15 and 16: I'll be away camping TT Development may slow down ※Updates may also stop for a while
 ・Contact (Discord): discord.gg/Fvs8ZY56GQ
 ・Bug fixes
@@ -440,6 +441,7 @@ Update: Dec 1, 2026
 ・클로버 카드 표시를 고쳤습니다
 
 ■업데이트 예정
+・전투 중 끊김 현상 조사 및 수정
 ・15일, 16일은 캠핑을 가서 없습니다TT 개발이 늦어질 수 있습니다 ※업데이트도 멈출 수 있습니다
 ・연락처 (Discord): discord.gg/Fvs8ZY56GQ
 ・버그 수정
@@ -693,6 +695,7 @@ Update: Dec 1, 2026
 ・ダメージなどの数字の上限をなくしました
 
 ■更新予定
+・戦闘中にカクつく不具合の調査・修正
 ・15、16日はキャンプに行くのでいませんTT開発が滞る可能性があります※更新もされなくなる可能性があります
 ・連絡先（Discord）: discord.gg/Fvs8ZY56GQ
 ・不具合修正
@@ -947,6 +950,7 @@ Update: Dec 1, 2026
 ・取消了傷害等數字的上限
 
 ■預定更新
+・調查並修正戰鬥中畫面卡頓的問題
 ・15、16日去露營不在TT 開發可能會停滯 ※也可能暫時不會更新
 ・聯絡方式（Discord）: discord.gg/Fvs8ZY56GQ
 ・錯誤修正
