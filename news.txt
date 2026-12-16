@@ -5,6 +5,8 @@ Update: Dec 16, 2026
 ・[Beta] New mode: "Battle of Yours". Enter from its card in the plaza, and the fight against an army goes on in a separate battlefield. Even if everyone falls, it leads into the next battle
 ・You choose the strength of Battle of Yours with "Battle Level". Win all the way through and the next Level opens. Losing does not lower it
 ・[Beta] 2 new spells have been added
+・The 2 new spells: fixed a bug where part of their effect did not change even after training. Training you have already done now counts as it is
+・The book of one of the new spells has been taken off the shop shelf. If you have already learned it, you can keep using it
 ・[Beta] The book at the north of the plaza is now "World Chat (with an autonomous AI world-rebuilding system)". The words you write line up where everyone can see them, and the AI answers
 ・World Ranking: added tables grouped by the Lv each player had when they started this season. Players who reach a higher Lv range along the way also appear in that range's table. The table for everyone stays as it was
 ・Spell list: added extra cards that show, in numbers, how stacking, playing together and fusing work
@@ -217,6 +219,8 @@ Update: Dec 1, 2026
 ・[테스트 중] 새로운 모드 「Battle of Yours」를 추가했습니다. 광장의 카드로 들어가면, 다른 전장에서 군세와의 싸움이 이어집니다. 전원이 쓰러져도 다음 싸움으로 이어집니다
 ・Battle of Yours의 세기는 「Battle Level」로 고릅니다. 끝까지 이기면 다음 Level이 열립니다. 져도 내려가지 않습니다
 ・[테스트 중] 새로운 마법이 2개 늘었습니다
+・새로운 마법 2개: 단련해도 효과의 일부가 바뀌지 않던 문제를 고쳤습니다. 이미 단련한 만큼도 그대로 적용됩니다
+・새로운 마법 중 1개의 책을 상점 선반에서 내렸습니다. 이미 익힌 사람은 그대로 쓸 수 있습니다
 ・[테스트 중] 광장 북쪽의 책이 「월드 채팅 (AI 자율형 세계 재구축 시스템 탑재)」이 되었습니다. 쓴 말은 모두에게 보이는 형태로 늘어서고, AI가 답합니다
 ・세계 랭킹에, 이번 시즌을 시작했을 때의 Lv별 표를 추가했습니다. 도중에 위의 Lv에 도달한 사람은 위의 표에도 함께 실립니다. 전원의 표도 그대로 남습니다
 ・마법 목록에, 겹치기・합주・합체의 규칙을 숫자로 적은 보충 카드를 추가했습니다
@@ -459,6 +463,8 @@ Update: Dec 1, 2026
 ・【試験中】新しいモード「Battle of Yours」を足しました。広場の札から入ると、別の戦場で軍勢との戦いが続きます。全員が倒れても、次の戦いへ続きます
 ・Battle of Yours の強さは「Battle Level」で選びます。最後まで勝ちきると、次の Level が開きます。負けても下がりません
 ・【試験中】新しい魔法が 2 つ増えました
+・新しい魔法 2 つ：鍛錬しても、効果の一部が変わらなかった不具合を直しました。もう鍛錬した分も、そのまま効きます
+・新しい魔法のうち 1 つの本を、店の棚から外しました。すでに覚えた人は、そのまま使えます
 ・【試験中】広場の北の本が「ワールドチャット（AI自律型世界再構築システム付き）」になりました。書いた言葉は全員に見える形で並び、AI が答えます
 ・世界ランキングに、今のシーズンを始めた時の Lv ごとの表を足しました。途中で上の Lv に届いた人は、上の表にも並びます。全員の表もそのまま残ります
 ・魔法の一覧に、重ね方や合奏・合体の決まりを数で書いた補足のカードを足しました
@@ -715,6 +721,8 @@ Update: Dec 1, 2026
 ・【測試中】新增了新模式「Battle of Yours」。從廣場的卡片進入後，會在另一個戰場持續與大軍戰鬥。即使全員倒下，也會接著進入下一場戰鬥
 ・Battle of Yours 的強度用「Battle Level」選擇。一路贏到最後，就會開啟下一個 Level。輸了也不會下降
 ・【測試中】新增了 2 種新魔法
+・2 種新魔法：修正了鍛鍊後，部分效果仍然不變的問題。已經鍛鍊的部分也會直接生效
+・新魔法中有 1 種的書已從商店的架上撤下。已經學會的人可以照常使用
 ・【測試中】廣場北側的書變成了「世界聊天（附 AI 自主世界重建系統）」。寫下的話語會以所有人都看得到的形式排列，AI 會回答
 ・世界排行榜新增了依本季開始時的 Lv 區分的表。途中達到更高 Lv 的人，也會同時出現在上面的表。全員的表也照樣保留
 ・魔法一覽新增了補充卡片，用數字寫出重疊、合奏、合體的規則
