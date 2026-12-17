@@ -2,6 +2,9 @@
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know.
 Update: Dec 17, 2026
 ・For about a month, I have kept developing this world using AI, but I get the feeling that today's latest AI is not yet capable enough to be trusted with essential, autonomous work. So, here's hoping for the AI of future generations! With that, I'm ending development of this game for now! Thank you for enjoying this unique, hands-on game world where you can draw magic and play! There were plenty of flaws, but it was a good month! I have a feeling that AI built on far more wonderful ideas will appear someday, so while waiting for that, I'm thinking of leaving this world as it is for now, as a place where you can look at the results of a technology still in development! I may keep fixing miscellaneous bugs, but whether I'll add new features is unknown! (It depends on my mood...)
+・Endless Wave: on some players' screens the Wave fell hundreds behind, and enemy attacks stopped appearing. Old data was piling up and arriving late, so the way the host sends the Wave, enemies and boss attacks has been rebuilt
+・Instances opened before this update keep the old way of sending. The new one starts in a new instance
+・Menus and boards now take less processing on your device
 ・The first load is lighter: the world download went from 372 MB to 271 MB
 ・Battle of Yours has been taken out for now, because it made the first load too long
 ・In instances opened before this update, Battle of Yours may still be running, and what you see there may not match for people who join now. This does not happen in a new instance
@@ -132,7 +135,7 @@ Update: Dec 8, 2026
 ・After casting "My name is——!", the bottom-left effects list now shows the seconds left until MP starts to recover
 ・The Clover card now has a "No MP regen if paired" row, so you can always see how long MP stays stopped while in Sugar
 ・[Beta] During a battle, a player inside the battle area who uses no magic at all for 10 minutes (no casting, no damage to enemies, no summons out, no healing or shielding friends) is sent to "ほうち♡", a small hut outside the arena (a notice appears at 9 minutes; you can walk out of the hut)
-・Past Wave 210 (Hard: past 208), enemy HP now grows in a straight line, +2% per Wave. Bosses that used to stop at 500 million now keep growing
+・Past Wave 210 (Hard: past 208), enemy HP now grows in a straight line: each Wave adds the same amount, 2% of the HP at Wave 210 (Hard: 208). Bosses that used to stop at 500 million now keep growing
 ・The effect that lets you survive one hit at full HP now works once every 60 seconds. When it is ready, a star glows at the right end of your HP bar
 ・In VR, you can now also open and close the menu by pushing the right stick up or down
 ・The +5% EXP for players below 10th place in the Lv ranking is paused for now
@@ -225,6 +228,9 @@ Update: Dec 1, 2026
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요.
 업데이트: 2026년 12월 17일
 ・약 한 달 동안 AI를 활용해 계속 개발해 왔지만, 지금 시대의 최신 AI는 아직 본질적이고 자율적인 작업을 맡길 수 있을 만큼 고성능은 아닌 것 같습니다. 그런 느낌이 들어서, 후세의 AI에 기대를! 그래서 일단 이 게임의 개발을 종료합니다! 마법을 그리며 놀 수 있는 유니크한 체험형 게임 월드를 즐겨 주셔서 고맙습니다! 부족한 점도 여러 가지 있었지만, 좋은 한 달이었습니다! 앞으로는 더 훌륭한 사상을 활용하는 AI도 나타날 것 같으니, 그것을 기다리면서, 발전 중인 기술의 성과를 바라볼 수 있는 장소로서 일단 이 월드는 그대로 둘까 생각하고 있습니다! 자잘한 버그 수정 등은 계속할지도 모르지만, 새로운 기능을 넣을지는 알 수 없습니다! (기분에 따라서...)
+・내구 Wave: 일부 플레이어의 화면에서 Wave가 수백 개나 뒤처지고, 적의 공격이 나오지 않는 일이 있었습니다. 오래된 정보가 쌓여 늦게 도착하고 있었기 때문에, 호스트가 Wave·적·보스의 공격을 보내는 방식을 새로 만들었습니다
+・업데이트 전부터 이어진 인스턴스는 이전 방식 그대로입니다. 새 인스턴스부터 바뀝니다
+・메뉴와 게시판의 처리를 가볍게 했습니다
 ・첫 로딩을 가볍게 했습니다: 월드 다운로드 크기 372MB → 271MB
 ・Battle of Yours는 첫 로딩이 너무 길어지는 원인이어서 일단 뺐습니다
 ・업데이트 전부터 이어진 인스턴스에는 Battle of Yours가 남아 있어, 새로 들어온 사람과 보이는 것이 어긋날 수 있습니다. 새 인스턴스에서는 일어나지 않습니다
@@ -355,7 +361,7 @@ Update: Dec 1, 2026
 ・「내 이름은――!」을 쓴 뒤 MP가 회복되지 않는 동안, 왼쪽 아래 효과 목록에 남은 초가 나오도록 했습니다
 ・클로버 카드에 「커플 중 MP 회복 없음」 줄을 넣었습니다 (커플 중에 MP가 몇 초 회복되지 않는지 늘 보입니다)
 ・[테스트 중] 전투 중에 전투 구역 안에서 10분 동안 마법을 전혀 쓰지 않은 사람(마법 쓰기・적에게 대미지 주기・소환한 것 내보내기・회복이나 실드로 동료 돕기를 하나도 하지 않은 사람)은, 투기장 밖의 작은 집 「ほうち♡」로 보내집니다 (9분에 알림이 나옵니다. 집에서는 걸어서 나갈 수 있습니다)
-・Wave 210 이후(Hard는 208 이후) 적의 체력이 Wave마다 2%씩 일정하게 늘어나도록 했습니다. 지금까지 5억에서 멈추던 보스도 늘어납니다
+・Wave 210 이후(Hard는 208 이후) 적의 체력이 일정하게 늘어나도록 했습니다. Wave마다 Wave 210(Hard는 208) 때 체력의 2%만큼, 늘 같은 양이 더해집니다. 지금까지 5억에서 멈추던 보스도 늘어납니다
 ・HP가 가득 찼을 때 한 방을 버티는 효과는 60초에 한 번이 되었습니다. 버틸 수 있을 때는 HP 바 오른쪽 끝에 별이 빛납니다
 ・VR에서는 오른쪽 스틱을 위나 아래로 밀어도 메뉴를 열고 닫을 수 있게 했습니다
 ・Lv 랭킹 10위보다 아래인 분의 EXP +5%는 잠시 중단했습니다
@@ -478,6 +484,9 @@ Update: Dec 1, 2026
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。
 更新: 2026年12月17日
 ・約１か月ほど、AIを用いた継続開発を行ってきましたが、今の時代の最新AIは、まだ本質的で自律的な作業をまかせられるほど、高性能じゃない気がする。そんな気がしたので、また後世のAIに期待！ということで、ひとまずこのゲームの開発を終了します！魔法を描いて遊べる！ユニークな体験型ゲームワールドを楽しんでくれてありがとう！不備もいろいろございましたが、よい１か月となりました！今後はもっと素晴らしい思想を活用するＡＩも現れる気がするので、それを待ちながら、発展途上の技術成果を眺められる場所、ということで、ひとまずこのワールドは放置しようかなぁとは考えています！雑多な不具合修正等は、続けるかもしれませんが、新機能は実装するかは不明です！（気分次第ということで...）
+・耐久Wave：人によって、画面の Wave が何百も遅れ、敵の攻撃が出なくなることがありました。古い情報が溜まって遅れて届いていたため、ホストが Wave・敵・ボスの攻撃を送る仕組みを作り直しました
+・更新の前から続いている部屋は、前の仕組みのままです。新しい部屋から変わります
+・メニューや板の処理を軽くしました
 ・初回の読み込みを軽くしました：ワールドのダウンロードの大きさ 372MB → 271MB
 ・Battle of Yours は、初回の読み込みが長くなりすぎるため、一旦外しました
 ・更新の前から続いている部屋には Battle of Yours が残っていて、新しく入った人と見える物が食い違うことがあります。新しい部屋では起きません
@@ -608,7 +617,7 @@ Update: Dec 1, 2026
 ・「我が名は――！」を撃ったあと MP が戻らない間、左下の効果欄に残りの秒が出るようにしました
 ・クローバーのカードに「お砂糖中のMPが戻らない」の行を足しました（お砂糖中に何秒 MP が戻らないかが、いつも見えます）
 ・【試験中】戦いの最中に、戦いの場の中で10分間、魔法を何も使っていない人（唱える・敵にダメージを与える・呼び出したものを出す・回復や盾で仲間を助ける、のどれもしていない人）は、闘技場の外の小屋「ほうち♡」へ送られます（9分で知らせが出ます。小屋からは歩いて出られます）
-・Wave 210 より先（Hard は 208 より先）の敵の体力を、1 Wave ごとに 2% ずつまっすぐ伸びるようにしました。これまで 5 億で止まっていたボスも伸びます
+・Wave 210 より先（Hard は 208 より先）の敵の体力を、まっすぐ伸びるようにしました。1 Wave ごとに、Wave 210（Hard は 208）の時の体力の 2% を、毎回同じ量だけ足します。これまで 5 億で止まっていたボスも伸びます
 ・HP が満タンの時に一撃を耐える効果は、60 秒に 1 回になりました。耐えられる時は HP バーの右端に星が灯ります
 ・VR では、右スティックを上か下に倒してもメニューを開け閉めできるようになりました
 ・Lvランキングの10位より下の方の EXP +5% は、いったん取りやめました
@@ -745,6 +754,9 @@ Update: Dec 1, 2026
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。
 更新：2026年12月17日
 ・這大約一個月以來，我一直使用 AI 持續開發，但我覺得這個時代最新的 AI，性能還沒有高到可以把本質性、自主性的工作交給它。既然有這種感覺，就期待後世的 AI 吧！因此，這個遊戲的開發暫時告一段落！感謝大家享受這個可以畫出魔法來玩的、獨特的體驗型遊戲世界！雖然有許多不完善的地方，但這是很棒的一個月！我覺得今後會出現運用更美好思想的 AI，所以在等待的同時，我打算暫時把這個世界放著，作為一個可以觀看發展中技術成果的地方！零碎的錯誤修正等或許會繼續，但會不會加入新功能還不知道！（看心情囉...）
+・耐久 Wave：部分玩家的畫面曾出現 Wave 落後數百、敵人的攻擊不再出現的情況。原因是舊資料不斷堆積、延遲送達，因此重新製作了主持人傳送 Wave、敵人與首領攻擊的方式
+・更新前就開著的房間仍是舊的方式。從新的房間開始改變
+・減輕了選單與看板的處理
 ・減輕了首次載入：世界的下載大小 372MB → 271MB
 ・Battle of Yours 會使首次載入過久，因此暫時移除
 ・更新前就開著的房間裡仍留有 Battle of Yours，與新進入的人看到的內容可能不一致。新的房間不會發生
@@ -875,7 +887,7 @@ Update: Dec 1, 2026
 ・施放「吾名乃——！」之後 MP 不回復的期間，左下的效果欄會顯示剩餘秒數
 ・幸運草卡片新增了「情侶中 MP 不回復」這一行（隨時都能看到情侶中 MP 不回復幾秒）
 ・【測試中】戰鬥中，在戰鬥區域內 10 分鐘完全沒有使用魔法的玩家（沒有施放、沒有對敵人造成傷害、沒有放出召喚物、也沒有用治療或護盾幫助同伴），會被送到競技場外的小屋「ほうち♡」（9 分鐘時會出現提示。可以從小屋走出來）
-・Wave 210 之後（Hard 為 208 之後），敵人的體力改為每個 Wave 直線增加 2%。之前停在 5 億的首領也會繼續增加
+・Wave 210 之後（Hard 為 208 之後），敵人的體力改為直線增加：每個 Wave 固定增加 Wave 210（Hard 為 208）時體力的 2%。之前停在 5 億的首領也會繼續增加
 ・HP 全滿時撐住一擊的效果，改為每 60 秒一次。可以撐住時，HP 條右端會亮起一顆星
 ・VR 中，把右搖桿往上或往下推也能開關選單
 ・Lv 排行榜第 10 名以下的玩家 EXP +5%，暫時取消
