@@ -1,5 +1,5 @@
 [en]
-※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know. The feedback book is us playfully experimenting to see whether an AI-autonomous feedback system can work well.
+※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know.
 Update: Dec 17, 2026
 ・The first load is lighter: the world download went from 372 MB to 271 MB
 ・Battle of Yours has been taken out for now, because it made the first load too long
@@ -214,16 +214,14 @@ Update: Dec 1, 2026
 
 ■Upcoming
 ・Looking into and fixing stutter during battles
-・Dec 15 and 16: I'll be away camping TT Development may slow down ※Updates may also stop for a while
 ・Contact (Discord): discord.gg/Fvs8ZY56GQ
 ・Bug fixes
-・Fix: enemy HP stopped growing from around Wave 208
 ・Fix: sync tends to drift when clearing low Waves very quickly
 ・Better play experience
 ・Balance adjustments
 
 [ko]
-※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요. 피드백을 보내는 책은, AI 자율 피드백 시스템이 잘 동작하는지 실험 삼아 놀아 보고 있는 것입니다.
+※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요.
 업데이트: 2026년 12월 17일
 ・첫 로딩을 가볍게 했습니다: 월드 다운로드 크기 372MB → 271MB
 ・Battle of Yours는 첫 로딩이 너무 길어지는 원인이어서 일단 뺐습니다
@@ -468,16 +466,14 @@ Update: Dec 1, 2026
 
 ■업데이트 예정
 ・전투 중 끊김 현상 조사 및 수정
-・15일, 16일은 캠핑을 가서 없습니다TT 개발이 늦어질 수 있습니다 ※업데이트도 멈출 수 있습니다
 ・연락처 (Discord): discord.gg/Fvs8ZY56GQ
 ・버그 수정
-・Wave 약 208 이후 적의 체력이 늘지 않던 버그 수정
 ・낮은 Wave를 빠르게 돌 때 동기화가 어긋나기 쉬운 문제 수정
 ・플레이 경험 향상
 ・밸런스 조정
 
 [ja]
-※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。フィードバックを送る本は、Ai自律的なフィードバックシステムがうまく動作するのか、実験的に遊んでみています。
+※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。
 更新: 2026年12月17日
 ・初回の読み込みを軽くしました：ワールドのダウンロードの大きさ 372MB → 271MB
 ・Battle of Yours は、初回の読み込みが長くなりすぎるため、一旦外しました
@@ -735,17 +731,15 @@ Update: Dec 1, 2026
 
 ■更新予定
 ・戦闘中にカクつく不具合の調査・修正
-・15、16日はキャンプに行くのでいませんTT開発が滞る可能性があります※更新もされなくなる可能性があります
 ・連絡先（Discord）: discord.gg/Fvs8ZY56GQ
 ・不具合修正
-・Wave約208以降、敵の体力が増えなくなっていた不具合の修正
 ・低Waveを高速で回したときに、同期ずれが発生しやすい不具合の修正
 ・ユーザー体験の向上
 ・バランス調整
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
-※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。意見回饋之書，是我們在實驗性地玩玩看 AI 自主的意見回饋系統能不能順利運作。
+※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。
 更新：2026年12月17日
 ・減輕了首次載入：世界的下載大小 372MB → 271MB
 ・Battle of Yours 會使首次載入過久，因此暫時移除
@@ -1003,10 +997,8 @@ Update: Dec 1, 2026
 
 ■預定更新
 ・調查並修正戰鬥中畫面卡頓的問題
-・15、16日去露營不在TT 開發可能會停滯 ※也可能暫時不會更新
 ・聯絡方式（Discord）: discord.gg/Fvs8ZY56GQ
 ・錯誤修正
-・修正：約 Wave 208 之後敵人體力不再增加的問題
 ・修正快速刷低 Wave 時容易發生同步錯位的問題
 ・提升遊玩體驗
 ・平衡調整
