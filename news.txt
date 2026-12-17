@@ -1,6 +1,7 @@
 [en]
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know.
 Update: Dec 17, 2026
+・For about a month, I have kept developing this world using AI, but I get the feeling that today's latest AI is not yet capable enough to be trusted with essential, autonomous work. So, here's hoping for the AI of future generations! With that, I'm ending development of this game for now! Thank you for enjoying this unique, hands-on game world where you can draw magic and play! There were plenty of flaws, but it was a good month! I have a feeling that AI built on far more wonderful ideas will appear someday, so while waiting for that, I'm thinking of leaving this world as it is for now, as a place where you can look at the results of a technology still in development! I may keep fixing miscellaneous bugs, but whether I'll add new features is unknown! (It depends on my mood...)
 ・The first load is lighter: the world download went from 372 MB to 271 MB
 ・Battle of Yours has been taken out for now, because it made the first load too long
 ・In instances opened before this update, Battle of Yours may still be running, and what you see there may not match for people who join now. This does not happen in a new instance
@@ -223,6 +224,7 @@ Update: Dec 1, 2026
 [ko]
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요.
 업데이트: 2026년 12월 17일
+・약 한 달 동안 AI를 활용해 계속 개발해 왔지만, 지금 시대의 최신 AI는 아직 본질적이고 자율적인 작업을 맡길 수 있을 만큼 고성능은 아닌 것 같습니다. 그런 느낌이 들어서, 후세의 AI에 기대를! 그래서 일단 이 게임의 개발을 종료합니다! 마법을 그리며 놀 수 있는 유니크한 체험형 게임 월드를 즐겨 주셔서 고맙습니다! 부족한 점도 여러 가지 있었지만, 좋은 한 달이었습니다! 앞으로는 더 훌륭한 사상을 활용하는 AI도 나타날 것 같으니, 그것을 기다리면서, 발전 중인 기술의 성과를 바라볼 수 있는 장소로서 일단 이 월드는 그대로 둘까 생각하고 있습니다! 자잘한 버그 수정 등은 계속할지도 모르지만, 새로운 기능을 넣을지는 알 수 없습니다! (기분에 따라서...)
 ・첫 로딩을 가볍게 했습니다: 월드 다운로드 크기 372MB → 271MB
 ・Battle of Yours는 첫 로딩이 너무 길어지는 원인이어서 일단 뺐습니다
 ・업데이트 전부터 이어진 인스턴스에는 Battle of Yours가 남아 있어, 새로 들어온 사람과 보이는 것이 어긋날 수 있습니다. 새 인스턴스에서는 일어나지 않습니다
@@ -475,6 +477,7 @@ Update: Dec 1, 2026
 [ja]
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。
 更新: 2026年12月17日
+・約１か月ほど、AIを用いた継続開発を行ってきましたが、今の時代の最新AIは、まだ本質的で自律的な作業をまかせられるほど、高性能じゃない気がする。そんな気がしたので、また後世のAIに期待！ということで、ひとまずこのゲームの開発を終了します！魔法を描いて遊べる！ユニークな体験型ゲームワールドを楽しんでくれてありがとう！不備もいろいろございましたが、よい１か月となりました！今後はもっと素晴らしい思想を活用するＡＩも現れる気がするので、それを待ちながら、発展途上の技術成果を眺められる場所、ということで、ひとまずこのワールドは放置しようかなぁとは考えています！雑多な不具合修正等は、続けるかもしれませんが、新機能は実装するかは不明です！（気分次第ということで...）
 ・初回の読み込みを軽くしました：ワールドのダウンロードの大きさ 372MB → 271MB
 ・Battle of Yours は、初回の読み込みが長くなりすぎるため、一旦外しました
 ・更新の前から続いている部屋には Battle of Yours が残っていて、新しく入った人と見える物が食い違うことがあります。新しい部屋では起きません
@@ -741,6 +744,7 @@ Update: Dec 1, 2026
 [zh]
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。
 更新：2026年12月17日
+・這大約一個月以來，我一直使用 AI 持續開發，但我覺得這個時代最新的 AI，性能還沒有高到可以把本質性、自主性的工作交給它。既然有這種感覺，就期待後世的 AI 吧！因此，這個遊戲的開發暫時告一段落！感謝大家享受這個可以畫出魔法來玩的、獨特的體驗型遊戲世界！雖然有許多不完善的地方，但這是很棒的一個月！我覺得今後會出現運用更美好思想的 AI，所以在等待的同時，我打算暫時把這個世界放著，作為一個可以觀看發展中技術成果的地方！零碎的錯誤修正等或許會繼續，但會不會加入新功能還不知道！（看心情囉...）
 ・減輕了首次載入：世界的下載大小 372MB → 271MB
 ・Battle of Yours 會使首次載入過久，因此暫時移除
 ・更新前就開著的房間裡仍留有 Battle of Yours，與新進入的人看到的內容可能不一致。新的房間不會發生
