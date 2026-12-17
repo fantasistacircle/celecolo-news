@@ -135,7 +135,7 @@ Update: Dec 8, 2026
 ・After casting "My name is——!", the bottom-left effects list now shows the seconds left until MP starts to recover
 ・The Clover card now has a "No MP regen if paired" row, so you can always see how long MP stays stopped while in Sugar
 ・[Beta] During a battle, a player inside the battle area who uses no magic at all for 10 minutes (no casting, no damage to enemies, no summons out, no healing or shielding friends) is sent to "ほうち♡", a small hut outside the arena (a notice appears at 9 minutes; you can walk out of the hut)
-・Past Wave 210 (Hard: past 208), enemy HP now grows in a straight line: each Wave adds the same amount, 2% of the HP at Wave 210 (Hard: 208). Bosses that used to stop at 500 million now keep growing
+・At high Waves, enemy HP now grows by the same amount every Wave. Bosses that used to stop at 500 million now keep growing
 ・The effect that lets you survive one hit at full HP now works once every 60 seconds. When it is ready, a star glows at the right end of your HP bar
 ・In VR, you can now also open and close the menu by pushing the right stick up or down
 ・The +5% EXP for players below 10th place in the Lv ranking is paused for now
@@ -361,7 +361,7 @@ Update: Dec 1, 2026
 ・「내 이름은――!」을 쓴 뒤 MP가 회복되지 않는 동안, 왼쪽 아래 효과 목록에 남은 초가 나오도록 했습니다
 ・클로버 카드에 「커플 중 MP 회복 없음」 줄을 넣었습니다 (커플 중에 MP가 몇 초 회복되지 않는지 늘 보입니다)
 ・[테스트 중] 전투 중에 전투 구역 안에서 10분 동안 마법을 전혀 쓰지 않은 사람(마법 쓰기・적에게 대미지 주기・소환한 것 내보내기・회복이나 실드로 동료 돕기를 하나도 하지 않은 사람)은, 투기장 밖의 작은 집 「ほうち♡」로 보내집니다 (9분에 알림이 나옵니다. 집에서는 걸어서 나갈 수 있습니다)
-・Wave 210 이후(Hard는 208 이후) 적의 체력이 일정하게 늘어나도록 했습니다. Wave마다 Wave 210(Hard는 208) 때 체력의 2%만큼, 늘 같은 양이 더해집니다. 지금까지 5억에서 멈추던 보스도 늘어납니다
+・높은 Wave에서 적의 체력이 Wave마다 같은 양씩 늘어납니다. 5억에서 멈추던 보스도 계속 늘어납니다
 ・HP가 가득 찼을 때 한 방을 버티는 효과는 60초에 한 번이 되었습니다. 버틸 수 있을 때는 HP 바 오른쪽 끝에 별이 빛납니다
 ・VR에서는 오른쪽 스틱을 위나 아래로 밀어도 메뉴를 열고 닫을 수 있게 했습니다
 ・Lv 랭킹 10위보다 아래인 분의 EXP +5%는 잠시 중단했습니다
@@ -617,7 +617,7 @@ Update: Dec 1, 2026
 ・「我が名は――！」を撃ったあと MP が戻らない間、左下の効果欄に残りの秒が出るようにしました
 ・クローバーのカードに「お砂糖中のMPが戻らない」の行を足しました（お砂糖中に何秒 MP が戻らないかが、いつも見えます）
 ・【試験中】戦いの最中に、戦いの場の中で10分間、魔法を何も使っていない人（唱える・敵にダメージを与える・呼び出したものを出す・回復や盾で仲間を助ける、のどれもしていない人）は、闘技場の外の小屋「ほうち♡」へ送られます（9分で知らせが出ます。小屋からは歩いて出られます）
-・Wave 210 より先（Hard は 208 より先）の敵の体力を、まっすぐ伸びるようにしました。1 Wave ごとに、Wave 210（Hard は 208）の時の体力の 2% を、毎回同じ量だけ足します。これまで 5 億で止まっていたボスも伸びます
+・高い Wave の敵の体力が、1 Wave ごとに同じ量ずつ増えるようになりました。5 億で止まっていたボスも、その先へ伸びます
 ・HP が満タンの時に一撃を耐える効果は、60 秒に 1 回になりました。耐えられる時は HP バーの右端に星が灯ります
 ・VR では、右スティックを上か下に倒してもメニューを開け閉めできるようになりました
 ・Lvランキングの10位より下の方の EXP +5% は、いったん取りやめました
@@ -887,7 +887,7 @@ Update: Dec 1, 2026
 ・施放「吾名乃——！」之後 MP 不回復的期間，左下的效果欄會顯示剩餘秒數
 ・幸運草卡片新增了「情侶中 MP 不回復」這一行（隨時都能看到情侶中 MP 不回復幾秒）
 ・【測試中】戰鬥中，在戰鬥區域內 10 分鐘完全沒有使用魔法的玩家（沒有施放、沒有對敵人造成傷害、沒有放出召喚物、也沒有用治療或護盾幫助同伴），會被送到競技場外的小屋「ほうち♡」（9 分鐘時會出現提示。可以從小屋走出來）
-・Wave 210 之後（Hard 為 208 之後），敵人的體力改為直線增加：每個 Wave 固定增加 Wave 210（Hard 為 208）時體力的 2%。之前停在 5 億的首領也會繼續增加
+・高 Wave 的敵人體力，改為每個 Wave 增加相同的量。之前停在 5 億的首領也會繼續增加
 ・HP 全滿時撐住一擊的效果，改為每 60 秒一次。可以撐住時，HP 條右端會亮起一顆星
 ・VR 中，把右搖桿往上或往下推也能開關選單
 ・Lv 排行榜第 10 名以下的玩家 EXP +5%，暫時取消
