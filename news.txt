@@ -1,12 +1,15 @@
 [en]
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know. The feedback book is us playfully experimenting to see whether an AI-autonomous feedback system can work well.
 Update: Dec 17, 2026
+・The first load is lighter: the world download went from 372 MB to 271 MB
+・Battle of Yours has been taken out for now, because it made the first load too long
+・In instances opened before this update, Battle of Yours may still be running, and what you see there may not match for people who join now. This does not happen in a new instance
+・World Chat has been removed, because running the AI costs money. Thank you for everything you wrote
 ・Area Shield: fixed a bug where a shield grown for a long time could suddenly break even with plenty of strength left
 ・Training wall: fixed the large card showing "?" for spells you have already learned
 ・[Beta] One of the 2 new spells: its growth through training has been remade. Its card is also easier to read
 ・Land of Spirits: power is now 0.85x, MP cost is 1.1x, and the widest radius is now 27 m (was 36 m)
 ・One new sheet has been added to the "Old Notes" in the shop
-・World Chat will be removed in the next update, because running the AI costs money. The AI has stopped replying. Thank you for everything you wrote
 Update: Dec 16, 2026
 ・While I was away camping, the AI messed up. Confusing UI, confusing new features, a glaring screen that is hard to see (Battle of Yours), faulty asynchronous processing and more: because I let go of the reins, absurdly baffling work went straight into the live world. I just got back from camping and will be whipping it into shape, so for a little while longer, please enjoy this world that makes no sense.
 ・[Beta] New mode: "Battle of Yours". Enter from its card in the plaza, and the fight against an army goes on in a separate battlefield. Even if everyone falls, it leads into the next battle
@@ -222,12 +225,15 @@ Update: Dec 1, 2026
 [ko]
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요. 피드백을 보내는 책은, AI 자율 피드백 시스템이 잘 동작하는지 실험 삼아 놀아 보고 있는 것입니다.
 업데이트: 2026년 12월 17일
+・첫 로딩을 가볍게 했습니다: 월드 다운로드 크기 372MB → 271MB
+・Battle of Yours는 첫 로딩이 너무 길어지는 원인이어서 일단 뺐습니다
+・업데이트 전부터 이어진 인스턴스에는 Battle of Yours가 남아 있어, 새로 들어온 사람과 보이는 것이 어긋날 수 있습니다. 새 인스턴스에서는 일어나지 않습니다
+・월드 채팅은 AI를 움직이는 데 비용이 들기 때문에 없앴습니다. 글을 남겨 주셔서 감사합니다
 ・에리어 실드: 오래 키운 실드가 충분히 남아 있는데도 갑자기 깨지던 문제를 고쳤습니다
 ・단련의 벽: 이미 익힌 마법의 큰 카드가 「?」로 나오던 문제를 고쳤습니다
 ・[테스트 중] 새로운 마법 2개 중 1개: 단련에 따른 성장을 새로 만들고, 카드도 알아보기 쉽게 바꿨습니다
 ・정령의 대지: 위력을 0.85배, 소비 MP를 1.1배로 바꾸고, 최대 반경을 36m에서 27m로 줄였습니다
 ・상점의 「위치의 기록」에 새로운 1장을 추가했습니다
-・월드 채팅은 AI를 움직이는 데 비용이 들기 때문에 다음 업데이트에서 없앱니다. AI의 답변은 이미 멈췄습니다. 글을 남겨 주셔서 감사합니다
 업데이트: 2026년 12월 16일
 ・캠핑을 간 사이에 AI가 사고를 쳤습니다. 알기 어려운 UI, 알기 어려운 새 구현, 번쩍거려서 보기 힘든 화면(Battle of Yours), 비동기 처리의 구현 미비 등, 고삐를 놓아 버린 탓에 이상할 만큼 영문 모를 구현을 그대로 본 서버에 올려 버렸습니다. 방금 캠핑에서 돌아와 길들일 테니, 당분간 이 영문 모를 세계를 즐겨 주세요.
 ・[테스트 중] 새로운 모드 「Battle of Yours」를 추가했습니다. 광장의 카드로 들어가면, 다른 전장에서 군세와의 싸움이 이어집니다. 전원이 쓰러져도 다음 싸움으로 이어집니다
@@ -473,12 +479,15 @@ Update: Dec 1, 2026
 [ja]
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。フィードバックを送る本は、Ai自律的なフィードバックシステムがうまく動作するのか、実験的に遊んでみています。
 更新: 2026年12月17日
+・初回の読み込みを軽くしました：ワールドのダウンロードの大きさ 372MB → 271MB
+・Battle of Yours は、初回の読み込みが長くなりすぎるため、一旦外しました
+・更新の前から続いている部屋には Battle of Yours が残っていて、新しく入った人と見える物が食い違うことがあります。新しい部屋では起きません
+・ワールドチャットは、AI を動かすのに費用がかかるため、なくしました。書き込んでくれて、ありがとうございました
 ・エリアシールド：長い時間育てたシールドが、量が十分に残っていても突然割れる不具合を直しました
 ・鍛錬の壁：覚えている魔法の大きいカードが「？」になる不具合を直しました
 ・【試験中】新しい魔法 2 つのうち 1 つ：鍛錬による成長を作り直し、カードも見やすくしました
 ・精霊の大地：威力を 0.85 倍、消費MPを 1.1 倍にし、最大の半径を 36m から 27m にしました
 ・店の「ありかの書き付け」に、新しい 1 枚を足しました
-・ワールドチャットは、AI を動かすのに費用がかかるため、次の更新でなくします。AI の返事はもう止めました。書き込んでくれて、ありがとうございました
 更新: 2026年12月16日
 ・キャンプに行っている間にAIがヘマを犯しました。分かりづらいUI,わかりづらい新実装、ギラギラして見づらい画面(Battle of Yours)、非同期処理の実装不備等、手綱を手放したせいで、おかしいほど謎の実装をそのまま本番に上げてしまいました。さきほど、キャンプから返ってきて、調教するので、今しばらく、この意味の分からない世界をお楽しみください。
 ・【試験中】新しいモード「Battle of Yours」を足しました。広場の札から入ると、別の戦場で軍勢との戦いが続きます。全員が倒れても、次の戦いへ続きます
@@ -738,12 +747,15 @@ Update: Dec 1, 2026
 [zh]
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。意見回饋之書，是我們在實驗性地玩玩看 AI 自主的意見回饋系統能不能順利運作。
 更新：2026年12月17日
+・減輕了首次載入：世界的下載大小 372MB → 271MB
+・Battle of Yours 會使首次載入過久，因此暫時移除
+・更新前就開著的房間裡仍留有 Battle of Yours，與新進入的人看到的內容可能不一致。新的房間不會發生
+・世界聊天因為運作 AI 需要費用，已經移除。感謝大家的留言
 ・區域護盾：修正了長時間成長的護盾在剩餘量充足時仍會突然破裂的問題
 ・鍛鍊之牆：修正了已學會魔法的大卡片顯示為「？」的問題
 ・【測試中】2 種新魔法中的 1 種：重新製作了鍛鍊帶來的成長，卡片也更容易看懂
 ・精靈之大地：威力改為 0.85 倍，MP 消耗改為 1.1 倍，最大半徑由 36m 改為 27m
 ・商店的「所在的筆記」新增了 1 張
-・世界聊天因為運作 AI 需要費用，將在下次更新中移除。AI 已停止回覆。感謝大家的留言
 更新：2026年12月16日
 ・我去露營的期間，AI闖禍了。難懂的UI、難懂的新內容、刺眼又看不清的畫面（Battle of Yours）、非同步處理的實作缺失等等，因為我放開了韁繩，莫名其妙到離譜的東西就這樣直接上到了正式版。我剛剛露營回來，會好好調教它，所以請各位暫時先享受這個莫名其妙的世界。
 ・【測試中】新增了新模式「Battle of Yours」。從廣場的卡片進入後，會在另一個戰場持續與大軍戰鬥。即使全員倒下，也會接著進入下一場戰鬥
