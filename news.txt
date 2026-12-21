@@ -1,5 +1,9 @@
 [en]
 ※To work faster, we use AI to help write these update notes. If any wording seems wrong or unpleasant, please let us know.
+Update: Dec 21, 2026
+・Added an "Ability Lv" slider to the status screen. Pick a Lv below your own to play at that Lv's strength (your shown Lv stays the same, and it resets when you rejoin)
+・[Beta] One of the 2 new spells: changed how it performs, based on your requests. Its card has the details
+・[Beta] The 2 new spells: neither is on the shop shelf anymore. Find them through the Old Notes instead
 Update: Dec 18, 2026
 ・[Beta] One of the 2 new spells: added a short note to its card
 Update: Dec 17, 2026
@@ -231,6 +235,10 @@ Update: Dec 1, 2026
 
 [ko]
 ※작업 속도를 높이기 위해 공지 문장 작성에 AI 문장 생성을 이용하고 있습니다. 부족하거나 불쾌한 문장이 있으면 연락 주세요.
+업데이트: 2026년 12월 21일
+・스테이터스 화면에 "능력 Lv" 슬라이더를 추가했습니다. 지금 Lv보다 낮게 고르면 그 Lv의 강함으로 플레이할 수 있습니다 (표시되는 Lv는 그대로, 다시 들어오면 원래대로 돌아갑니다)
+・[테스트 중] 새로운 마법 2개 중 1개: 요청을 받아 성능을 바꿨습니다. 자세한 내용은 카드에 적혀 있습니다
+・[테스트 중] 새로운 마법 2개: 둘 다 상점 진열대에 두지 않고, 위치의 기록으로 찾는 방식으로 바꿨습니다
 업데이트: 2026년 12월 18일
 ・[테스트 중] 새로운 마법 2개 중 1개: 카드에 보충 설명을 추가했습니다
 업데이트: 2026년 12월 17일
@@ -492,6 +500,10 @@ Update: Dec 1, 2026
 
 [ja]
 ※作業の高速化のため、お知らせの文章作成にはAIによる文章生成を利用しています。不備不快を感じる文章がございましたらご連絡下さい。
+更新: 2026年12月21日
+・ステータスの画面に「能力の Lv」のつまみを足しました。今の Lv より下を選ぶと、その Lv の強さで遊べます（表示の Lv はそのまま・入り直すと元に戻ります）
+・【試験中】新しい魔法 2 つのうち 1 つ：要望を受けて性能を変えました。くわしくはカードに書いてあります
+・【試験中】新しい魔法 2 つ：どちらも店の棚には並べず、ありかの書き付けから探す形にしました
 更新: 2026年12月18日
 ・【試験中】新しい魔法 2 つのうち 1 つ：カードに補足の説明を足しました
 更新: 2026年12月17日
@@ -767,6 +779,10 @@ Update: Dec 1, 2026
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 [zh]
 ※為了加快作業，公告的文字使用 AI 生成協助撰寫。若有不妥或令人不快的文字，請與我們聯絡。
+更新：2026年12月21日
+・在狀態畫面加入了「能力 Lv」滑桿。選擇比目前 Lv 低的數值，就能以該 Lv 的強度遊玩（顯示的 Lv 不變，重新進入後會恢復）
+・【測試中】兩種新魔法的其中一種：依照大家的要求調整了性能。詳情寫在卡片上
+・【測試中】兩種新魔法：都不再擺在商店的書架上，改為透過所在的筆記尋找
 更新：2026年12月18日
 ・【測試中】兩種新魔法的其中一種：在卡片上補充了說明
 更新：2026年12月17日
