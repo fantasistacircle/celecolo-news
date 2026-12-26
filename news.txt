@@ -45,7 +45,6 @@ Update: Dec 16, 2026
 ・Fusion: fixed late hits from Tornado and Orchestra after a Wave ended being counted as half in the "Damage by spell" table while fused
 Update: Dec 14, 2026
 ・Land of Spirits: the added thorns and wind blades made its area hard to see, so it now looks the way it first did (the wand light, the thread of light and the color where storms overlap stay. Power is unchanged)
-・A Discord guide now stands to the right of the news board in the plaza. It has a QR code and a field you can copy. Please use it for contact, bug reports and chatting
 ・Force Up: when you receive it from several players, the attack boosts now add up (before, only the strongest one counted)
 ・Force Up: the lower left of your screen now shows the seconds left for each player you cast it on and each player who cast it on you
 ・Force Up: when you receive it, a vermilion ring and sparks appear in front of you, and a sound plays right by your ears
@@ -230,7 +229,6 @@ Update: Dec 1, 2026
 
 ■Upcoming
 ・Looking into and fixing stutter during battles
-・Contact (Discord): discord.gg/Fvs8ZY56GQ
 ・Bug fixes
 ・Fix: sync tends to drift when clearing low Waves very quickly
 ・Better play experience
@@ -283,7 +281,6 @@ Update: Dec 1, 2026
 ・퓨전: 합체 중, Wave가 끝난 뒤 늦게 들어오는 회오리・합주의 몫이 「기술별 대미지」 표에서 절반이 되던 것을 고쳤습니다
 업데이트: 2026년 12월 14일
 ・정령의 대지: 가시와 바람의 칼날이 늘어나 범위가 보기 어려웠기 때문에, 처음의 모습으로 되돌렸습니다 (지팡이의 빛・빛의 실・겹친 곳이 물드는 것은 그대로입니다. 위력은 바뀌지 않습니다)
-・광장의 공지 판 오른쪽에 Discord 안내를 두었습니다. QR 코드와 복사할 수 있는 칸이 있습니다. 연락・버그 신고・잡담은 이쪽으로 와 주세요
 ・포스 업: 여러 명에게서 받으면 공격력 상승이 더해지게 되었습니다 (전에는 가장 강한 1명의 몫뿐이었습니다)
 ・포스 업: 화면 왼쪽 아래에, 걸어 준 상대별・나에게 걸어 준 사람별로 남은 초가 표시됩니다
 ・포스 업: 받았을 때 자신의 눈앞에 주홍색 고리와 불티가 나오고, 귓가에서 소리가 납니다
@@ -498,7 +495,6 @@ Update: Dec 1, 2026
 
 ■업데이트 예정
 ・전투 중 끊김 현상 조사 및 수정
-・연락처 (Discord): discord.gg/Fvs8ZY56GQ
 ・버그 수정
 ・낮은 Wave를 빠르게 돌 때 동기화가 어긋나기 쉬운 문제 수정
 ・플레이 경험 향상
@@ -551,7 +547,6 @@ Update: Dec 1, 2026
 ・フュージョン：合体中、Wave の終わりの後に遅れて入る竜巻・合奏の分が「魔法ごとのダメージ」の表で半分になっていたのを直しました
 更新: 2026年12月14日
 ・精霊の大地：茨と風の刃が増えて範囲が見えにくかったので、最初の見た目に戻しました（杖の光・光の糸・重なった所の色づきはそのままです。威力は変わりません）
-・広場のお知らせの板の右に、Discord の案内を置きました。QR コードと、コピーできる欄があります。連絡・不具合の報告・雑談はこちらへどうぞ
 ・フォースアップ：何人かから受けると、攻撃力の上がりが足し算になりました（前は、いちばん強い 1 人分だけでした）
 ・フォースアップ：画面の左下に、かけた相手ごと・かけてくれた人ごとの残り秒が出ます
 ・フォースアップ：受けた時、自分の目の前に朱の輪と火の粉が出て、耳もとで音が鳴ります
@@ -779,7 +774,6 @@ Update: Dec 1, 2026
 
 ■更新予定
 ・戦闘中にカクつく不具合の調査・修正
-・連絡先（Discord）: discord.gg/Fvs8ZY56GQ
 ・不具合修正
 ・低Waveを高速で回したときに、同期ずれが発生しやすい不具合の修正
 ・ユーザー体験の向上
@@ -833,7 +827,6 @@ Update: Dec 1, 2026
 ・融合：修正了合體期間，Wave 結束後較晚命中的龍捲風、合奏的傷害，在「各技能傷害」表中變成一半的問題
 更新：2026年12月14日
 ・精靈之大地：荊棘和風刃增加後範圍不易看清，所以恢復為最初的外觀（法杖的光、光絲、重疊處的著色維持不變。威力不變）
-・在廣場公告看板的右邊放了 Discord 的介紹。有 QR 碼和可以複製的欄位。聯絡、回報錯誤、閒聊都歡迎到這裡
 ・力量提升：從好幾個人那裡受到時，攻擊力的提升現在會相加（以前只算最強的 1 人）
 ・力量提升：畫面左下會依你施放的對象、為你施放的人，分別顯示剩餘秒數
 ・力量提升：受到時，自己眼前會出現朱紅色的光環和火星，耳邊會響起聲音
@@ -1061,7 +1054,6 @@ Update: Dec 1, 2026
 
 ■預定更新
 ・調查並修正戰鬥中畫面卡頓的問題
-・聯絡方式（Discord）: discord.gg/Fvs8ZY56GQ
 ・錯誤修正
 ・修正快速刷低 Wave 時容易發生同步錯位的問題
 ・提升遊玩體驗
